@@ -1,0 +1,79 @@
+{
+  "scope": "Public source preview only; not production application acceptance or deployment",
+  "date": "2026-11-27",
+  "repository": "https://github.com/jpet121/FilingLens",
+  "visibility": "public",
+  "initial_public_commit": "4d8be261a1e189300c3f576291cf782106ef7973",
+  "initial_public_tree": "3bc47b1209f40e7f6f1aec1493cc3c9adad05c85",
+  "initial_public_commit_has_no_private_history_parents": true,
+  "local_engineering_branch_and_input_baseline_preserved": true,
+  "topics": [
+    "accessibility",
+    "autocomplete",
+    "document-search",
+    "edgar",
+    "equity-research",
+    "financial-analysis",
+    "financial-research",
+    "local-first",
+    "natural-language-processing",
+    "postgresql",
+    "python",
+    "query-expansion",
+    "research-tools",
+    "role-based-access-control",
+    "sec-filings",
+    "semantic-search",
+    "simplified-technical-english",
+    "source-citations",
+    "windows",
+    "filinglens"
+  ],
+  "private_vulnerability_reporting_enabled": true,
+  "hosted_source_checks": {
+    "run": "https://github.com/jpet121/FilingLens/actions/runs/46076569891",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "Offline source checks (ubuntu-latest)",
+        "conclusion": "success"
+      },
+      {
+        "name": "Offline source checks (windows-latest)",
+        "conclusion": "success"
+      }
+    ]
+  },
+  "fresh_public_clone_checks": {
+    "scope": "Offline publication checks; not application or browser verification",
+    "tracked_files": 655,
+    "python_syntax_files": 68,
+    "public_documents": 9,
+    "local_links_checked": 48,
+    "frozen_artifacts_checked": 7,
+    "failures": []
+  },
+  "retained_runtime_evidence": "../design-refresh/verification.json",
+  "runtime_source_unchanged": true,
+  "main_local_https_status": 200,
+  "original_inputs_unchanged": 5,
+  "frozen_artifacts_unchanged": 7,
+  "typecheck": "29 application files passed",
+  "javascript_syntax": "desk.js and demo-guide.js passed",
+  "independent_review": {
+    "standards_findings": 0,
+    "spec_findings": 0,
+    "record": "../../docs/github-publication-review.md"
+  },
+  "editorial": {
+    "scope": "Disclosed local ASD-STE100-informed checklist, not full-standard compliance",
+    "passed": 18,
+    "total": 20,
+    "percent": 90,
+    "full_dictionary_and_technical_exception_validation": "unverified"
+  },
+  "firm_application_acceptance": "held",
+  "production_deployment": "not performed",
+  "live_or_paid_services": "not enabled",
+  "deferred_milestones": "unchanged"
+}

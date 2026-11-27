@@ -99,3 +99,7 @@ The user-authorized charcoal/gold refresh is implemented and locally verified ac
 ## Authorized GitHub source publication
 
 Reuse T11 and its existing dependencies under the November 27, 2026 owner instruction. The publication plan is `docs/github-publication-plan.md`. Public source documentation, metadata, privacy checks, independent review and remote read-back are required. Original AC statements and firm-acceptance statuses remain unchanged. No external implementation issues are created.
+
+## GitHub publication verification
+
+The accepted source snapshot is public at `jpet121/FilingLens`. Both hosted source-check jobs and a fresh-clone check passed. Publication review: Standards 0 / Spec 0 findings. The public documentation includes exact demo steps, screenshots, setup, evidence and keywords. The disclosed editorial checklist scored 18/20 (90%), without a full-standard certification claim. See `docs/github-publication-completion.md` and `evidence/publication/verification.json`. This source publication closes the authorized T11 delivery addendum, not the original firm application-acceptance or deferred gates.

@@ -1,6 +1,6 @@
 {
   "scope": "Tracked public snapshot only; local private Git history is not published",
-  "files_scanned": 653,
+  "files_scanned": 658,
   "private_files_used_only_for_comparison": 59,
   "distinct_private_values_compared": 217,
   "known_private_values_or_high_confidence_keys_found": [],

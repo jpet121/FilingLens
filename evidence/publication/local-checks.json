@@ -1,0 +1,9 @@
+{
+  "scope": "Offline publication checks; not application or browser verification",
+  "tracked_files": 658,
+  "python_syntax_files": 68,
+  "public_documents": 9,
+  "local_links_checked": 48,
+  "frozen_artifacts_checked": 7,
+  "failures": []
+}
