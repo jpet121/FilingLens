@@ -1,0 +1,3 @@
+Prepared rehearsal c5e47d133b814efabf3b3d742a176d45 with 30 actual saved briefs.
+Existing work and passwords were preserved. Open Demo guide in the application.
+Receipt: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\final-runtime\data\demo\prepare-20261127T160938050914Z.json

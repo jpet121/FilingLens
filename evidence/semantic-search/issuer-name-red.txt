@@ -1,0 +1,24 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_legal_name_prediction_works_for_cik_only_registry_and_separate_user_scope _
+
+desk = (<starlette.testclient.TestClient object at 0x000001DE360763C0>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-167/test_legal_name_prediction_wor0')
+
+    def test_legal_name_prediction_works_for_cik_only_registry_and_separate_user_scope(desk,tmp_path):
+        from test_administration import authorized_file
+        client,credentials=desk
+        cli('seed-demo',*authorized_file(tmp_path,credentials,'compliance'))
+        sign_in(client,credentials,'outsider')
+        response=client.get('/api/v1/issuers/resolve',params={'alias':'Cedar','as_of_utc':'2026-11-20T18:00:00Z'})
+        assert response.status_code==200,response.text
+>       assert response.json()['state']=='suggested'
+E       AssertionError: assert 'no_match' == 'suggested'
+E         
+E         - suggested
+E         + no_match
+
+tests\test_semantic_search.py:577: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_legal_name_prediction_works_for_cik_only_registry_and_separate_user_scope
+1 failed, 25 deselected in 7.29s

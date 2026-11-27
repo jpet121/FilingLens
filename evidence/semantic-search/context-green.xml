@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="7" time="24.890" timestamp="2026-11-27T12:11:42.364861-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_semantic_search" name="test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer" time="4.466" /><testcase classname="tests.test_semantic_search" name="test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance and EBITDA?-EBITDA]" time="2.550" /><testcase classname="tests.test_semantic_search" name="test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance for 2025 and 2026?-2025]" time="2.572" /><testcase classname="tests.test_semantic_search" name="test_semantic_retrieval_finds_paraphrased_evidence_without_inventing_a_claim" time="3.729" /><testcase classname="tests.test_semantic_search" name="test_typo_guidance_and_dated_fuzzy_issuer_lookup_are_disclosed" time="2.678" /><testcase classname="tests.test_semantic_search" name="test_predictions_are_scoped_to_current_eligible_sources_and_research_roles" time="3.034" /><testcase classname="tests.test_semantic_search" name="test_followup_uses_only_explicit_same_author_compatible_context" time="5.669"><failure message="AssertionError: assert [{'issuer': {...until': None}] == []&#10;  &#10;  Left contains one more item: {'issuer': {'issuer_id': 'alder', 'cik': '0000123456', 'legal_name': 'Alder Systems'}, 'alias': 'ALD', 'effective_from': '2000-01-01T00:00:00Z', 'effective_until': None}&#10;  Use -v to get more diff">desk = (&lt;starlette.testclient.TestClient object at 0x000001EFB479E470&gt;, &lt;generated local test credentials&gt;)
+
+    def test_followup_uses_only_explicit_same_author_compatible_context(desk):
+        client,credentials=desk;cli('ingest','--file','fixtures/Q2.json');sign_in(client,credentials)
+        body=dict(question='Compare Q2 revenue year over year',issuer_ids=['alder'],as_of_utc='2026-07-01T12:00:00Z',display_timezone='UTC',source_types=['10-Q'])
+        first=client.post('/api/v1/queries',headers={'Idempotency-Key':'first'},json=body).json()
+        follow=dict(body,question='how much did it go up?',context_query_id=first['query_id'])
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'follow'},json=follow)
+        assert response.status_code==200,response.text
+        result=response.json()
+        assert result['status']=='answered'
+        assert result['computations'][0]['percent_change']=='20.00'
+        assert result['understanding']['context_query_id']==first['query_id']
+        changed=client.post('/api/v1/queries',headers={'Idempotency-Key':'changed'},json=dict(follow,issuer_ids=['alpine'])).json()
+        assert changed['status']=='clarify' and changed['status_reason']=='CONTEXT_SCOPE_CHANGED'
+        sign_in(client,credentials,'analyst2')
+        assert client.post('/api/v1/queries',headers={'Idempotency-Key':'other'},json=follow).status_code==403
+&gt;       assert client.get('/api/v1/issuers/resolve',params={'alias':'Aldar','as_of_utc':body['as_of_utc']}).json()['candidates']==[]
+E       AssertionError: assert [{'issuer': {...until': None}] == []
+E         
+E         Left contains one more item: {'issuer': {'issuer_id': 'alder', 'cik': '0000123456', 'legal_name': 'Alder Systems'}, 'alias': 'ALD', 'effective_from': '2000-01-01T00:00:00Z', 'effective_until': None}
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:96: AssertionError</failure></testcase></testsuite></testsuites>

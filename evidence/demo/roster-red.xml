@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="62.671" timestamp="2026-11-27T10:13:58.810268-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_demo_data" name="test_demo_preflight_blocks_an_incomplete_account_roster" time="62.443"><failure message="AssertionError: assert ('READY' == 'BLOCKED'&#10;  &#10;  - BLOCKED&#10;  + READY)">desk = (&lt;starlette.testclient.TestClient object at 0x0000020B768BF770&gt;, &lt;generated local test credentials&gt;)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-121/test_demo_preflight_blocks_an_0')
+
+    def test_demo_preflight_blocks_an_incomplete_account_roster(desk, tmp_path):
+        import subprocess, sys
+    
+        _, credentials = desk
+        cli("prepare-demo", "--new-run", *authorized_file(tmp_path, credentials, "compliance"))
+        (tmp_path / "credentials.json").write_text(json.dumps({"operator": credentials["operator"]}))
+        result = subprocess.run([sys.executable, "-m", "filinglens", "demo-preflight", *authorized_file(tmp_path, credentials, "compliance")], capture_output=True, text=True)
+        report = json.loads(result.stdout)
+&gt;       assert report["verdict"] == "BLOCKED" and result.returncode == 2
+E       AssertionError: assert ('READY' == 'BLOCKED'
+E         
+E         - BLOCKED
+E         + READY)
+
+tests\test_demo_data.py:159: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,190 @@
+{
+  "verdict": "passed",
+  "comparison": "Actual pre-demo encrypted backup versus verified HTTPS public interfaces",
+  "backup_created_at": "2026-11-27T16:08:38.426695Z",
+  "checks": [
+    {
+      "kind": "existing-account",
+      "actor_id": "analyst",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "006879266047e067459a9bccecd9dcf5",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "159b9895867ed3f8a841de94116cc9b5",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "1f26c5cdcccb436b9171a5feedd7e0ad",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "379cdd3c95d0a3135e205e989107dfb0",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "62c6bdcd858f427f3e30cdab77dfae33",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "6aa8cf22120e28fa7b08d719f47f5f7a",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "6b0231a1842f6e6acb21c742e40967fa",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "70d68fad34d2c2949ecc6296ad373b2b",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "989709e3c1faf9eed4cd8f3cf939c596",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "a17d793ec78eb739bf8b60cc1ef03868",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "abeab68f1ec84b41f9f96f23992b3306",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "b8b5b33d05074604c4cbe5fe3166a71a",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "bc093388dec11ff5e4f645e0666c3b3e",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "bd51cc51c1397a3b495ee828db5d659c",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "d492272b3f1b9c7c4c88d02009879d9c",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "d79367659199337488be43e90c1b46cc",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "e466ba0276f4e7d196dade46808da3c0",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "eddcaa3a1b31e21cc4ab1c573325a222",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-brief",
+      "brief_id": "f4121aae00f152e844a857b6e3967c66",
+      "revision_status": "unchanged"
+    },
+    {
+      "kind": "existing-source",
+      "evidence_id": "F1",
+      "content": "unchanged"
+    },
+    {
+      "kind": "existing-source",
+      "evidence_id": "N1",
+      "content": "unchanged"
+    },
+    {
+      "kind": "existing-source",
+      "evidence_id": "N2",
+      "content": "unchanged"
+    },
+    {
+      "kind": "existing-source",
+      "evidence_id": "Q2",
+      "content": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "analyst2",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "analyst3",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "analyst4",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "analyst5",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "compliance",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "operator",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "outsider",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "owner",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "supervisor",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    },
+    {
+      "kind": "existing-account",
+      "actor_id": "supervisor2",
+      "password_login": "passed",
+      "role_scope": "unchanged"
+    }
+  ],
+  "password_values_or_source_text_in_receipt": false,
+  "outsider_demo_issuer_grant": "Additive Cedar grant; existing role and outside scope preserved"
+}

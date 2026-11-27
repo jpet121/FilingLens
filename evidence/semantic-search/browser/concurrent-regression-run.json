@@ -1,0 +1,178 @@
+[
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "analyst",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "analyst2",
+    "passed": false,
+    "stage": "financial follow-up",
+    "failure": "AssertionError"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "analyst3",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "analyst4",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "analyst5",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "compliance",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "no research fields; axe; no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "operator",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "no research fields; axe; no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "outsider",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "owner",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "no research fields; axe; no script errors"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "supervisor",
+    "passed": false,
+    "stage": "financial follow-up",
+    "failure": "AssertionError"
+  },
+  {
+    "browser": "Chrome",
+    "version": "158.0.8127.88",
+    "actor_id": "supervisor2",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "analyst",
+    "passed": false,
+    "stage": "financial follow-up",
+    "failure": "AssertionError"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "analyst2",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "analyst3",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "analyst4",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "analyst5",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "compliance",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "no research fields; axe; no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "operator",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "no research fields; axe; no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "outsider",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "owner",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "no research fields; axe; no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "supervisor",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  },
+  {
+    "browser": "Edge",
+    "version": "158.0.4370.33",
+    "actor_id": "supervisor2",
+    "axe_violations": [],
+    "passed": true,
+    "checks": "prediction keyboard/escape/selection, scoped issuer, disclosed typo, grounded answer, follow-up, strict empty, clarification/reset, axe, no script errors"
+  }
+]

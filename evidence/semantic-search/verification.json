@@ -1,0 +1,430 @@
+{
+  "scope": "Local experimental engineering; not formal application acceptance or release",
+  "reviewed_runtime_code_commit": "d769a4644be55b8e7393c9e5e13c39c6a9e81f8d",
+  "full_suite": {
+    "path": "evidence/semantic-search/full-suite.xml",
+    "tests": 151,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 1135.211
+  },
+  "recorded_xml_runs": [
+    {
+      "path": "evidence/semantic-search/composition-green.xml",
+      "tests": 19,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 66.625
+    },
+    {
+      "path": "evidence/semantic-search/constraints-green.xml",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 8.72
+    },
+    {
+      "path": "evidence/semantic-search/constraints-red.xml",
+      "tests": 2,
+      "failures": 2,
+      "errors": 0,
+      "seconds": 6.359
+    },
+    {
+      "path": "evidence/semantic-search/context-green.xml",
+      "tests": 7,
+      "failures": 1,
+      "errors": 0,
+      "seconds": 24.89
+    },
+    {
+      "path": "evidence/semantic-search/demo-fixture-repair.xml",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 100.689
+    },
+    {
+      "path": "evidence/semantic-search/final-focused.xml",
+      "tests": 23,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 118.002
+    },
+    {
+      "path": "evidence/semantic-search/full-suite-before-demo-fixture-repair.xml",
+      "tests": 151,
+      "failures": 1,
+      "errors": 0,
+      "seconds": 1124.722
+    },
+    {
+      "path": "evidence/semantic-search/full-suite.xml",
+      "tests": 151,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 1135.211
+    },
+    {
+      "path": "evidence/semantic-search/issuer-and-temporal-green.xml",
+      "tests": 32,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 143.194
+    },
+    {
+      "path": "evidence/semantic-search/issuer-semantic-green.xml",
+      "tests": 2,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 12.477
+    },
+    {
+      "path": "evidence/semantic-search/lifecycle.xml",
+      "tests": 13,
+      "failures": 1,
+      "errors": 0,
+      "seconds": 48.302
+    },
+    {
+      "path": "evidence/semantic-search/paraphrase-green.xml",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 3.845
+    },
+    {
+      "path": "evidence/semantic-search/paraphrase-red.xml",
+      "tests": 1,
+      "failures": 1,
+      "errors": 0,
+      "seconds": 2.791
+    },
+    {
+      "path": "evidence/semantic-search/predictions-green.xml",
+      "tests": 6,
+      "failures": 1,
+      "errors": 0,
+      "seconds": 18.817
+    },
+    {
+      "path": "evidence/semantic-search/privacy-and-context.xml",
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 114.985
+    },
+    {
+      "path": "evidence/semantic-search/retrieval-green.xml",
+      "tests": 4,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 13.629
+    },
+    {
+      "path": "evidence/semantic-search/review-repairs.xml",
+      "tests": 18,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 66.333
+    },
+    {
+      "path": "evidence/semantic-search/semantics-green.xml",
+      "tests": 14,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 56.902
+    },
+    {
+      "path": "evidence/semantic-search/targeted.xml",
+      "tests": 52,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 228.223
+    },
+    {
+      "path": "evidence/semantic-search/temporal-green.xml",
+      "tests": 25,
+      "failures": 0,
+      "errors": 0,
+      "seconds": 115.198
+    }
+  ],
+  "browsers": {
+    "runs": 22,
+    "passed": 22,
+    "path": "evidence/semantic-search/browser/results.json"
+  },
+  "live_https": {
+    "passed": 222,
+    "failed": 0,
+    "users": 11,
+    "path": "evidence/semantic-search/live-preflight.json"
+  },
+  "reviews": {
+    "standards": "zero remaining concrete code findings; operating limitations retained",
+    "spec": "zero remaining concrete code findings",
+    "reports": [
+      "docs/semantic-review-standards-closure.md",
+      "docs/semantic-review-spec-closure.md",
+      "docs/semantic-ui-review-standards.md",
+      "docs/semantic-ui-review-spec.md"
+    ]
+  },
+  "model_asset_verification": "evidence/semantic-search/model-assets.json",
+  "narrow_browser_checks": "evidence/semantic-search/browser/selected-actors.json",
+  "model": "all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
+  "operating": {
+    "scope": "synthetic engineering HTTP completion only; no firm/acceptance certification",
+    "index": {
+      "indexed_source_versions": 15000,
+      "model": "all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+    },
+    "documents": 15000,
+    "concurrent_distinct_users": 5,
+    "method": "nearest-rank P95 of five simultaneous complete HTTP responses; pinned local encoder warmed once",
+    "warmup": {
+      "actor_id": "analyst",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 3.4967585999984294,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 1,
+      "suggestions": 0,
+      "status_reason": null
+    },
+    "rows": [
+      {
+        "actor_id": "analyst",
+        "status_code": 200,
+        "status": "answered",
+        "seconds": 2.2693179000052623,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 1,
+        "suggestions": 0,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst2",
+        "status_code": 200,
+        "status": "answered",
+        "seconds": 1.961867699996219,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 1,
+        "suggestions": 0,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst3",
+        "status_code": 200,
+        "status": "answered",
+        "seconds": 2.0424523999972735,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 1,
+        "suggestions": 0,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst4",
+        "status_code": 200,
+        "status": "answered",
+        "seconds": 2.2162433000048622,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 1,
+        "suggestions": 0,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst5",
+        "status_code": 200,
+        "status": "answered",
+        "seconds": 2.1103027000062866,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 1,
+        "suggestions": 0,
+        "status_reason": null
+      }
+    ],
+    "p95_seconds": 2.2693179000052623,
+    "answer_target_seconds": 12,
+    "answer_target_met": true,
+    "predictions": [
+      {
+        "actor_id": "analyst",
+        "status_code": 200,
+        "status": null,
+        "seconds": 0.8228025999997044,
+        "retrieval_stage": null,
+        "claims": 0,
+        "suggestions": 1,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst2",
+        "status_code": 200,
+        "status": null,
+        "seconds": 0.8286196999979438,
+        "retrieval_stage": null,
+        "claims": 0,
+        "suggestions": 1,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst3",
+        "status_code": 200,
+        "status": null,
+        "seconds": 0.9626103999908082,
+        "retrieval_stage": null,
+        "claims": 0,
+        "suggestions": 1,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst4",
+        "status_code": 200,
+        "status": null,
+        "seconds": 1.0184570000128588,
+        "retrieval_stage": null,
+        "claims": 0,
+        "suggestions": 1,
+        "status_reason": null
+      },
+      {
+        "actor_id": "analyst5",
+        "status_code": 200,
+        "status": null,
+        "seconds": 0.8717716999963159,
+        "retrieval_stage": null,
+        "claims": 0,
+        "suggestions": 1,
+        "status_reason": null
+      }
+    ],
+    "prediction_p95_seconds": 1.0184570000128588,
+    "prediction_target_seconds": 2,
+    "prediction_target_met": true,
+    "search_only_rows": [
+      {
+        "actor_id": "analyst",
+        "status_code": 200,
+        "status": "search_only",
+        "seconds": 2.0946456999954535,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 0,
+        "suggestions": 0,
+        "status_reason": "SYNTHESIS_DISABLED"
+      },
+      {
+        "actor_id": "analyst2",
+        "status_code": 200,
+        "status": "search_only",
+        "seconds": 2.0305860999942524,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 0,
+        "suggestions": 0,
+        "status_reason": "SYNTHESIS_DISABLED"
+      },
+      {
+        "actor_id": "analyst3",
+        "status_code": 200,
+        "status": "search_only",
+        "seconds": 1.8880716999992728,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 0,
+        "suggestions": 0,
+        "status_reason": "SYNTHESIS_DISABLED"
+      },
+      {
+        "actor_id": "analyst4",
+        "status_code": 200,
+        "status": "search_only",
+        "seconds": 1.961491300011403,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 0,
+        "suggestions": 0,
+        "status_reason": "SYNTHESIS_DISABLED"
+      },
+      {
+        "actor_id": "analyst5",
+        "status_code": 200,
+        "status": "search_only",
+        "seconds": 1.772910600004252,
+        "retrieval_stage": "hybrid_semantic",
+        "claims": 0,
+        "suggestions": 0,
+        "status_reason": "SYNTHESIS_DISABLED"
+      }
+    ],
+    "search_only_p95_seconds": 2.0946456999954535,
+    "search_only_target_seconds": 2,
+    "search_only_target_met": false
+  },
+  "quiet_search_repeat": {
+    "scope": "One post-regression synthetic engineering observation; not firm acceptance or release",
+    "conditions": "Full regression and browser runs completed; background local server/OS services remain. Original missed run is retained.",
+    "method": "Nearest-rank P95 of five simultaneous distinct users after one warmup; actual complete HTTP responses",
+    "workload": "Same recognized guidance query and previously indexed 15000-document fictional runtime; selective candidate pool, not arbitrary full-vector queries",
+    "warmup": {
+      "actor_id": "analyst",
+      "http_status": 200,
+      "status": "search_only",
+      "status_reason": "SYNTHESIS_DISABLED",
+      "seconds": 2.7084907999960706,
+      "results": 1,
+      "retrieval_stage": "hybrid_semantic"
+    },
+    "rows": [
+      {
+        "actor_id": "analyst",
+        "http_status": 200,
+        "status": "search_only",
+        "status_reason": "SYNTHESIS_DISABLED",
+        "seconds": 1.7057217999972636,
+        "results": 1,
+        "retrieval_stage": "hybrid_semantic"
+      },
+      {
+        "actor_id": "analyst2",
+        "http_status": 200,
+        "status": "search_only",
+        "status_reason": "SYNTHESIS_DISABLED",
+        "seconds": 1.5353852000116603,
+        "results": 1,
+        "retrieval_stage": "hybrid_semantic"
+      },
+      {
+        "actor_id": "analyst3",
+        "http_status": 200,
+        "status": "search_only",
+        "status_reason": "SYNTHESIS_DISABLED",
+        "seconds": 1.450557200005278,
+        "results": 1,
+        "retrieval_stage": "hybrid_semantic"
+      },
+      {
+        "actor_id": "analyst4",
+        "http_status": 200,
+        "status": "search_only",
+        "status_reason": "SYNTHESIS_DISABLED",
+        "seconds": 1.3260468999942532,
+        "results": 1,
+        "retrieval_stage": "hybrid_semantic"
+      },
+      {
+        "actor_id": "analyst5",
+        "http_status": 200,
+        "status": "search_only",
+        "status_reason": "SYNTHESIS_DISABLED",
+        "seconds": 1.6509866999986116,
+        "results": 1,
+        "retrieval_stage": "hybrid_semantic"
+      }
+    ],
+    "p95_seconds": 1.7057217999972636,
+    "target_seconds": 2,
+    "target_met": true,
+    "original_observation": "evidence/semantic-search/operating.json"
+  },
+  "acceptance": "held; original35 requirements/47 acceptance IDs unchanged",
+  "release": "not authorized or performed"
+}

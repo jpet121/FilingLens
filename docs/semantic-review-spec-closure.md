@@ -1,0 +1,9 @@
+# Spec closure review
+
+Reviewed `git diff 8144016..a17c6b0` at `a17c6b00b10449f2966931c2ae94c05374e547da`, preserving all earlier reports. **Zero remaining concrete findings in this repair diff.**
+
+The explicit-year finding is closed by inspection: newly stated soft years replace previous soft years before answer validation; newly stated quarters likewise replace previous soft quarters. Hard quoted text, including multiline quotes, operator values and exclusions are protected during temporal rewriting. Follow-up composition retains whitespace separation, session binding and existing compatibility checks. The added public regression distinguishes historical 2025/2024 cells yielding 50% from the previous 2026/2025 cells yielding 20%, directly exercising the prior incorrect-answer trigger.
+
+Issuer lookup now uses permitted issuer legal-name metadata to find a real dated canonical CIK when no legal-name alias exists. It returns that actual alias and its interval for explicit confirmation. The local semantic fallback considers only the current actor's entitled canonical candidates; sensitive input is rejected before encoding. These changes implement the existing predictive/conversational issuer-search requirement without inventing aliases or adding external inference. Browser error handling targets the rejected field.
+
+No additional missing requirement, incorrectly implemented behavior or scope creep established in these exact changes. This is source/test review, not a new independent test run. The reported targeted test results remain their separate verification evidence. Final full regression and quiet performance measurements are pending; the retained search-only measurement of 2.095 seconds misses the two-second target, and selective-guidance measurements do not establish arbitrary full-pool query latency. No application acceptance, firm deployment or release is asserted.

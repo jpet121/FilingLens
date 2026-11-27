@@ -1,0 +1,87 @@
+{
+  "scope": "Evidence addendum to unchanged approved local tickets and original acceptance criteria",
+  "cases": [
+    {
+      "tickets": [
+        "T01",
+        "T03",
+        "T10"
+      ],
+      "requirements": [
+        "REQ-001",
+        "REQ-002",
+        "REQ-006",
+        "REQ-007",
+        "REQ-008",
+        "REQ-009",
+        "REQ-010",
+        "REQ-014",
+        "REQ-020",
+        "REQ-026"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-002",
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-009",
+        "AC-010",
+        "AC-014",
+        "AC-020",
+        "AC-026"
+      ],
+      "outcome": "Exact issuer typo, keyboard prediction, disclosed question typos, conversational guidance, own-issuer citations and navigation across every entitled account",
+      "evidence": [
+        "results.json",
+        "semantic-regression-browser/results.json"
+      ]
+    },
+    {
+      "tickets": [
+        "T04",
+        "T10"
+      ],
+      "requirements": [
+        "REQ-013",
+        "REQ-031"
+      ],
+      "acceptance_ids": [
+        "AC-013",
+        "AC-031"
+      ],
+      "outcome": "30 exact financial journeys each assert literal current/prior issuer amounts, 30.00% and 33.33%, period replacement and source-cell provenance",
+      "evidence": [
+        "results.json"
+      ]
+    },
+    {
+      "tickets": [
+        "T01",
+        "T03",
+        "T10",
+        "T11"
+      ],
+      "requirements": [
+        "REQ-001",
+        "REQ-020",
+        "REQ-026"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-020",
+        "AC-026"
+      ],
+      "outcome": "Reset omits prior context, same-browser sign-out/login transitions, operational-role absence of research fields, repaired delayed-session and delayed-script sign-out windows, separate Standards/Spec review",
+      "evidence": [
+        "results.json",
+        "session-ready-before-fix.json",
+        "session-ready-after-loading-guard.json",
+        "action-script-red.json",
+        "action-script-green.json",
+        "../../docs/demo-script-review.md"
+      ]
+    }
+  ],
+  "limits": "Automated local fixture behavior; original acceptance, human accessibility, representative performance and release gates are not promoted."
+}

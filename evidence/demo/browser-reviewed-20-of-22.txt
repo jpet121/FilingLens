@@ -1,0 +1,239 @@
+Chrome / analyst: passed
+Chrome / analyst2: passed
+Chrome / analyst3: passed
+Chrome / analyst4: passed
+Chrome / analyst5: passed
+Chrome / compliance: passed
+Chrome / operator: passed
+Chrome / outsider: passed
+Chrome / owner: passed
+Chrome / supervisor: passed
+Chrome / supervisor2: passed
+Edge / analyst: passed
+Edge / analyst2: passed
+Edge / analyst3: passed
+Edge / analyst4: passed
+Edge / analyst5: passed
+Edge / compliance: passed
+Edge / operator: failed
+Edge / outsider: failed
+Edge / owner: passed
+Edge / supervisor: passed
+Edge / supervisor2: passed
+{
+  "verdict": "failed",
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "analyst",
+      "queries": 26,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "analyst2",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "analyst3",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "analyst4",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "analyst5",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "compliance",
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "operator",
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "outsider",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "owner",
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "supervisor",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor_id": "supervisor2",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "analyst",
+      "queries": 26,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "analyst2",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "analyst3",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "analyst4",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "analyst5",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "compliance",
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "operator",
+      "verdict": "failed",
+      "failure_type": "AssertionError",
+      "stage": "administration"
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "outsider",
+      "verdict": "failed",
+      "failure_type": "AssertionError",
+      "stage": "prepared-brief"
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "owner",
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "supervisor",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "actor_id": "supervisor2",
+      "queries": 2,
+      "verdict": "passed",
+      "guide_320px": "passed",
+      "axe_violations": [],
+      "javascript_error_count": 0
+    }
+  ],
+  "scope": "Local fictional rehearsal in native browsers; automated checks are not human accessibility or application acceptance."
+}

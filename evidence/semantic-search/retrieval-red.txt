@@ -1,0 +1,23 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_semantic_retrieval_finds_paraphrased_evidence_without_inventing_a_claim _
+
+desk = (<starlette.testclient.TestClient object at 0x0000020E81A686E0>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-145/test_semantic_retrieval_finds_0')
+
+    def test_semantic_retrieval_finds_paraphrased_evidence_without_inventing_a_claim(desk,tmp_path):
+        client,credentials=desk
+        source=dict(json.loads(Path('fixtures/F1.json').read_text()),evidence_id='CYBER',logical_id='CYBER',
+            content='Intruders encrypted factory computers. Production stopped for three days during recovery of the affected systems.')
+        path=tmp_path/'cyber.json';path.write_text(json.dumps(source));cli('ingest','--file',str(path))
+        sign_in(client,credentials)
+        body=dict(question='ransomware disrupted manufacturing?',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        result=client.post('/api/v1/queries',headers={'Idempotency-Key':'cyber'},json=body).json()
+>       assert result['search_results'][0]['evidence']['metadata']['evidence_id']=='CYBER'
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       IndexError: list index out of range
+
+tests\test_semantic_search.py:50: IndexError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_semantic_retrieval_finds_paraphrased_evidence_without_inventing_a_claim
+1 failed, 3 deselected in 5.80s

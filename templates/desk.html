@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% block content %}
+{% if not actor %}
+<div class="signin-layout">
+  <div class="signin-story">
+    <p class="eyebrow">The evidence comes first</p>
+    <p class="signin-display">A clearer view.<br><span>Every filing.</span></p>
+    <p class="signin-description">Find what changed, follow the source, and bring a well-supported answer to your next review.</p>
+    <div class="signin-features"><p><strong>Ask naturally</strong><span>Search disclosures in your own words.</span></p><p><strong>Check the evidence</strong><span>Inspect the exact passages and financial cells.</span></p><p><strong>Build a trusted brief</strong><span>Confirm material claims before review.</span></p></div>
+  </div>
+  <section class="surface signin-card" aria-labelledby="signin-heading">
+    <p class="eyebrow">Welcome back</p>
+    <h1 id="signin-heading">Sign in to the research desk</h1>
+    <p class="subtle">Use your local FilingLens account.</p>
+    <form id="login-form">
+      <label for="username">Username</label><input id="username" name="username" autocomplete="username" required />
+      <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required />
+      <button>Sign in</button>
+    </form>
+    <p class="signin-footnote">Your account determines the issuers and workspace views available to you.</p>
+  </section>
+</div>
+{% else %}
+{% if actor.role in ['analyst','supervisor'] %}
+<section class="surface research-composer" aria-labelledby="research-heading">
+  <div class="section-heading"><div><p class="eyebrow">Research desk</p><h1 id="research-heading" tabindex="-1">Issuer research</h1><p class="subtle">Ask a question. Inspect the source. Build your brief.</p></div><span class="workspace-tag">Source-backed research</span></div>
+  <div class="issuer-lookup">
+    <label for="issuer-alias">Find issuer by CIK, symbol or name</label>
+    <div class="issuer-input-row"><input id="issuer-alias" maxlength="128" placeholder="Company name, symbol or CIK" /><button type="button" id="resolve-issuer" class="secondary">Find issuer</button></div>
+    <div id="issuer-matches" role="status" aria-live="polite"></div>
+    <p id="issuer-search-help" class="field-help">Type a name fragment or typo, then confirm a suggestion. Alt+Down opens suggestions; Escape closes them.</p>
+    <div id="issuer-suggestions" role="region" aria-label="Issuer suggestions" hidden></div>
+  </div>
+  <form id="research-form">
+    <div class="completion-anchor question-composer">
+      <label for="question">Research question <span id="question-count">0 / 2,000</span></label>
+      <textarea id="question" name="question" rows="3" required placeholder="What changed in full-year revenue guidance?"></textarea>
+      <div id="question-suggestions" role="region" aria-label="Research suggestions" hidden></div>
+    </div>
+    <p id="question-search-help" class="field-help">Suggestions use your permitted sources. Alt+Down opens suggestions; Escape closes them. Follow-ups use your last result with the same filters; Reset starts again.</p>
+    <div class="fields scope-toolbar">
+      <div><label for="issuers">Issuer</label><select id="issuers" name="issuer_ids" multiple required>{% for issuer in issuers %}<option value="{{ issuer.issuer_id }}" {{ 'selected' if loop.first else '' }}>{{ issuer.legal_name }} · {{ issuer.cik }}</option>{% endfor %}</select></div>
+      <div class="date-scope"><label for="cutoff">UTC cutoff</label><input id="cutoff" name="as_of_utc" value="{{ default_cutoff }}" required /><label for="zone">Display time zone</label><select id="zone" name="display_timezone"><option>America/Chicago</option><option>UTC</option><option>America/New_York</option></select></div>
+      <div><label for="sources">Source types</label><select id="sources" name="source_types" multiple required><option value="8-K" selected>8-K and amendments</option><option value="10-Q" selected>10-Q and amendments</option><option value="10-K">10-K and amendments</option><option value="news" selected>News</option></select></div>
+    </div>
+    <div class="actions composer-actions"><button id="run">Run research <svg viewBox="0 0 20 20" aria-hidden="true" focusable="false"><path d="M4 10h12m-5-5 5 5-5 5"/></svg></button><button type="reset" class="secondary">Reset</button><button type="button" id="dismiss" class="secondary" hidden>Dismiss pending display</button></div>
+  </form>
+</section>
+{% else %}
+<section class="workspace-intro"><p class="eyebrow">Your workspace</p><h1 id="research-heading" tabindex="-1">Operations and evidence</h1><p class="subtle">Choose an authorized workspace view from the navigation.</p></section>
+{% endif %}
+<section id="results" aria-label="Research results"></section>
+<section id="secondary" aria-label="Workspace details"></section>
+{% endif %}
+{% endblock %}

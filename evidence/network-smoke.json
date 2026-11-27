@@ -1,0 +1,29 @@
+{
+  "transport": "Actual loopback HTTPS; certificate/IP SAN verified",
+  "restart": "Stopped database and application, restarted via shipped driver",
+  "cases": [
+    {
+      "question": "What is full-year revenue guidance?",
+      "http_status": 200,
+      "terminal_status": "answered",
+      "expected": "answered",
+      "query_id": "fd31585dd5fb8ecd09beb208e7fb5198"
+    },
+    {
+      "question": "Compare Q2 revenue year-over-year",
+      "http_status": 200,
+      "terminal_status": "answered",
+      "expected": "answered",
+      "query_id": "6d78179c3101e300e8ab17e893e4d003"
+    },
+    {
+      "question": "What is Q3 revenue year-over-year change?",
+      "http_status": 200,
+      "terminal_status": "abstained",
+      "expected": "abstained",
+      "query_id": "692547a4902ce05e69a623b882fd1a43"
+    }
+  ],
+  "openapi_valid": true,
+  "credentials_in_receipt": false
+}

@@ -1,0 +1,18 @@
+{
+  "host": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.5",
+  "documents": 15000,
+  "concurrent_users": 5,
+  "phases": [
+    "answer",
+    "search_only"
+  ],
+  "metric_methods": "HTTP request arrival to complete JSON body, nearest-rank P95 of five simultaneous requests per phase",
+  "policy": "seeded edgar/news rights; five distinct analyst accounts; synthesis disabled by separate Operator for search phase",
+  "source_distribution": "Fictional generated revenue-noise passages plus public development fixtures; not representative firm content",
+  "targets": {
+    "answer_http_p95_seconds": 12,
+    "search_http_p95_seconds": 2
+  },
+  "declared_at": "2026-11-27T05:34:02.560693+00:00"
+}

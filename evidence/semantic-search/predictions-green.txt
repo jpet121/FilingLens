@@ -1,0 +1,19 @@
+.....F                                                                   [100%]
+================================== FAILURES ===================================
+_ test_predictions_are_scoped_to_current_eligible_sources_and_research_roles __
+
+desk = (<starlette.testclient.TestClient object at 0x000001B465A06330>, <generated local test credentials>)
+
+    def test_predictions_are_scoped_to_current_eligible_sources_and_research_roles(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        body=dict(question='where are sal',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        response=client.post('/api/v1/search/suggestions',json=body)
+        assert response.status_code==200,response.text
+>       assert any('guidance' in text.lower() for text in response.json()['suggestions'])
+E       assert False
+E        +  where False = any(<generator object test_predictions_are_scoped_to_current_eligible_sources_and_research_roles.<locals>.<genexpr> at 0x000001B469675B60>)
+
+tests\test_semantic_search.py:74: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_predictions_are_scoped_to_current_eligible_sources_and_research_roles
+1 failed, 5 passed in 18.82s

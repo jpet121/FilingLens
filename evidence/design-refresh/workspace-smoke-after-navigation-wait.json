@@ -1,0 +1,39 @@
+{
+  "scope": "Actual local UI; automated evidence does not establish application acceptance or full WCAG conformance",
+  "passed": 2,
+  "failed": 0,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "outsider",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    }
+  ]
+}

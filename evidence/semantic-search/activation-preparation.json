@@ -1,0 +1,11 @@
+{
+  "encrypted_backup_created": true,
+  "backup_sha256": "da8547d26c136f6d2ad257a1f702f4086e23c13208fe2ea56c00936efa20848e",
+  "credentials_file_preserved": true,
+  "accounts": 11,
+  "index": {
+    "indexed_source_versions": 114,
+    "model": "all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "scope": "local experimental runtime; no release or acceptance"
+}

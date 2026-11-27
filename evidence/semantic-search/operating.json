@@ -1,0 +1,185 @@
+{
+  "scope": "synthetic engineering HTTP completion only; no firm/acceptance certification",
+  "index": {
+    "indexed_source_versions": 15000,
+    "model": "all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "documents": 15000,
+  "concurrent_distinct_users": 5,
+  "method": "nearest-rank P95 of five simultaneous complete HTTP responses; pinned local encoder warmed once",
+  "warmup": {
+    "actor_id": "analyst",
+    "status_code": 200,
+    "status": "answered",
+    "seconds": 3.4967585999984294,
+    "retrieval_stage": "hybrid_semantic",
+    "claims": 1,
+    "suggestions": 0,
+    "status_reason": null
+  },
+  "rows": [
+    {
+      "actor_id": "analyst",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 2.2693179000052623,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 1,
+      "suggestions": 0,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst2",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 1.961867699996219,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 1,
+      "suggestions": 0,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst3",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 2.0424523999972735,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 1,
+      "suggestions": 0,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst4",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 2.2162433000048622,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 1,
+      "suggestions": 0,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst5",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 2.1103027000062866,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 1,
+      "suggestions": 0,
+      "status_reason": null
+    }
+  ],
+  "p95_seconds": 2.2693179000052623,
+  "answer_target_seconds": 12,
+  "answer_target_met": true,
+  "predictions": [
+    {
+      "actor_id": "analyst",
+      "status_code": 200,
+      "status": null,
+      "seconds": 0.8228025999997044,
+      "retrieval_stage": null,
+      "claims": 0,
+      "suggestions": 1,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst2",
+      "status_code": 200,
+      "status": null,
+      "seconds": 0.8286196999979438,
+      "retrieval_stage": null,
+      "claims": 0,
+      "suggestions": 1,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst3",
+      "status_code": 200,
+      "status": null,
+      "seconds": 0.9626103999908082,
+      "retrieval_stage": null,
+      "claims": 0,
+      "suggestions": 1,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst4",
+      "status_code": 200,
+      "status": null,
+      "seconds": 1.0184570000128588,
+      "retrieval_stage": null,
+      "claims": 0,
+      "suggestions": 1,
+      "status_reason": null
+    },
+    {
+      "actor_id": "analyst5",
+      "status_code": 200,
+      "status": null,
+      "seconds": 0.8717716999963159,
+      "retrieval_stage": null,
+      "claims": 0,
+      "suggestions": 1,
+      "status_reason": null
+    }
+  ],
+  "prediction_p95_seconds": 1.0184570000128588,
+  "prediction_target_seconds": 2,
+  "prediction_target_met": true,
+  "search_only_rows": [
+    {
+      "actor_id": "analyst",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 2.0946456999954535,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0,
+      "suggestions": 0,
+      "status_reason": "SYNTHESIS_DISABLED"
+    },
+    {
+      "actor_id": "analyst2",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 2.0305860999942524,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0,
+      "suggestions": 0,
+      "status_reason": "SYNTHESIS_DISABLED"
+    },
+    {
+      "actor_id": "analyst3",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.8880716999992728,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0,
+      "suggestions": 0,
+      "status_reason": "SYNTHESIS_DISABLED"
+    },
+    {
+      "actor_id": "analyst4",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.961491300011403,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0,
+      "suggestions": 0,
+      "status_reason": "SYNTHESIS_DISABLED"
+    },
+    {
+      "actor_id": "analyst5",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.772910600004252,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0,
+      "suggestions": 0,
+      "status_reason": "SYNTHESIS_DISABLED"
+    }
+  ],
+  "search_only_p95_seconds": 2.0946456999954535,
+  "search_only_target_seconds": 2,
+  "search_only_target_met": false
+}

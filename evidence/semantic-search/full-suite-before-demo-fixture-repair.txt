@@ -1,0 +1,35 @@
+..................................................................F..... [ 47%]
+........................................................................ [ 95%]
+.......                                                                  [100%]
+================================== FAILURES ===================================
+___ test_demo_preflight_blocks_corrected_evidence_in_actionable_saved_work ____
+
+desk = (<starlette.testclient.TestClient object at 0x00000288CD218270>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-171/test_demo_preflight_blocks_cor0')
+
+    def test_demo_preflight_blocks_corrected_evidence_in_actionable_saved_work(
+        desk, tmp_path
+    ):
+        import subprocess, sys
+    
+        client, credentials = desk
+        cli(
+            "prepare-demo",
+            "--new-run",
+            *authorized_file(tmp_path, credentials, "compliance")
+        )
+        sign_in(client, credentials)
+        info = client.get("/api/v1/demo/status").json()
+        draft = next(item for item in info["briefs"] if item["status"] == "draft")
+        brief = client.get("/api/v1/briefs/" + draft["brief_id"]).json()
+        identity = brief["answer"]["claims"][0]["evidence_ids"][0]
+        corpus = json.loads(Path("fixtures/demo/corpus.json").read_text(encoding="utf-8"))
+>       original = next(
+            record for record in corpus["sources"] if record["evidence_id"] == identity
+        )
+E       StopIteration
+
+tests\test_demo_data.py:300: StopIteration
+=========================== short test summary info ===========================
+FAILED tests/test_demo_data.py::test_demo_preflight_blocks_corrected_evidence_in_actionable_saved_work
+1 failed, 150 passed in 1124.79s (0:18:44)

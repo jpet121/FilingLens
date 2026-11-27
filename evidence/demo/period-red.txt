@@ -1,0 +1,40 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_________ test_unspecified_year_uses_latest_eligible_financial_period _________
+
+desk = (<starlette.testclient.TestClient object at 0x000002F10064F0E0>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-108/test_unspecified_year_uses_lat0')
+
+    def test_unspecified_year_uses_latest_eligible_financial_period(desk,tmp_path):
+        client,credentials=desk
+        base=json.loads(Path('fixtures/Q2.json').read_text())
+        for year,identity in [(2025,'A-OLDER-Q2'),(2026,'Z-LATEST-Q2')]:
+            raw=base['content'].replace('2025','PRIOR').replace('2026',str(year)).replace('PRIOR',str(year-1))
+            source=dict(base,evidence_id=identity,logical_id=identity,content=raw,
+                publication_or_acceptance_at=f'{year}-07-31T12:00:00Z',verified_available_at=f'{year}-07-31T12:00:00Z',observed_at=f'{year}-07-31T12:00:00Z')
+            path=tmp_path/(identity+'.json');path.write_text(json.dumps(source));cli('ingest','--file',str(path))
+        sign_in(client,credentials)
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'latest-quarter'},json={
+            'question':'Compare Q2 revenue year-over-year','issuer_ids':['alder'],
+            'as_of_utc':'2026-11-20T18:00:00Z','display_timezone':'UTC','source_types':['10-Q']})
+        assert response.status_code==200,response.text
+        result=response.json()
+        assert result['status']=='answered'
+>       assert result['computations'][0]['current']['period_end']=='2026-06-30'
+E       AssertionError: assert '2025-06-30' == '2026-06-30'
+E         
+E         - 2026-06-30
+E         ?    ^
+E         + 2025-06-30
+E         ?    ^
+
+tests\test_demo_claims.py:70: AssertionError
+============================== warnings summary ===============================
+..\..\work\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_demo_claims.py::test_unspecified_year_uses_latest_eligible_financial_period
+1 failed, 2 deselected, 1 warning in 4.27s

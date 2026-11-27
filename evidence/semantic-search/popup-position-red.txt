@@ -1,0 +1,1 @@
+{"passed": 0, "failed": 1, "rows": [{"browser": "Chrome", "version": "158.0.8127.88", "actor_id": "analyst", "passed": false, "stage": "typo direct answer", "failure": "AssertionError", "observed_outcome": "cleared", "error_visible": false, "query_requests": [], "query_responses": [], "fence_failures": []}]}

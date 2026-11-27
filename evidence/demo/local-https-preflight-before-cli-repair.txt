@@ -1,0 +1,2 @@
+READY: 222 checks passed, 0 failed across 11 users.
+Receipt: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\final-runtime\data\demo\preflight-20261127T164751916654Z.json

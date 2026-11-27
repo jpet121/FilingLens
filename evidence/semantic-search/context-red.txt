@@ -1,0 +1,21 @@
+.F                                                                       [100%]
+================================== FAILURES ===================================
+_______ test_followup_uses_only_explicit_same_author_compatible_context _______
+
+desk = (<starlette.testclient.TestClient object at 0x000001AB4B7AF4D0>, <generated local test credentials>)
+
+    def test_followup_uses_only_explicit_same_author_compatible_context(desk):
+        client,credentials=desk;cli('ingest','--file','fixtures/Q2.json');sign_in(client,credentials)
+        body=dict(question='Compare Q2 revenue year over year',issuer_ids=['alder'],as_of_utc='2026-07-01T12:00:00Z',display_timezone='UTC',source_types=['10-Q'])
+        first=client.post('/api/v1/queries',headers={'Idempotency-Key':'first'},json=body).json()
+        follow=dict(body,question='how much did it go up?',context_query_id=first['query_id'])
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'follow'},json=follow)
+>       assert response.status_code==200,response.text
+E       AssertionError: {"error_code":"VALIDATION_ERROR","message":"Correct the indicated fields.","field_errors":[{"field":"request","code":"UNKNOWN_FIELD"}],"trace_id":"828ee55a0beef45b7339838964bdf24a"}
+E       assert 422 == 200
+E        +  where 422 = <Response [422 Unprocessable Content]>.status_code
+
+tests\test_semantic_search.py:87: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_followup_uses_only_explicit_same_author_compatible_context
+1 failed, 1 passed, 5 deselected in 8.42s

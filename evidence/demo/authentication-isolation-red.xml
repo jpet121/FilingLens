@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="4.794" timestamp="2026-11-27T11:08:08.028502-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_connection_resilience" name="test_one_stalled_authenticated_lookup_does_not_freeze_another_user" time="4.506"><failure message="TimeoutError">desk = (&lt;starlette.testclient.TestClient object at 0x000001FC79AEB620&gt;, &lt;generated local test credentials&gt;)
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001FC799CE190&gt;
+
+    def test_one_stalled_authenticated_lookup_does_not_freeze_another_user(desk, monkeypatch):
+        client, credentials = desk
+        sign_in(client, credentials)
+        cookie = client.cookies.get("filinglens_session")
+        with stalled_first_handshake(os.environ["FILINGLENS_DSN"]) as (dsn, first):
+            monkeypatch.setenv("FILINGLENS_DSN", dsn)
+            with TestClient(create_app(), base_url="https://testserver") as shared:
+                with ThreadPoolExecutor(max_workers=2) as executor:
+                    delayed = executor.submit(shared.get, "/api/v1/session", headers={"Cookie": "filinglens_session=" + cookie})
+                    assert first.wait(timeout=3)
+                    independent = executor.submit(shared.get, "/")
+                    # The first database handshake lasts two seconds; an unrelated page must not wait for it.
+&gt;                   response = independent.result(timeout=1.2)
+                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests\test_connection_resilience.py:90: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+self = None, timeout = 1.2
+
+    def result(self, timeout=None):
+        """Return the result of the call that the future represents.
+    
+        Args:
+            timeout: The number of seconds to wait for the result if the future
+                isn't done. If None, then there is no limit on the wait time.
+    
+        Returns:
+            The result of the call that the future represents.
+    
+        Raises:
+            CancelledError: If the future was cancelled.
+            TimeoutError: If the future didn't finish executing before the given
+                timeout.
+            Exception: If the call raised then that exception will be raised.
+        """
+        try:
+            with self._condition:
+                if self._state in [CANCELLED, CANCELLED_AND_NOTIFIED]:
+                    raise CancelledError()
+                elif self._state == FINISHED:
+                    return self.__get_result()
+    
+                self._condition.wait(timeout)
+    
+                if self._state in [CANCELLED, CANCELLED_AND_NOTIFIED]:
+                    raise CancelledError()
+                elif self._state == FINISHED:
+                    return self.__get_result()
+                else:
+&gt;                   raise TimeoutError()
+E                   TimeoutError
+
+C:\Users\jpetr\AppData\Local\Python\pythoncore-3.14-64\Lib\concurrent\futures\_base.py:452: TimeoutError</failure></testcase></testsuite></testsuites>

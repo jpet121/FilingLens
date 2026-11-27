@@ -1,0 +1,35 @@
+{
+  "scope": "Isolated actual PostgreSQL/HTTPS operator and owner UI; no signed approval fabricated, main workspace never paused, no acceptance/release gate opened",
+  "passed": 0,
+  "failed": 2,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "schema": "fl_ui_gate_031a39dddccc41f8",
+      "isolated_from_main": true,
+      "passed": false,
+      "stage": "operator pause",
+      "failure_type": "AssertionError",
+      "diagnostic": "Locator expected to contain text 'Isolated UI pause and restoration-gate rehearsal'\nActual value: None\nError: element(s) not found \nCall log:\n  - Expect \"to_contain_text\" locator(\"#ops-panel\") with timeout 20000ms\n  - waiting for locator(\"#ops-panel\")\n    4 \u00d7 locator resolved to <article id=\"ops-panel\" class=\"surface\" data-version=\"0\" data-incident-id=\"\">\u2026</article>\n      - unexpected value \"\n  Service workspaceOperationsLocal environment\n  Synthesis: enabled \u00b7 No active stop\n  Replay spend \u00b7 settled$0.00Reserved / monthly cap$0.00 / $100.00Queued work0\n  Source checkpointsedgar2026-11-27T21:52:59.021080Znews2026-11-27T21:52:59.043108Z\n  Ingestion jobsNo queued or failed jobs.\n  Reason to pause synthesisPause synthesis\n  \n\"\n    3 \u00d7 locator resolved to <article id=\"ops-panel\" class=\"surface\" data-version=\"1\" data-incident-id=\"7dd40c6fbd501370e781dd441e3be212\">\u2026</article>\n      - unexpected value \"\n  Service workspaceOperationsLocal environment\n  Synthesis: manual pause \u00b7 MANUAL_PAUSE\n  Replay spend \u00b7 settled$0.00Reserved / monthly cap$0.00 / $100.00Queued work0\n  Source checkpointsedgar2026-11-27T21:52:59.021080Znews2026-11-27T21:52:59.043108Z\n  Ingestion jobsNo queued or failed jobs.\n  Reason to pause synthesisPause synthesis\n  \n\"\n\nAria snapshot:\n- link \"Skip to research\":\n  - /url: \"#workspace\"\n- banner:\n  - link \"FilingLens home\":\n    - /url: /ui/research\n    - strong: FilingLens\n    - text: Research. Evidence. Clarity.\n  - paragraph: operator Operator\n  - text: Local experimental workspace \u00b7 Fictional filing/news examples \u00b7 Replayed synthesis\n- navigation \"Workspace\":\n  - text: Workspace\n  - button \"Operations\"\n  - link \"Demo guide\":\n    - /url: /ui/demo-guide\n  - button \"Sign out\"\n  - paragraph: A clear answer. A traceable source.\n- main:\n  - status: Access or servi",
+      "pause_statuses": [
+        200
+      ],
+      "error_visible": false,
+      "ops_visible": false
+    },
+    {
+      "browser": "Edge",
+      "schema": "fl_ui_gate_4c1013dfbc9b4d3a",
+      "isolated_from_main": true,
+      "passed": false,
+      "stage": "operator pause",
+      "failure_type": "AssertionError",
+      "diagnostic": "Locator expected to contain text 'Isolated UI pause and restoration-gate rehearsal'\nActual value: None\nError: element(s) not found \nCall log:\n  - Expect \"to_contain_text\" locator(\"#ops-panel\") with timeout 20000ms\n  - waiting for locator(\"#ops-panel\")\n    4 \u00d7 locator resolved to <article id=\"ops-panel\" class=\"surface\" data-version=\"0\" data-incident-id=\"\">\u2026</article>\n      - unexpected value \"\n  Service workspaceOperationsLocal environment\n  Synthesis: enabled \u00b7 No active stop\n  Replay spend \u00b7 settled$0.00Reserved / monthly cap$0.00 / $100.00Queued work0\n  Source checkpointsedgar2026-11-27T21:53:27.116640Znews2026-11-27T21:53:27.133314Z\n  Ingestion jobsNo queued or failed jobs.\n  Reason to pause synthesisPause synthesis\n  \n\"\n    3 \u00d7 locator resolved to <article id=\"ops-panel\" class=\"surface\" data-version=\"1\" data-incident-id=\"32d9037662443c68e62f6f712a35ff9c\">\u2026</article>\n      - unexpected value \"\n  Service workspaceOperationsLocal environment\n  Synthesis: manual pause \u00b7 MANUAL_PAUSE\n  Replay spend \u00b7 settled$0.00Reserved / monthly cap$0.00 / $100.00Queued work0\n  Source checkpointsedgar2026-11-27T21:53:27.116640Znews2026-11-27T21:53:27.133314Z\n  Ingestion jobsNo queued or failed jobs.\n  Reason to pause synthesisPause synthesis\n  \n\"\n\nAria snapshot:\n- link \"Skip to research\":\n  - /url: \"#workspace\"\n- banner:\n  - link \"FilingLens home\":\n    - /url: /ui/research\n    - strong: FilingLens\n    - text: Research. Evidence. Clarity.\n  - paragraph: operator Operator\n  - text: Local experimental workspace \u00b7 Fictional filing/news examples \u00b7 Replayed synthesis\n- navigation \"Workspace\":\n  - text: Workspace\n  - button \"Operations\"\n  - link \"Demo guide\":\n    - /url: /ui/demo-guide\n  - button \"Sign out\"\n  - paragraph: A clear answer. A traceable source.\n- main:\n  - status: Access or servi",
+      "pause_statuses": [
+        200
+      ],
+      "error_visible": false,
+      "ops_visible": false
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "scope": "Actual local UI; automated evidence does not establish application acceptance or full WCAG conformance",
+  "passed": 4,
+  "failed": 0,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst",
+      "phase": "result-position",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "result_top": 100.359375,
+      "header_bottom": 80,
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "outsider",
+      "phase": "result-position",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "result_top": 100.359375,
+      "header_bottom": 80,
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "analyst",
+      "phase": "result-position",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "result_top": 100.359375,
+      "header_bottom": 80,
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "outsider",
+      "phase": "result-position",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "result_top": 100.359375,
+      "header_bottom": 80,
+      "javascript_error_count": 0
+    }
+  ]
+}

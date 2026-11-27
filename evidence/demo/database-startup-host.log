@@ -1,0 +1,5 @@
+Request failed: trace=798b9fdf0137840dfa0dff5d6891de95 category=OperationalError
+2026-11-27 09:15:38.762 CST [16552] LOG:  could not reserve shared memory region (addr=0000026D771A0000) for child 0000000000001434: error code 487
+2026-11-27 09:19:11.313 CST [16552] LOG:  could not reserve shared memory region (addr=0000026D771A0000) for child 00000000000013A8: error code 487
+2026-11-27 10:36:05.411 CST [16552] LOG:  could not reserve shared memory region (addr=0000026D00000000) for child 00000000000011A4: error code 487
+2026-11-27 10:51:38.827 CST [16552] LOG:  could not reserve shared memory region (addr=0000026D00000000) for child 00000000000010A0: error code 487

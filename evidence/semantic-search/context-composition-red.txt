@@ -1,0 +1,26 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____ test_relative_followup_never_rewrites_quoted_years_or_operator_values ____
+
+desk = (<starlette.testclient.TestClient object at 0x0000023075552270>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-158/test_relative_followup_never_r0')
+
+    def test_relative_followup_never_rewrites_quoted_years_or_operator_values(desk,tmp_path):
+        client, credentials = desk
+        source=dict(json.loads(Path('fixtures/F1.json').read_text()),evidence_id='URL',logical_id='URL',original_url='https://www.sec.gov/Archives/fictional-source.pdf')
+        path=tmp_path/'url.json';path.write_text(json.dumps(source));cli('ingest','--file',str(path))
+        sign_in(client,credentials)
+        body=dict(question='guidance site:sec.gov',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        first=client.post('/api/v1/queries',headers={'Idempotency-Key':'url-first'},json=body).json()
+        assert [x['evidence']['metadata']['evidence_id'] for x in first['search_results']]==['URL']
+        follow=client.post('/api/v1/queries',headers={'Idempotency-Key':'url-follow'},json=dict(body,question='what about that?',context_query_id=first['query_id'])).json()
+>       assert [x['evidence']['metadata']['evidence_id'] for x in follow['search_results']]==['URL']
+E       AssertionError: assert [] == ['URL']
+E         
+E         Right contains one more item: 'URL'
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:383: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_relative_followup_never_rewrites_quoted_years_or_operator_values
+1 failed, 18 deselected in 6.35s

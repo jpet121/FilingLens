@@ -1,0 +1,9 @@
+{
+  "openapi": "3.1.2",
+  "validator": "openapi-spec-validator",
+  "valid": true,
+  "paths": 29,
+  "query_terminal_variants": 5,
+  "request_models": "strict, unknown fields rejected",
+  "scope": "Generated implemented HTTP contract; frozen proposed contract untouched"
+}

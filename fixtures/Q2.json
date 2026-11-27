@@ -1,0 +1,17 @@
+{
+  "evidence_id": "Q2",
+  "source_id": "edgar",
+  "issuer_id": "alder",
+  "source_type": "10-Q",
+  "item_id": "0000123456-26-000040",
+  "locator": "Consolidated financial statements",
+  "publisher_or_form": "10-Q (fictional development fixture)",
+  "publication_or_acceptance_at": "2026-06-01T09:40:00Z",
+  "verified_available_at": "2026-06-01T09:40:00Z",
+  "observed_at": "2026-06-01T09:41:00Z",
+  "content": "<!doctype html><html lang=\"en\"><body><h1>Consolidated financial results</h1><p>USD in millions</p><table><caption>Consolidated statements of operations</caption><thead><tr><th rowspan=\"2\">Metric</th><th colspan=\"2\">Three months ended June 30</th><th colspan=\"2\">Six months ended June 30</th></tr><tr><th>2026</th><th>2025</th><th>2026</th><th>2025</th></tr></thead><tbody><tr><th>Revenue</th><td>12</td><td>10</td><td>22</td><td>19</td></tr><tr><th>Segment revenue</th><td>3</td><td>2</td><td>6</td><td>5</td></tr></tbody></table><p>Footnotes: none applicable.</p></body></html>\n",
+  "mode": "recorded",
+  "proof_kind": "authenticated_metadata",
+  "logical_id": "ALDER-Q2",
+  "section": "results"
+}

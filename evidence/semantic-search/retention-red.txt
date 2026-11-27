@@ -1,0 +1,29 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+____ test_retention_redacts_interpretations_in_empty_followup_descendants _____
+
+desk = (<starlette.testclient.TestClient object at 0x000002BDA7982270>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-160/test_retention_redacts_interpr0')
+
+    def test_retention_redacts_interpretations_in_empty_followup_descendants(desk,tmp_path):
+        from test_administration import authorized_file
+        client, credentials = desk
+        sign_in(client, credentials)
+        body=dict(question='What is full-year revenue guidance?',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        first=client.post('/api/v1/queries',headers={'Idempotency-Key':'retention-first'},json=body).json()
+        follow=client.post('/api/v1/queries',headers={'Idempotency-Key':'retention-follow'},json=dict(body,question='what about that "xzqv992_unindexed_string"?',context_query_id=first['query_id'])).json()
+        assert follow['search_results']==[]
+        assert follow['understanding']['context_query_id']==first['query_id']
+        change=tmp_path/'policy.json';change.write_text(json.dumps({'source_id':'edgar','changes':{'retain':False,'hold':False}}))
+        cli('policy','--file',str(change),*authorized_file(tmp_path,credentials,'compliance'))
+        cli('cleanup',*authorized_file(tmp_path,credentials,'operator'))
+        reopened=client.get('/api/v1/queries/'+follow['query_id']).json()
+>       assert reopened.get('understanding') is None
+E       assert {'original_question': 'what about that "xzqv992_unindexed_string"?', 'interpreted_question': 'Full-year revenue guidan..._unindexed_string"?', 'intent': 'guidance', 'engine': 'all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41', ...} is None
+E        +  where {'original_question': 'what about that "xzqv992_unindexed_string"?', 'interpreted_question': 'Full-year revenue guidan..._unindexed_string"?', 'intent': 'guidance', 'engine': 'all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41', ...} = <built-in method get of dict object at 0x000002BDBF472C00>('understanding')
+E        +    where <built-in method get of dict object at 0x000002BDBF472C00> = {'query_id': '4b2c6c7d028137292b355744434a3fd6', 'resolved_issuers': [{'issuer_id': 'alder', 'cik': '0000123456', 'leg...tion_notices': [{'code': 'COVERAGE_INCOMPLETE', 'message': 'Requested source coverage is incomplete or stale.'}]}, ...}.get
+
+tests\test_semantic_search.py:441: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_retention_redacts_interpretations_in_empty_followup_descendants
+1 failed, 19 deselected in 7.22s

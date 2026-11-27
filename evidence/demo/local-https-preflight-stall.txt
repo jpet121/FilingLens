@@ -1,0 +1,5 @@
+BLOCKED: 219 checks passed, 3 failed across 11 users.
+analyst2 / alder/quick-timeline: ReadTimeout
+analyst2 / alder/type-10K: ConnectTimeout
+analyst2 / alder/type-10KA: ConnectTimeout
+Receipt: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\final-runtime\data\demo\preflight-20261127T170351084309Z.json

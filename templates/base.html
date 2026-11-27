@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b0e11" />
+    <title>{% block title %}FilingLens — Research desk{% endblock %}</title>
+    <link rel="stylesheet" href="/static/desk.css" />
+    {% block script %}<script defer src="/static/desk.js"></script>{% endblock %}
+  </head>
+  <body class="{{ 'signed-in' if actor else 'signed-out' }} {{ 'guide-page' if on_guide else '' }}">
+    <a class="skip" href="#{{ 'demo-main' if on_guide else 'workspace' }}">Skip to {{ 'demo guide' if on_guide else 'research' }}</a>
+    <header class="app-header">
+      <a class="brand" href="{{ '/ui/research' if actor else '/' }}" aria-label="FilingLens home">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true" focusable="false"><path d="M8 5h15l5 5v12M8 5v26h12M13 12h8M13 18h6"/><circle cx="24" cy="25" r="6"/><path d="m28.5 29.5 4 4"/></svg>
+        <span><strong>FilingLens</strong><span class="brand-caption">Research. Evidence. Clarity.</span></span>
+      </a>
+      <div class="header-tools">
+        <p id="identity">{% if actor %}<span class="identity-name">{{ actor.id }}</span><span class="role-badge">{{ actor.role|title }}</span>{% else %}<span class="identity-name">Your research workspace</span>{% endif %}</p>
+        <div class="mode">Local experimental workspace · Fictional filing/news examples · Replayed synthesis</div>
+      </div>
+    </header>
+    {% if actor %}
+    <nav class="workspace-nav" aria-label="Workspace">
+      <span class="nav-caption">Workspace</span>
+      {% if on_guide %}
+      <a href="/ui/research">Return to workspace</a>
+      <a href="#guide-role">Your role</a>
+      {% if demo.briefs %}<a href="#guide-work">Prepared work</a>{% endif %}
+      {% if demo.recipes %}<a href="#guide-recipes">Demo phrases</a>{% endif %}
+      <a href="#guide-recording">Before recording</a>
+      {% else %}
+      {% if actor.role in ['analyst','supervisor'] %}
+      <a id="research-link" href="/ui/research" aria-current="page">Research</a>
+      <button id="my-briefs">My briefs</button>
+      {% endif %}
+      {% if actor.role == 'supervisor' %}<button id="review-queue">Review queue</button>{% endif %}
+      {% if actor.role in ['operator','compliance','owner'] %}<button id="operations">Operations</button>{% endif %}
+      {% if actor.role in ['compliance','owner'] %}<button id="evaluations">Evaluation evidence</button><button id="audit">Audit</button>{% endif %}
+      <a href="/ui/demo-guide">Demo guide</a>
+      <button id="logout" disabled>Sign out</button>
+      {% endif %}
+      <p class="nav-note">A clear answer.<br>A traceable source.</p>
+    </nav>
+    {% endif %}
+    <main id="{{ 'demo-main' if on_guide else 'workspace' }}" class="workspace">
+      {% if not on_guide %}<p id="live-status" role="status" aria-live="polite"></p><div id="error-summary" role="alert" tabindex="-1" hidden></div>{% endif %}
+      {% block content %}{% endblock %}
+    </main>
+    {% if not on_guide %}
+    <dialog id="evidence-dialog" aria-labelledby="evidence-heading">
+      <div class="dialog-head"><div><p class="eyebrow">Source reader</p><h2 id="evidence-heading">Evidence</h2></div><button id="close-evidence" class="secondary" autofocus>Close</button></div>
+      <div id="evidence-content"></div>
+    </dialog>
+    {% endif %}
+    <footer class="app-footer">Internal issuer research. Source rights apply every time evidence is opened. Pilot outcomes and release acceptance are separate.</footer>
+  </body>
+</html>

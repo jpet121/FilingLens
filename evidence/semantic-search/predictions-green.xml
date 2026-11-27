@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="6" time="18.817" timestamp="2026-11-27T12:09:57.125918-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_semantic_search" name="test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer" time="3.713" /><testcase classname="tests.test_semantic_search" name="test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance and EBITDA?-EBITDA]" time="2.568" /><testcase classname="tests.test_semantic_search" name="test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance for 2025 and 2026?-2025]" time="2.641" /><testcase classname="tests.test_semantic_search" name="test_semantic_retrieval_finds_paraphrased_evidence_without_inventing_a_claim" time="3.888" /><testcase classname="tests.test_semantic_search" name="test_typo_guidance_and_dated_fuzzy_issuer_lookup_are_disclosed" time="2.668" /><testcase classname="tests.test_semantic_search" name="test_predictions_are_scoped_to_current_eligible_sources_and_research_roles" time="3.073"><failure message="assert False&#10; +  where False = any(&lt;generator object test_predictions_are_scoped_to_current_eligible_sources_and_research_roles.&lt;locals&gt;.&lt;genexpr&gt; at 0x000001B469675B60&gt;)">desk = (&lt;starlette.testclient.TestClient object at 0x000001B465A06330&gt;, &lt;generated local test credentials&gt;)
+
+    def test_predictions_are_scoped_to_current_eligible_sources_and_research_roles(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        body=dict(question='where are sal',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        response=client.post('/api/v1/search/suggestions',json=body)
+        assert response.status_code==200,response.text
+&gt;       assert any('guidance' in text.lower() for text in response.json()['suggestions'])
+E       assert False
+E        +  where False = any(&lt;generator object test_predictions_are_scoped_to_current_eligible_sources_and_research_roles.&lt;locals&gt;.&lt;genexpr&gt; at 0x000001B469675B60&gt;)
+
+tests\test_semantic_search.py:74: AssertionError</failure></testcase></testsuite></testsuites>

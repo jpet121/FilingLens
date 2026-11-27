@@ -1,0 +1,93 @@
+{
+  "runs": [
+    {
+      "browser": "Chrome",
+      "zoom": 1,
+      "keyboard_task": "passed",
+      "host": "Windows-11-10.0.26200-SP0",
+      "stage": "320px reflow",
+      "zoom_metrics": {
+        "inner_width": 1280,
+        "outer_width": 1280,
+        "device_pixel_ratio": 1,
+        "visual_scale": 1
+      },
+      "consecutive_citation_opens": 6,
+      "empty_state": "passed",
+      "transient_failure_preserved_input_and_retry": "passed",
+      "financial_ui_and_both_cell_locators": "passed",
+      "axe_violations": [],
+      "browser_version": "158.0.8127.88",
+      "reflow": {
+        "width": 320,
+        "scroll": 320
+      },
+      "javascript_errors": [],
+      "verdict": "passed"
+    },
+    {
+      "browser": "Chrome",
+      "zoom": 2,
+      "keyboard_task": "running",
+      "host": "Windows-11-10.0.26200-SP0",
+      "stage": "guidance and citations",
+      "zoom_metrics": {
+        "inner_width": 640,
+        "outer_width": 1280,
+        "device_pixel_ratio": 2,
+        "visual_scale": 1
+      },
+      "verdict": "failed",
+      "failure": "AssertionError"
+    },
+    {
+      "browser": "Edge",
+      "zoom": 1,
+      "keyboard_task": "passed",
+      "host": "Windows-11-10.0.26200-SP0",
+      "stage": "320px reflow",
+      "zoom_metrics": {
+        "inner_width": 1280,
+        "outer_width": 1280,
+        "device_pixel_ratio": 1,
+        "visual_scale": 1
+      },
+      "consecutive_citation_opens": 6,
+      "empty_state": "passed",
+      "transient_failure_preserved_input_and_retry": "passed",
+      "financial_ui_and_both_cell_locators": "passed",
+      "axe_violations": [],
+      "browser_version": "158.0.4370.45",
+      "reflow": {
+        "width": 320,
+        "scroll": 320
+      },
+      "javascript_errors": [],
+      "verdict": "passed"
+    },
+    {
+      "browser": "Edge",
+      "zoom": 2,
+      "keyboard_task": "passed",
+      "host": "Windows-11-10.0.26200-SP0",
+      "stage": "accessibility",
+      "zoom_metrics": {
+        "inner_width": 640,
+        "outer_width": 1280,
+        "device_pixel_ratio": 2,
+        "visual_scale": 1
+      },
+      "consecutive_citation_opens": 6,
+      "empty_state": "passed",
+      "transient_failure_preserved_input_and_retry": "passed",
+      "financial_ui_and_both_cell_locators": "passed",
+      "axe_violations": [],
+      "browser_version": "158.0.4370.45",
+      "javascript_errors": [],
+      "verdict": "passed"
+    }
+  ],
+  "screen_reader_tasks": "UNVERIFIED: no manual assistive-technology task was performed",
+  "conformance": "No full WCAG conformance claim; automated scan and native keyboard/zoom/reflow evidence only.",
+  "zoom_reference": "https://chromium.googlesource.com/chromium/src/+/lkgr/chrome/browser/ui/zoom/chrome_zoom_level_prefs.cc"
+}

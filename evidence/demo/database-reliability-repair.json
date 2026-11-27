@@ -1,0 +1,42 @@
+{
+  "id": "OBS-DEMO-01-REPAIR",
+  "supersedes_observation": "evidence/demo/transient-observation.json",
+  "status": "failure_mechanism_reproduced_and_repaired",
+  "live_evidence": [
+    "evidence/demo/local-https-preflight-stall.json",
+    "evidence/demo/database-startup-host.log"
+  ],
+  "findings": [
+    "A real rehearsal returned a read timeout followed by connection timeouts; the server logged OperationalError. PostgreSQL also logged Windows child shared-memory startup failures.",
+    "Synchronous session lookup and rejection auditing ran on the async event loop, so a blocked database connection could freeze unrelated requests. Controlled real-TLS handshake failures reproduced that amplification."
+  ],
+  "repairs": [
+    "Database connection startup is bounded to two seconds and retried once before any transaction begins. No SQL, transaction, provider call or committed action is retried.",
+    "Session lookup and mandatory rejection auditing now run in worker threads. Each transaction is created and closed within its worker; only plain actor/CSRF or actor-ID/error-code values cross the boundary.",
+    "Role, source entitlement, expiry, active-account, CSRF and audit gates remain enforced."
+  ],
+  "regressions": [
+    {
+      "red": "evidence/demo/database-startup-red.xml",
+      "green": "evidence/demo/database-startup-green.xml",
+      "outcome": "Login recovers a stalled first PostgreSQL TLS handshake."
+    },
+    {
+      "red": "evidence/demo/authentication-isolation-red.xml",
+      "green": "evidence/demo/authentication-isolation-green.xml",
+      "outcome": "One stalled authenticated lookup does not freeze another user."
+    },
+    {
+      "red": "evidence/demo/denial-isolation-red.xml",
+      "green": "evidence/demo/denial-isolation-green.xml",
+      "outcome": "A stalled rejection audit preserves both the real403 denial and another user\u2019s responsiveness."
+    }
+  ],
+  "final_source_commit": "d39ea63a7f82b5235c58d85fa7647df899ac38f3",
+  "scope_limits": "The application handles the reproduced failure mode; it does not disable Windows protections or claim that PostgreSQL can never fail. Sustained database failure still fails closed and blocks rehearsal readiness. The exact cause of every earlier uninstrumented exception is not asserted.",
+  "final_evidence_expected": [
+    "evidence/demo/local-https-preflight.json",
+    "evidence/demo/full-suite-final.xml",
+    "evidence/demo/browser/results.json"
+  ]
+}

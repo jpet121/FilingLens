@@ -1,0 +1,46 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_compliance_can_import_the_selected_universe_without_granting_operator_source_rights _
+
+desk = (<starlette.testclient.TestClient object at 0x000002C1E75DB230>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-91/test_compliance_can_import_the0')
+
+    def test_compliance_can_import_the_selected_universe_without_granting_operator_source_rights(desk,tmp_path):
+        client,credentials=desk
+        manifest=tmp_path/'universe.json'
+        manifest.write_text(json.dumps({'issuers':[{'issuer_id':'cedar','cik':'0000666666','legal_name':'Cedar Development'}],
+            'aliases':[{'issuer_id':'cedar','alias':'CDR','effective_from':'2000-01-01T00:00:00Z','effective_until':None}],
+            'grants':{'analyst':['alder','alpine','cedar']}}))
+>       cli('import-universe','--file',str(manifest),*authorized_file(tmp_path,credentials,'compliance'))
+
+tests\test_review_repairs.py:129: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = ('import-universe', '--file', 'C:\\Users\\jpetr\\AppData\\Local\\Temp\\pytest-of-jpetr\\pytest-91\\test_compliance_can_import_the0\\universe.json', '--actor', 'compliance', '--password-file', ...)
+
+    def cli(*args):
+        result = subprocess.run(
+            [sys.executable, "-m", "filinglens", *args], text=True, capture_output=True
+        )
+>       assert result.returncode == 0, result.stderr
+E       AssertionError: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+E           from starlette.testclient import TestClient as TestClient  # noqa
+E         usage: filinglens [-h] [--file FILE] [--at AT] [--actor ACTOR]
+E                           [--password-file PASSWORD_FILE] [--documents DOCUMENTS]
+E                           [--archive {full,reduced,before-correction}]
+E                           {init,ingest,enqueue,work,replay,parse,policy,backup,restore,proof-context,proof-import,evaluate,eval-run,load-fixture,cleanup,record-incident,remove-account}
+E         filinglens: error: argument command: invalid choice: 'import-universe' (choose from 'init', 'ingest', 'enqueue', 'work', 'replay', 'parse', 'policy', 'backup', 'restore', 'proof-context', 'proof-import', 'evaluate', 'eval-run', 'load-fixture', 'cleanup', 'record-incident', 'remove-account')
+E         
+E       assert 2 == 0
+E        +  where 2 = CompletedProcess(args=['C:\\Users\\jpetr\\Documents\\Codex\\2026-11-26\\execute-the-post-compilation-implementation-wo...f-context', 'proof-import', 'evaluate', 'eval-run', 'load-fixture', 'cleanup', 'record-incident', 'remove-account')\n").returncode
+
+tests\test_ingestion.py:14: AssertionError
+============================== warnings summary ===============================
+..\..\work\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_review_repairs.py::test_compliance_can_import_the_selected_universe_without_granting_operator_source_rights
+1 failed, 9 deselected, 1 warning in 3.81s

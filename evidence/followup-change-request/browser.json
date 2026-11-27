@@ -1,0 +1,26 @@
+{
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "question": "What changed?",
+      "status": "partial",
+      "exact_evidence_modal": "passed",
+      "focus_and_input_preservation": "passed",
+      "historical_data_explanation": "passed",
+      "javascript_errors": []
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "question": "What changed?",
+      "status": "partial",
+      "exact_evidence_modal": "passed",
+      "focus_and_input_preservation": "passed",
+      "historical_data_explanation": "passed",
+      "javascript_errors": []
+    }
+  ],
+  "verdict": "passed",
+  "scope": "Real local HTTPS app with existing fixture data; no live-feed or human acceptance claim"
+}

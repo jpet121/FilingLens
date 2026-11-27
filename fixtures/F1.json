@@ -1,0 +1,18 @@
+{
+  "evidence_id": "F1",
+  "source_id": "edgar",
+  "issuer_id": "alder",
+  "source_type": "8-K",
+  "item_id": "0000123456-26-000040",
+  "locator": "Outlook / paragraph 1",
+  "publisher_or_form": "8-K / Outlook exhibit (fictional development fixture)",
+  "publication_or_acceptance_at": "2026-06-01T09:40:00Z",
+  "verified_available_at": "2026-06-01T09:40:00Z",
+  "observed_at": "2026-06-01T09:41:00Z",
+  "content": "We reaffirm full-year revenue guidance, assuming timely renewal of the supply contract.",
+  "mode": "recorded",
+  "proof_kind": "authenticated_metadata",
+  "logical_id": "ALDER-OUTLOOK",
+  "section": "Outlook",
+  "claim_period": "FY2026"
+}

@@ -1,0 +1,8 @@
+{
+  "verdict": "failed",
+  "command": "python scripts/measure_operating.py",
+  "documents": 15000,
+  "concurrent_users": 5,
+  "elapsed_before_stop_seconds": 123.7635548,
+  "reason": "Unbounded eligibility and projection source reads exceeded the declared latency envelope; stopped this measurement for repair."
+}

@@ -1,0 +1,35 @@
+<article class="surface result-card" data-query-id="{{ result.query_id }}" data-status="{{ result.status }}">
+  <div class="result-header"><div><p class="eyebrow">Research result</p><h2 id="result-heading" tabindex="-1">{{ result.status|replace('_',' ')|title }}</h2></div><p class="result-cutoff">{{ result.cutoff.resolved_utc }}<br><span>{{ result.cutoff.display_timezone }}</span></p></div>
+  {% if result.understanding %}
+  <aside class="search-interpretation" aria-label="Search interpretation">
+    {% if result.understanding.corrections %}<p>Showing results with corrections: {{ result.understanding.corrections|join('; ') }}.</p>{% endif %}
+    {% if result.understanding.interpreted_question != result.understanding.original_question %}<p>Interpreted as: {{ result.understanding.interpreted_question }}</p>{% endif %}
+    {% if result.understanding.context_query_id %}<p>Using your previous research context with the same filters.</p>{% endif %}
+    {% if result.understanding.notice %}<p class="notice">{{ result.understanding.notice }}</p>{% endif %}
+  </aside>
+  {% endif %}
+  {% if result.status == 'clarify' %}
+  <p class="notice">{{ result.message }}</p><div class="actions">{% for candidate in result.clarification_candidates %}<button type="button" data-complete-question="{{ candidate.question }}">{{ candidate.question }}</button>{% endfor %}</div>
+  {% else %}
+  {% if result.coverage.sources and not result.coverage.sources|selectattr('mode','equalto','live')|list %}<p class="historical-label">Historical example data · No live feed is connected.</p>{% endif %}
+  {% if result.status_reason %}<p class="notice">{{ result.status_reason|replace('_',' ') }}</p>{% endif %}
+  {% if result.coverage.active_degradation %}<p class="notice {{ 'notice-info' if result.coverage.sources and not result.coverage.sources|selectattr('mode','equalto','live')|list else '' }}">{% if result.coverage.sources and not result.coverage.sources|selectattr('mode','equalto','live')|list %}Historical demonstration snapshot. Check the record dates; no live-feed freshness is claimed.{% else %}Source coverage is stale or incomplete. Check the recorded data dates before using this result.{% endif %}</p>{% endif %}
+  <div class="coverage-summary">{% for source in result.coverage.sources %}<p class="coverage-row" data-health="{{ source.health }}"><strong>{{ source.source_id }}</strong><span>{{ source.mode }} · {{ source.health }}{% if source.lag_minutes %} · {% if source.lag_minutes|float >= 1440 %}{{ '%.1f'|format(source.lag_minutes|float / 1440) }} days since latest data{% else %}{{ '%.1f'|format(source.lag_minutes|float) }} min lag{% endif %}{% endif %}</span></p>{% endfor %}</div>
+  <div class="result-layout">
+    <section class="answer-panel" aria-label="Answer">
+      <p class="eyebrow">Your answer</p>
+      {% for claim in result.claims|default([]) %}<div class="claim"><span class="badge">{{ claim.claim_type|replace('_',' ')|title }}</span><p>{{ claim.rendered_text }}</p><div class="citations">{% for id in claim.evidence_ids %}<button class="citation secondary" data-evidence="{{ id }}">Inspect {{ id }}</button>{% endfor %}</div></div>{% endfor %}
+      {% for calculation in result.computations|default([]) %}<div class="claim financial-card"><h3>{{ calculation.metric }}</h3>{% if calculation.percent_change is not none %}<p class="financial-rate" data-direction="{{ 'negative' if calculation.percent_change.startswith('-') else 'positive' }}">{{ calculation.percent_change }}%</p><p class="financial-caption">Percentage change</p>{% endif %}<p class="financial-values">{{ calculation.current.amount }} {{ calculation.current.currency }} vs {{ calculation.prior.amount }} {{ calculation.prior.currency }}</p><p class="financial-delta">Δ {{ calculation.absolute_change }} {{ calculation.current.currency }}</p>{% if calculation.percent_change is none %}<p class="notice">Percentage omitted: {{ calculation.percentage_omitted_reason }}</p>{% endif %}</div>{% endfor %}
+      {% for conflict in result.conflicts|default([]) %}<aside class="notice"><h3>Conflicting evidence</h3><p>{{ conflict.topic }} · {{ conflict.scope }}</p>{% for position in conflict.positions %}<p>{{ position.claim_id }} · {{ position.source_at_utc }}</p>{% endfor %}</aside>{% endfor %}
+      {% for gap in result.gaps %}<p class="notice">Evidence gap · {{ gap.message }}</p>{% endfor %}
+      {% if result.status in ['answered','partial'] %}<div class="actions"><button id="save-brief" data-query-id="{{ result.query_id }}">Save internal brief</button></div>{% endif %}
+    </section>
+    <section class="sources-panel" aria-label="Source evidence">
+      <p class="eyebrow">Trace the conclusion</p><h3>Ranked source evidence</h3>
+      {% if result.search_results %}<p class="sources-help">Open a citation to inspect its exact passage or financial cell.</p><div class="source-list">{% for item in result.search_results %}<div class="evidence"><span class="badge">{% if item.evidence.display == 'excerpt' %}Attributed excerpt{% else %}Permitted metadata{% endif %}</span><p>{{ item.rank }} · {{ item.evidence.metadata.publisher_or_form }} · {{ item.evidence.metadata.locator }}</p>{% if item.evidence.display == 'excerpt' %}<blockquote>{{ item.evidence.excerpt }}</blockquote>{% endif %}<button class="citation secondary" data-evidence="{{ item.evidence.metadata.evidence_id }}">Inspect {{ item.evidence.metadata.evidence_id }}</button></div>{% endfor %}</div>
+      {% else %}<p class="empty-state">Your search did not match eligible documents. Check spelling, try fewer or broader words, or adjust the explicit filters. Quoted phrases and other strict constraints are never relaxed.</p>{% endif %}
+      {% if result.labeled_history|default([]) %}<h3 class="history-title">Labeled history</h3>{% for item in result.labeled_history %}<p>{{ item.label }}</p><button class="citation secondary" data-evidence="{{ item.source_version_id }}">Inspect historical {{ item.source_version_id }}</button>{% endfor %}{% endif %}
+    </section>
+  </div>
+  {% endif %}
+</article>

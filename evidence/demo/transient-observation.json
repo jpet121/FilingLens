@@ -1,0 +1,17 @@
+{
+  "id": "OBS-DEMO-01",
+  "status": "unreproduced_observation",
+  "initial_signal": "An early isolated matrix browser action took about60 seconds and failed; two later isolated prepare-demo runs returned HTTP503 UNAVAILABLE before the correction regression could execute. These runs are retained and not counted as evidence of the corrected-work defect.",
+  "investigation": [
+    "400 real JSON/browser query actions passed in the private isolated query loop",
+    "Five complete middleware-preserving real public-HTTP workflow passes created150 isolated saved brief states without reproducing503",
+    "Final current HTTPS preflight and native-browser evidence are recorded separately; failures were not retried inside preflight or hidden"
+  ],
+  "root_cause": "Not established; no speculative connection or driver fix claimed",
+  "containment": "Preflight fails closed on any recipe/prerequisite failure. Unknown exceptions now record only a random trace ID and exception category; raw exception values and request/source data are excluded. Reproduce and investigate that category if it recurs.",
+  "limitations": "A current READY receipt verifies the exact inputs and observed local state. It is not a universal availability guarantee.",
+  "other_nonblocking_observations": [
+    "Pinned Starlette TestClient emits a deprecation warning.",
+    "Windows native-browser disconnects can emit a Proactor connection-reset callback; no credential or source content is logged."
+  ]
+}

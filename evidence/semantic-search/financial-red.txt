@@ -1,0 +1,22 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+__ test_financial_paraphrase_retains_the_period_and_unsupported_metric_guard __
+
+desk = (<starlette.testclient.TestClient object at 0x00000259653EE3C0>, <generated local test credentials>)
+
+    def test_financial_paraphrase_retains_the_period_and_unsupported_metric_guard(desk):
+        client, credentials = desk
+        cli("ingest", "--file", "fixtures/Q2.json")
+        sign_in(client, credentials)
+        body = dict(question="Second quarter sales versus the same quarter last year", issuer_ids=["alder"], as_of_utc="2026-07-01T12:00:00Z", display_timezone="UTC", source_types=["10-Q"])
+        result = client.post("/api/v1/queries", headers={"Idempotency-Key":"sales"}, json=body).json()
+>       assert result["status"] == "answered"
+E       AssertionError: assert 'abstained' == 'answered'
+E         
+E         - answered
+E         + abstained
+
+tests\test_semantic_search.py:301: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_financial_paraphrase_retains_the_period_and_unsupported_metric_guard
+1 failed, 13 deselected in 8.10s

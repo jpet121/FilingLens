@@ -1,0 +1,4 @@
+* text=auto
+specs/frozen/** -text
+specs/*.md -text
+evidence/intake-identity.json -text

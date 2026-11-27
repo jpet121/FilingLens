@@ -1,0 +1,22 @@
+<article class="surface brief" data-brief-id="{{ brief.brief_id }}" data-revision-id="{{ brief.revision_id }}" data-revision="{{ brief.revision }}" data-state="{{ brief.status }}">
+  <div class="section-heading"><div><p class="eyebrow">Evidence workspace</p><h2 id="brief-heading" tabindex="-1">Internal brief · Revision {{ brief.revision }}</h2></div><span class="badge brief-status">{{ brief.status|title }}</span></div>
+  <div class="brief-metadata"><p><span class="meta-label">Evidence</span><strong>{{ brief.evidence_validity }}</strong></p><p><span class="meta-label">UTC cutoff</span><strong>{{ brief.cutoff.resolved_utc }}</strong><span>{{ brief.cutoff.display_timezone }}</span></p></div>
+  <p class="brief-question">{{ brief.question }}</p>
+  {% for notice in brief.notices %}<p class="notice">{{ notice.message }}</p>{% endfor %}
+  {% set claims=brief.answer.claims|default([]) %}
+  <p class="confirmation-progress">{{ brief.confirmations|length }} of {{ claims|length }} material claims confirmed for this revision.</p>
+  {% set confirmed_ids=brief.confirmations|map(attribute='claim_id')|list %}
+  {% for claim in claims %}<section class="claim" data-claim-id="{{ claim.claim_id }}" data-evidence-hash="{{ claim.evidence_hash }}">
+    <h3>{{ claim.claim_type|replace('_',' ')|title }}</h3><p>{{ claim.rendered_text }}</p>
+    <div class="citations">{% for id in claim.evidence_ids %}{% if own and brief.status == 'draft' and brief.evidence_validity == 'current' %}<button class="secondary" data-inspect-claim="{{ claim.claim_id }}" data-evidence-id="{{ id }}">Inspect {{ id }} for confirmation</button>{% else %}<button class="secondary citation" data-evidence="{{ id }}">Inspect {{ id }}</button>{% endif %}{% endfor %}</div>
+    {% if own and brief.status == 'draft' and brief.evidence_validity == 'current' %}<div class="actions"><button class="secondary" data-confirm-claim="{{ claim.claim_id }}" disabled>{{ 'Confirmed' if claim.claim_id in confirmed_ids else 'Confirm this claim' }}</button><button class="secondary" data-correct-claim="{{ claim.claim_id }}">Choose verified correction</button></div><div class="correction-options"></div>{% endif %}
+  </section>{% endfor %}
+  {% for gap in brief.answer.gaps %}<p class="notice">Evidence gap · {{ gap.message }}</p>{% endfor %}
+  <div class="actions brief-actions">
+    {% if own and brief.status == 'draft' %}<button data-submit-brief {% if not claims or brief.confirmations|length != claims|length or brief.evidence_validity != 'current' %}disabled{% endif %}>Submit for review</button>{% endif %}
+    {% if reviewable %}<button data-review-decision="accepted">Accept revision</button><label for="return-reason">Reason for return</label><textarea id="return-reason" maxlength="2000" rows="2"></textarea><button class="secondary" data-review-decision="returned">Return with reason</button>{% endif %}
+    {% if own and brief.status != 'submitted' %}<button class="secondary" data-new-revision>Create new revision from refreshed research</button>{% endif %}
+    <button class="secondary" data-reload-brief>Reload current revision</button>
+  </div>
+  <div class="revision-history"><h3>Decision and revision history</h3><ol>{% for item in brief.history %}<li>{{ item.action|replace('_',' ') }} · {{ item.at }} · {{ item.actor_id }}{% if item.reason %} · {{ item.reason }}{% endif %}</li>{% endfor %}</ol></div>
+</article>

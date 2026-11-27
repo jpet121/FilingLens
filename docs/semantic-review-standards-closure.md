@@ -1,0 +1,9 @@
+# Semantic search — Standards closure
+
+Reviewed `git diff 8144016..a17c6b0`. Prior Standards reports remain unchanged. No source edits or full-suite runs were performed.
+
+**The last hard Standards finding is repaired.** `conversation.py` now protects quoted spans across line breaks. Relative and newly explicit year/quarter follow-ups replace only unprotected periods; quoted literals, operator values and exclusions remain intact. The added public HTTP cases exercise multiline quoted years and distinguish the historical 50.00% calculation from the previous 20.00% result.
+
+Issuer lookup remains behind current research-role authorization. Prefix/fuzzy/semantic candidates are restricted to the actor's entitled issuers and active dated aliases; semantic fallback uses canonical CIK entries and current legal names without fabricating alias intervals. Results require confirmation. Sensitive aliases are rejected before encoder invocation. Encoder/prototype caches contain model assets and public examples, not request/source text or issuer-result caches. The explicit Resolve error path clears only the rejected field; autocomplete independently suppresses rejected suggestions. No new concrete documented-standard breach or actionable Fowler smell was identified in this repair diff.
+
+**Operating limitations remain open.** The retained synthetic 15,000-document/five-user observation has search-only HTTP P95 **2.095 s**, missing its **2.000 s** target; answer P95 **2.269 s** and prediction P95 **1.018 s** met their respective engineering targets. The proposed quiet repeat and final regression were pending at review time. Recognized guidance queries exercise the selective lexical candidate pool; unknown-aspect full-vector retrieval is outside that timing evidence. Five synthetic samples, local HTTP completion and functional fixtures do not establish representative relevance, final-visible latency, firm acceptance or release authority.

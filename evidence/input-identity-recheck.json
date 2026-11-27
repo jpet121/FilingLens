@@ -1,0 +1,36 @@
+{
+  "unchanged": true,
+  "checks": [
+    {
+      "name": "FilingLens_CODEX_REQUIREMENTS_HANDOFF_v0.1.0.json",
+      "expected": "13319656a8d477558961f75ab13f652a6822571dda8603d5c01315375e46ca28",
+      "actual": "13319656a8d477558961f75ab13f652a6822571dda8603d5c01315375e46ca28",
+      "passed": true
+    },
+    {
+      "name": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "expected": "51c2930fe3681090bcfb75d28db83be68c8e160ed905eafed81296d762a50354",
+      "actual": "51c2930fe3681090bcfb75d28db83be68c8e160ed905eafed81296d762a50354",
+      "passed": true
+    },
+    {
+      "name": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "expected": "db0fde6792e9c7e21b9323af7d9391e1e6008e4c4c79b36609d14abad2e82a72",
+      "actual": "db0fde6792e9c7e21b9323af7d9391e1e6008e4c4c79b36609d14abad2e82a72",
+      "passed": true
+    },
+    {
+      "name": "FilingLens_Simple_Solution_Package_v0.4.3.zip",
+      "expected": "658ae5012bba807a7d3aa6902fc28f088543dca260f13dd4e2129c4d26e445f6",
+      "actual": "658ae5012bba807a7d3aa6902fc28f088543dca260f13dd4e2129c4d26e445f6",
+      "passed": true
+    },
+    {
+      "name": "FilingLens_Requirements_v0.4.1.zip",
+      "expected": "b51c40116bfadc17867783f58082cb7955fedd9b297bd96281e4e2a47b979238",
+      "actual": "b51c40116bfadc17867783f58082cb7955fedd9b297bd96281e4e2a47b979238",
+      "passed": true
+    }
+  ],
+  "scope": "Identity only. Original receipts and current acceptance gates are not rewritten."
+}

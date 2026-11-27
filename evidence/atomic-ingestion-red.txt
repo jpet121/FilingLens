@@ -1,0 +1,42 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_mid_ingestion_failure_rolls_back_then_concurrent_redelivery_commits_once[before-correction] _
+
+desk = (<starlette.testclient.TestClient object at 0x000001CF42E030E0>, <generated local test credentials>)
+
+    @pytest.mark.parametrize('desk',['before-correction'],indirect=True)
+    def test_mid_ingestion_failure_rolls_back_then_concurrent_redelivery_commits_once(desk):
+        import stat
+        from concurrent.futures import ThreadPoolExecutor
+        client,credentials=desk
+        ledger=Path(os.environ['FILINGLENS_HOME'])/'external/controls.log'
+        ledger.chmod(stat.S_IREAD)
+        try:
+            failed=subprocess.run([sys.executable,'-m','filinglens','ingest','--file','fixtures/N2.json'],capture_output=True,text=True)
+        finally:
+            ledger.chmod(stat.S_IREAD|stat.S_IWRITE)
+        assert failed.returncode!=0 and 'PermissionError' in failed.stderr
+        sign_in(client,credentials)
+        before=ask(client,cutoff='10:00',key='before-retry').json()
+        assert sorted(item['evidence']['metadata']['evidence_id'] for item in before['search_results'])==['F1','N1']
+        with ThreadPoolExecutor(max_workers=2) as pool:
+            results=list(pool.map(lambda _:cli('ingest','--file','fixtures/N2.json'),range(2)))
+        assert results[0]==results[1]
+        after=ask(client,cutoff='10:00',key='after-retry').json()
+        assert sorted(item['evidence']['metadata']['evidence_id'] for item in after['search_results'])==['F1','N2']
+        sign_in(client,credentials,'compliance')
+        events=client.get('/api/v1/audit/events').json()['events']
+>       assert len([event for event in events if event['action']=='ingested' and event['trace_id']=='N2'])==1
+E       assert 0 == 1
+E        +  where 0 = len([])
+
+tests\test_review_repairs.py:344: AssertionError
+============================== warnings summary ===============================
+..\..\work\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_review_repairs.py::test_mid_ingestion_failure_rolls_back_then_concurrent_redelivery_commits_once[before-correction]
+1 failed, 12 deselected, 1 warning in 5.05s

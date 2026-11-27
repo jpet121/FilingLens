@@ -1,0 +1,22 @@
+# FilingLens screen and state specifications
+
+| View | Entry and primary action | Result and recovery |
+|---|---|---|
+| S01 Research search | Research opens the question, issuer/CIK, source filter, UTC cutoff, display time zone and character count. Run research or reset. | Run announces progress. Cancel returns to the form with the original values. Show safe field errors (2,001 characters, sensitive input, unsupported action) and focus the affected input. Transient retrieval failure keeps the form and offers Retry. |
+| S02 Results and answer | Show issuer, cutoff in the selected zone plus UTC, per-feed lag and provenance mode. Group verified claims, gaps, conflicts and history. | Use exactly one status: answered, partial, abstained, clarify or search_only. A failed feed or lag above 60 min shows a notice. Exactly 60 min displays the measured lag. Fallback preserves authorized ranked passages and suppresses unchecked model text. |
+| S03 Evidence | Inspect a citation. Display highlighted exact passage, attributed source, time, version, locator and permitted original link. Cell evidence uses row, header path, period, unit, basis and footnote. | Current rights determine excerpt, metadata or denial. An unavailable original has its own notice. Escape and Close return focus to the citation with the underlying scroll position intact. The fixture withholds external source links. |
+| S04 Conflict and clarification | Show same-scope disputed claims side by side, stacked on narrow screens. Ask the user to pick a distinct active CIK where the alias is ambiguous. | Preserve source filters, question and cutoff during issuer choice. Display inactive alias or time ambiguity with a corrective action. Separate earlier/later reporting and never count history as independent confirmation. |
+| S05 Brief and review | Save an internal draft. Inspect and confirm or correct each supported claim. Submit the immutable revision. The supervisor can accept or return in-scope work. | Disable submission until all current claims have confirmation. Deny self-review and stale decisions. Return requires a reason and creates a path to a new draft. Show supersession, original cutoff and decision history under current rights. |
+| S06 Operations | Operator sees data age, lag, queue, checkpoint, permitted retry, quarantine, spend and synthesis stop. | A permanent failure stays quarantined pending appropriate remediation. A critical exposure isolates affected surfaces. A contained-failure stop and manual pause have distinct reasons. Owner restoration requires the reproducer, adjacent boundaries, critical regression and rights checks and evidence of repaired behavior. |
+
+Compliance has read-only audit, retention and rights status and evaluation evidence. The owner sees evaluation evidence and restoration records. Operator status alone grants no restricted news access. These role surfaces support W04–W05 and use the same deny-by-default policy.
+
+## Rendering details
+
+Each controlled claim has one type badge, attributed text and a passage or cell action. An excerpt fallback has an “Attributed excerpt” label and quotation context. A metadata-only item uses permitted metadata. An abstention states the unsupported element. Preserve this distinction in saved and cached displays. A correction received at 10:05 may be current at the 10:00 cutoff if its verified public availability is 10:00. Display both timestamps where relevant. The archived cutoff does not grant rights removed later.
+
+Past accepted revisions keep original cutoff and decision receipts. When revoked, both the excerpt and derived claim are absent. Identify the change type. Show source identifiers only where permitted. Corrected evidence may be available in a new research run. Review and confirmation apply to the new revision. The prototype keeps one working brief and a visible event history in memory. Production requires full immutable revision records.
+
+## Accessibility
+
+Keep the status region outside content swap targets. Use semantic headings and explicit labels. Focus the result heading or first field error after submission. Use a native dialog and return focus to the invoking citation when it closes. Preserve reading order across wide and narrow layouts. Use visible focus and text labels throughout. Measure exactly 200% zoom and 320 CSS-pixel reflow separately on firm browsers. Screen-reader announcement, browser-native time entry and repeated citation ergonomics require task verification.

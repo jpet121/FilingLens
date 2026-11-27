@@ -1,0 +1,17 @@
+{
+  "postgresql": "PostgreSQL 16.16, compiled by Visual C++ build 1944, 64-bit",
+  "application_role": {
+    "superuser": false,
+    "createdb": false,
+    "createrole": false
+  },
+  "database_transport": {
+    "tls": true,
+    "version": "TLSv1.3",
+    "cipher": "TLS_AES_256_GCM_SHA384",
+    "client_verification": "verify-full"
+  },
+  "persistent_payloads": "Fernet authenticated encryption; keys remain outside database snapshots",
+  "volume_encryption": "UNVERIFIED; no full-host encryption certification is claimed",
+  "hosting": "Loopback local experiment only; no external deployment or release"
+}

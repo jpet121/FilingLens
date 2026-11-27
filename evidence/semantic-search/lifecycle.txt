@@ -1,0 +1,20 @@
+.......F.....                                                            [100%]
+================================== FAILURES ===================================
+_ test_embedding_rights_and_post_backup_revocation_apply_to_semantic_retrieval _
+
+desk = (<starlette.testclient.TestClient object at 0x0000023173D1A7A0>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-151/test_embedding_rights_and_post0')
+
+    def test_embedding_rights_and_post_backup_revocation_apply_to_semantic_retrieval(desk,tmp_path):
+        from test_administration import authorized_file
+        client,credentials=desk
+        source=dict(json.loads(Path('fixtures/F1.json').read_text()),evidence_id='CYBER',logical_id='CYBER',content='Intruders encrypted factory computers. Production stopped for three days during recovery of the affected systems.')
+        path=tmp_path/'cyber.json';path.write_text(json.dumps(source));cli('ingest','--file',str(path))
+        receipt=cli('index-search',*authorized_file(tmp_path,credentials,'operator'))
+>       assert receipt['indexed_source_versions']>=5
+E       assert 4 >= 5
+
+tests\test_semantic_search.py:107: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_embedding_rights_and_post_backup_revocation_apply_to_semantic_retrieval
+1 failed, 12 passed in 48.31s

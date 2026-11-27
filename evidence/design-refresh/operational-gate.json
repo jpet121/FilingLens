@@ -1,0 +1,23 @@
+{
+  "scope": "Isolated actual PostgreSQL/HTTPS operator and owner UI; no signed approval fabricated, main workspace never paused, no acceptance/release gate opened",
+  "passed": 0,
+  "failed": 2,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "schema": "fl_ui_gate_d23508ef8f22467f",
+      "isolated_from_main": true,
+      "passed": false,
+      "stage": "operator pause",
+      "failure_type": "AssertionError"
+    },
+    {
+      "browser": "Edge",
+      "schema": "fl_ui_gate_24320504b84646ea",
+      "isolated_from_main": true,
+      "passed": false,
+      "stage": "operator pause",
+      "failure_type": "AssertionError"
+    }
+  ]
+}

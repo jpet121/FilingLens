@@ -1,0 +1,7 @@
+{
+  "tls": "TLSv1.3",
+  "cipher": "TLS_AES_256_GCM_SHA384",
+  "certificate_sha256": "d2686f4683d9dbc869c020f027dcf729c8ba84d2c6526c5240d1a4a642302962",
+  "verification": "Local CA certificate and IP SAN verified; browser exception remains local development setup",
+  "bind": "127.0.0.1:8843"
+}

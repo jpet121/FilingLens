@@ -1,0 +1,57 @@
+{
+  "mechanism": "Read installed SKILL.md files and executed their prescribed workflow; this environment exposes no separate Skill-call tool.",
+  "skills": [
+    {
+      "name": "to-tickets",
+      "installed_path": "C:\\Users\\jpetr\\.codex\\plugins\\cache\\mattpocock\\mattpocock-skills\\1.3.2\\skills\\engineering\\to-tickets\\SKILL.md",
+      "sha256": "b8eb6dca1085e85220b0f5990ed787ebf8a924844d090689f1073b06367e2f7a",
+      "execution": "Installed instructions explicitly read and applied; no reinstallation or replacement workflow"
+    },
+    {
+      "name": "implement",
+      "installed_path": "C:\\Users\\jpetr\\.codex\\plugins\\cache\\mattpocock\\mattpocock-skills\\1.3.2\\skills\\engineering\\implement\\SKILL.md",
+      "sha256": "83042ad79e3d7ce616124bf59a38a5ebe79417adb36bedfc4e6223aab783be8c",
+      "execution": "Installed instructions explicitly read and applied; no reinstallation or replacement workflow"
+    },
+    {
+      "name": "tdd",
+      "installed_path": "C:\\Users\\jpetr\\.codex\\plugins\\cache\\mattpocock\\mattpocock-skills\\1.3.2\\skills\\engineering\\tdd\\SKILL.md",
+      "sha256": "969583080caf842ae86a53501a0091eced13fd89cad65d3aa75c09112318ff33",
+      "execution": "Installed instructions explicitly read and applied; no reinstallation or replacement workflow"
+    },
+    {
+      "name": "code-review",
+      "installed_path": "C:\\Users\\jpetr\\.codex\\plugins\\cache\\mattpocock\\mattpocock-skills\\1.3.2\\skills\\engineering\\code-review\\SKILL.md",
+      "sha256": "36847f010579f3bccd54c49793e1fd043f10cc49b4607bac5a3067522e528b91",
+      "execution": "Installed instructions explicitly read and applied; no reinstallation or replacement workflow"
+    },
+    {
+      "name": "diagnosing-bugs",
+      "installed_path": "C:\\Users\\jpetr\\.codex\\plugins\\cache\\mattpocock\\mattpocock-skills\\1.3.2\\skills\\engineering\\diagnosing-bugs\\SKILL.md",
+      "sha256": "aa87b0ac245c6d1b203c4678eb34dc101af02291448780c55c5e58ccc1619bd7",
+      "execution": "Read and applied for real HTTP503/timeout diagnosis; deterministic public TLS handshake and isolation red/green loops; repair record evidence/demo/database-reliability-repair.json"
+    }
+  ],
+  "tickets": "Approved eleven-ticket plan and dependency edges reused; no duplicate external issues.",
+  "approved_public_seams": [
+    "HTTP/browser actions",
+    "ingestion/admin/recovery CLI",
+    "parser/evaluation CLI",
+    "real Chrome/Edge"
+  ],
+  "review_fixed_point": "input-baseline",
+  "fresh_reviewers": [
+    "implementation_standards",
+    "implementation_spec"
+  ],
+  "language_prompt_sha256": "43f0474f9e95637423f730872eb2fd8411b7c6765d0da611d951cb7e7157f465",
+  "decision": "Python; compare all three in docs/language-decision.md",
+  "user_authorization": "Approve and continue; finish engineering and use recommendations for routine jams. No paid services, deployment, release or deferred milestones.",
+  "demo_followup": {
+    "authorization": "Current user requested plentiful per-type data and exact successful demo phrases across all users",
+    "workflow": "Reused approved local tickets with dependency-aware addendum docs/demo-plan.md; applied installed to-tickets, implement, tdd and two-axis code-review instructions; diagnosing-bugs used for focused runtime investigation",
+    "new_external_issues": 0,
+    "frozen_inputs_modified": false,
+    "evidence": "evidence/demo/summary.json"
+  }
+}

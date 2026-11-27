@@ -1,0 +1,35 @@
+{
+  "mode": "fixture",
+  "configuration_version": "development-v1",
+  "corpus_files": [
+    {
+      "path": "fixtures/F1.json",
+      "sha256": "1acaac50ce542f672b01ece55ab5312f60a23f40a8a42c9d0a7c0172fac1c6fb"
+    }
+  ],
+  "cases": [
+    {
+      "case_id": "filing-positive",
+      "category": "answerable",
+      "expected_corpus_manifest_hash": "sha256:bcb8d8b1f2749be7e93ef679e5393e77f39917385b47dea80de9b5c8f9661bc7",
+      "request": {
+        "question": "What is full-year guidance?",
+        "issuer_ids": [
+          "alder"
+        ],
+        "as_of_utc": "2026-06-01T09:40:00Z",
+        "display_timezone": "UTC",
+        "source_types": [
+          "8-K"
+        ]
+      },
+      "expected_status": "answered",
+      "gold_evidence_ids": [
+        "F1"
+      ],
+      "allowed_claims": [
+        "Management reaffirmed full-year revenue guidance, assuming timely renewal of the supply contract."
+      ]
+    }
+  ]
+}

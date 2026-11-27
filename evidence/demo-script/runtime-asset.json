@@ -1,0 +1,8 @@
+{
+  "url": "https://127.0.0.1:8843/static/desk.js",
+  "verified_tls": true,
+  "http_status": 200,
+  "matches_reviewed_working_source": true,
+  "reviewed_runtime_commit": "2f8b2e4a16892a6faa6204b9f0f3b599f436700d",
+  "sha256": "9beae79d16f36fa851f48af0f420723476d34690d9de5b1a52153d6b39ea941b"
+}

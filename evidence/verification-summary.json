@@ -1,0 +1,322 @@
+{
+  "scope": "Local experimental engineering verification; not application acceptance or release",
+  "test_runs": [
+    {
+      "path": "evidence/alias-boundary.xml",
+      "tests": 1,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "3.312",
+      "passed": true
+    },
+    {
+      "path": "evidence/final-boundaries.xml",
+      "tests": 29,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "105.123",
+      "passed": true
+    },
+    {
+      "path": "evidence/final-configuration-tests.xml",
+      "tests": 10,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "40.585",
+      "passed": true
+    },
+    {
+      "path": "evidence/final-intake-and-repair-tests.xml",
+      "tests": 22,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "77.124",
+      "passed": true
+    },
+    {
+      "path": "evidence/final-period-and-finance-tests.xml",
+      "tests": 22,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "79.376",
+      "passed": true
+    },
+    {
+      "path": "evidence/final-review-repairs.xml",
+      "tests": 5,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "17.123",
+      "passed": true
+    },
+    {
+      "path": "evidence/quarter-repair-tests.xml",
+      "tests": 16,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "51.798",
+      "passed": true
+    },
+    {
+      "path": "evidence/repair-tests.xml",
+      "tests": 40,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "152.474",
+      "passed": true
+    },
+    {
+      "path": "evidence/selected-universe-boundaries.xml",
+      "tests": 3,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "13.053",
+      "passed": true
+    },
+    {
+      "path": "evidence/tests.xml",
+      "tests": 76,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "334.421",
+      "passed": true
+    },
+    {
+      "path": "evidence/universe-and-recovery-tests.xml",
+      "tests": 27,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "102.225",
+      "passed": true
+    },
+    {
+      "path": "evidence/followup-change-request/full.xml",
+      "tests": 107,
+      "failures": 0,
+      "errors": 0,
+      "seconds": "434.489",
+      "passed": true
+    }
+  ],
+  "test_counts": "Historical runs overlap. The latest complete suite is 107 cases; do not add historical counts.",
+  "native_browser_runs": [
+    {
+      "browser": "Chrome",
+      "zoom": 1,
+      "keyboard_task": "passed",
+      "host": "Windows-11-10.0.26200-SP0",
+      "zoom_metrics": {
+        "inner_width": 1280,
+        "outer_width": 1280,
+        "device_pixel_ratio": 1,
+        "visual_scale": 1
+      },
+      "consecutive_citation_opens": 6,
+      "empty_state": "passed",
+      "transient_failure_preserved_input_and_retry": "passed",
+      "financial_ui_and_both_cell_locators": "passed",
+      "axe_violations": [],
+      "browser_version": "158.0.8127.88",
+      "reflow": {
+        "width": 320,
+        "scroll": 320
+      },
+      "javascript_errors": [],
+      "verdict": "passed"
+    },
+    {
+      "browser": "Chrome",
+      "zoom": 2,
+      "keyboard_task": "passed",
+      "host": "Windows-11-10.0.26200-SP0",
+      "zoom_metrics": {
+        "inner_width": 640,
+        "outer_width": 1280,
+        "device_pixel_ratio": 2,
+        "visual_scale": 1
+      },
+      "consecutive_citation_opens": 6,
+      "empty_state": "passed",
+      "transient_failure_preserved_input_and_retry": "passed",
+      "financial_ui_and_both_cell_locators": "passed",
+      "axe_violations": [],
+      "browser_version": "158.0.8127.88",
+      "javascript_errors": [],
+      "verdict": "passed"
+    },
+    {
+      "browser": "Edge",
+      "zoom": 1,
+      "keyboard_task": "passed",
+      "host": "Windows-11-10.0.26200-SP0",
+      "zoom_metrics": {
+        "inner_width": 1280,
+        "outer_width": 1280,
+        "device_pixel_ratio": 1,
+        "visual_scale": 1
+      },
+      "consecutive_citation_opens": 6,
+      "empty_state": "passed",
+      "transient_failure_preserved_input_and_retry": "passed",
+      "financial_ui_and_both_cell_locators": "passed",
+      "axe_violations": [],
+      "browser_version": "158.0.4370.33",
+      "reflow": {
+        "width": 320,
+        "scroll": 320
+      },
+      "javascript_errors": [],
+      "verdict": "passed"
+    },
+    {
+      "browser": "Edge",
+      "zoom": 2,
+      "keyboard_task": "passed",
+      "host": "Windows-11-10.0.26200-SP0",
+      "zoom_metrics": {
+        "inner_width": 640,
+        "outer_width": 1280,
+        "device_pixel_ratio": 2,
+        "visual_scale": 1
+      },
+      "consecutive_citation_opens": 6,
+      "empty_state": "passed",
+      "transient_failure_preserved_input_and_retry": "passed",
+      "financial_ui_and_both_cell_locators": "passed",
+      "axe_violations": [],
+      "browser_version": "158.0.4370.33",
+      "javascript_errors": [],
+      "verdict": "passed"
+    }
+  ],
+  "stale_projection_races": "evidence/browser/stale-response-races.json",
+  "typecheck": "Success: no issues found in 22 source files",
+  "javascript_syntax_check": "node --check static/desk.js passed",
+  "openapi": "evidence/contract-validation.json",
+  "frozen_inputs": "evidence/frozen-input-recheck.json",
+  "operating": {
+    "documents": 15000,
+    "concurrent_distinct_users": 5,
+    "http_answer_p95_seconds": 1.9457370000018273,
+    "http_search_p95_seconds": 1.5552504000006593,
+    "denominator": "5 simultaneous requests per phase; two phases",
+    "limits": "Synthetic, nonrepresentative HTTP measurement. No final-visible/firm acceptance claim."
+  },
+  "known_warning": "Pinned Starlette TestClient emits an httpx deprecation warning; observed runs pass. Future dependency upgrades require compatibility checks.",
+  "historical_failures": "Red regression logs, stopped slow baseline and historical browser/test-oracle failures are retained. They are not current pass receipts.",
+  "blocked_checks": [
+    "The approved 20-U.S.-issuer/24-month corpus and independently sealed development/holdout sets were not supplied or fabricated. Two fictional seeds and a separate synthetic volume fixture exercise software behavior.",
+    "No live feed, model, embedding endpoint, firm identity integration, firm-host encryption certification, staffed availability or real-provider cost observation is claimed.",
+    "Manual screen-reader tasks, full WCAG 2.2 AA conformance, human semantic grading and independent application acceptance remain unverified.",
+    "Observed EV-06/EV-07 broker exercises, formal historical receipt gates and Owner acceptance remain held; fixture scoring does not close them."
+  ],
+  "unresolved_known_review_findings": 0,
+  "unique_collected_test_cases": 124,
+  "all_current_cases_have_passing_receipts": true,
+  "current_case_receipt_method": "Final full 124-case regression passed after CLI, database-startup and authentication/denial-isolation repairs. Exact per-case receipts in evidence/demo/case-receipts.json. Prior failed and interrupted runs remain historical evidence.",
+  "network_smoke": "evidence/network-smoke.json",
+  "original_input_identity_recheck": "evidence/input-identity-recheck.json",
+  "latest_repair": {
+    "scope": "Local fictional demonstration only; original acceptance and release gates remain held",
+    "corpus": {
+      "issuers": 3,
+      "document_versions": 60,
+      "parent_passage_versions": 84,
+      "financial_cells": 24,
+      "types": 7
+    },
+    "recipes": 13,
+    "user_issuer_recipe_cases": 195,
+    "accounts": 11,
+    "preflight": {
+      "path": "evidence/demo/local-https-preflight.json",
+      "verdict": "READY",
+      "passed": 222,
+      "failed": 0
+    },
+    "native_browsers": {
+      "path": "evidence/demo/browser/results.json",
+      "runs": 22,
+      "verdict": "passed"
+    },
+    "suite": {
+      "path": "evidence/demo/full-suite-final.xml",
+      "tests": 124,
+      "passed": 124,
+      "failures": 0,
+      "prior_detected_cli_regression": {
+        "path": "evidence/demo/full-suite.xml",
+        "passed": 120,
+        "failures": 1,
+        "repaired_control_cases": 13
+      },
+      "current_cases_with_passing_receipts": 124,
+      "case_receipts": "evidence/demo/case-receipts.json",
+      "remaining_failing_cases": 0
+    },
+    "review": {
+      "path": "docs/demo-review.md",
+      "Standards": "pass",
+      "Spec": "pass"
+    },
+    "workflow_links": 30
+  },
+  "latest_browser_check": {
+    "path": "evidence/demo/browser/results.json",
+    "runs": 22,
+    "verdict": "passed"
+  },
+  "demo_followup": {
+    "scope": "Local fictional demonstration only; original acceptance and release gates remain held",
+    "corpus": {
+      "issuers": 3,
+      "document_versions": 60,
+      "parent_passage_versions": 84,
+      "financial_cells": 24,
+      "types": 7
+    },
+    "recipes": 13,
+    "user_issuer_recipe_cases": 195,
+    "accounts": 11,
+    "preflight": {
+      "path": "evidence/demo/local-https-preflight.json",
+      "verdict": "READY",
+      "passed": 222,
+      "failed": 0
+    },
+    "native_browsers": {
+      "path": "evidence/demo/browser/results.json",
+      "runs": 22,
+      "verdict": "passed"
+    },
+    "suite": {
+      "path": "evidence/demo/full-suite-final.xml",
+      "tests": 124,
+      "passed": 124,
+      "failures": 0,
+      "prior_detected_cli_regression": {
+        "path": "evidence/demo/full-suite.xml",
+        "passed": 120,
+        "failures": 1,
+        "repaired_control_cases": 13
+      },
+      "current_cases_with_passing_receipts": 124,
+      "case_receipts": "evidence/demo/case-receipts.json",
+      "remaining_failing_cases": 0
+    },
+    "review": {
+      "path": "docs/demo-review.md",
+      "Standards": "pass",
+      "Spec": "pass"
+    },
+    "workflow_links": 30
+  },
+  "prior_latest_repair": "docs/short-question-repair.md",
+  "prior_latest_browser_check": "evidence/followup-change-request/browser.json",
+  "test_counts_scope": "Historical invocation counts remain in test_counts. The final current full suite is demo_followup.suite:124passed,0failures.",
+  "demo_maintenance_warnings": [
+    "Pinned Starlette TestClient deprecation warning",
+    "Pydantic brief_id alias metadata warning during concurrent review; behavioral and strict OpenAPI checks passed"
+  ],
+  "latest_semantic_search": "evidence/semantic-search/verification.json"
+}

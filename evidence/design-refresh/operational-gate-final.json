@@ -1,0 +1,31 @@
+{
+  "scope": "Isolated actual PostgreSQL/HTTPS operator and owner UI; no signed approval fabricated, main workspace never paused, no acceptance/release gate opened",
+  "passed": 2,
+  "failed": 0,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "schema": "fl_ui_gate_1558cb91a4dc4d84",
+      "isolated_from_main": true,
+      "passed": true,
+      "version": "158.0.8127.88",
+      "operator_pause": true,
+      "owner_required_evidence": true,
+      "restore_requests_without_evidence": 0,
+      "axe_violations": [],
+      "reflow_320": true
+    },
+    {
+      "browser": "Edge",
+      "schema": "fl_ui_gate_07f97e37bf6c4d55",
+      "isolated_from_main": true,
+      "passed": true,
+      "version": "158.0.4370.45",
+      "operator_pause": true,
+      "owner_required_evidence": true,
+      "restore_requests_without_evidence": 0,
+      "axe_violations": [],
+      "reflow_320": true
+    }
+  ]
+}

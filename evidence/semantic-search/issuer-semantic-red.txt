@@ -1,0 +1,20 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_conversational_issuer_lookup_uses_local_semantics_and_rejects_sensitive_inputs _
+
+desk = (<starlette.testclient.TestClient object at 0x00000276CB8BA510>, <generated local test credentials>)
+
+    def test_conversational_issuer_lookup_uses_local_semantics_and_rejects_sensitive_inputs(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        response=client.get('/api/v1/issuers/resolve',params={'alias':'show the organization Alpine Systems incorporated','as_of_utc':'2026-06-01T09:40:00Z'})
+        assert response.status_code==200,response.text
+>       assert response.json()['match_method']=='semantic'
+E       AssertionError: assert 'fuzzy' == 'semantic'
+E         
+E         - semantic
+E         + fuzzy
+
+tests\test_semantic_search.py:597: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_conversational_issuer_lookup_uses_local_semantics_and_rejects_sensitive_inputs
+1 failed, 26 deselected in 3.30s

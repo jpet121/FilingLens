@@ -1,0 +1,11 @@
+# Spec review
+
+Reviewed `git diff input-baseline...HEAD`, emphasizing the semantic-search implementation introduced after `3f0ae77`. Fixed point: `cb73f402f9546d7e7444ba4ee65821e675657035`. Findings describe the reviewed implementation before repair; targeted public HTTP probes used an isolated database schema, the installed local encoder and current source, not prototype evidence.
+
+1. **P1 — Follow-ups discard inherited hard constraints.** `filinglens/research.py:665–694,720–724,762` carries the previous interpreted question into analysis, but strict filtering receives only the new question. Spec: “Automatic fallback may relax soft query wording only; it cannot relax … quoted text, exclusions” (`docs/semantic-search-plan.md:11`). Reproduction: `"xzqv992_unindexed_string" guidance` correctly abstains with zero sources; `what about that?` referencing that query returns F1 and a partial guidance claim, with `strict_constraints: false`. Apply the inherited original constraints before retrieval and answer selection.
+
+2. **P2 — Context survives a new authenticated session.** `filinglens/research.py:640–657` checks author, age, filters and rights, but stores/checks no session binding. Current user requirement: “explicit same-session conversational followups”; the plan also requires “clear browser context on … sign-out” (`docs/semantic-search-plan.md:9`). A new `/api/v1/session` login can submit the previous session’s Q2 query ID and obtain an answered follow-up. Bind conversational context to the authenticated session while retaining ordinary authorized saved-query reopening.
+
+3. **P2 — Empty operators silently become soft text.** `filinglens/semantic_search.py:78,94` requires characters after `:`, so `guidance site:` is not strict and returns F1 with a partial guidance claim. Spec: “Quotes, exclusions, `site:` and `filetype:` constrain actual source content/URLs” and “Unknown operators and unmatched quotes fail closed” (`docs/semantic-search.md:53`). Reject or clarify malformed operators rather than retrieve outside an unresolved requested constraint.
+
+No additional scope creep established. Original acceptance/release gates remain separate; this review does not claim full-suite or browser success.

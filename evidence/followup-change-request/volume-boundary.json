@@ -1,0 +1,45 @@
+{
+  "declared_corpus_documents": 15000,
+  "prior_workload_ref": "evidence/operating-workload.json",
+  "checks": "12-passage cap, newest eligible source order, stable ties and synthesis-stop preservation",
+  "scope": "Two serial fixture requests, not a new concurrent or firm performance acceptance claim",
+  "requests": [
+    {
+      "evidence_ids": [
+        "N2",
+        "F1",
+        "volume-00000",
+        "volume-00001",
+        "volume-00002",
+        "volume-00003",
+        "volume-00004",
+        "volume-00005",
+        "volume-00006",
+        "volume-00007",
+        "volume-00008",
+        "volume-00009"
+      ],
+      "seconds": 0.3440055000028224,
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "evidence_ids": [
+        "N2",
+        "F1",
+        "volume-00000",
+        "volume-00001",
+        "volume-00002",
+        "volume-00003",
+        "volume-00004",
+        "volume-00005",
+        "volume-00006",
+        "volume-00007",
+        "volume-00008",
+        "volume-00009"
+      ],
+      "seconds": 0.31045129999984056,
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    }
+  ],
+  "verdict": "passed"
+}

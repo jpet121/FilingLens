@@ -1,0 +1,35 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_______ test_typo_guidance_and_dated_fuzzy_issuer_lookup_are_disclosed ________
+
+desk = (<starlette.testclient.TestClient object at 0x00000209F5E186E0>, <generated local test credentials>)
+
+    def test_typo_guidance_and_dated_fuzzy_issuer_lookup_are_disclosed(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        body=dict(question='revnue guidnce?',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        result=client.post('/api/v1/queries',headers={'Idempotency-Key':'typo'},json=body).json()
+>       assert result['status']=='answered'
+E       AssertionError: assert 'abstained' == 'answered'
+E         
+E         - answered
+E         + abstained
+
+tests\test_semantic_search.py:61: AssertionError
+_ test_predictions_are_scoped_to_current_eligible_sources_and_research_roles __
+
+desk = (<starlette.testclient.TestClient object at 0x00000209FE99F750>, <generated local test credentials>)
+
+    def test_predictions_are_scoped_to_current_eligible_sources_and_research_roles(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        body=dict(question='where are sal',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        response=client.post('/api/v1/search/suggestions',json=body)
+>       assert response.status_code==200,response.text
+E       AssertionError: {"error_code":"NOT_FOUND","message":"The request could not be completed.","field_errors":[],"trace_id":"8dc21cff99453553de5044f84dc59f2b"}
+E       assert 404 == 200
+E        +  where 404 = <Response [404 Not Found]>.status_code
+
+tests\test_semantic_search.py:73: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_typo_guidance_and_dated_fuzzy_issuer_lookup_are_disclosed
+FAILED tests/test_semantic_search.py::test_predictions_are_scoped_to_current_eligible_sources_and_research_roles
+2 failed, 4 deselected in 5.76s

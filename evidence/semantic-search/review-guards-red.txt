@@ -1,0 +1,80 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+_ test_context_keeps_previous_strict_constraints_and_cannot_cross_login_sessions _
+
+desk = (<starlette.testclient.TestClient object at 0x0000021E00646270>, <generated local test credentials>)
+
+    def test_context_keeps_previous_strict_constraints_and_cannot_cross_login_sessions(desk):
+        client, credentials = desk
+        sign_in(client, credentials)
+        body = dict(question='"xzqv992_unindexed_string" guidance',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        first = client.post('/api/v1/queries',headers={'Idempotency-Key':'strict-first'},json=body).json()
+        follow = dict(body,question='what about that?',context_query_id=first['query_id'])
+        result = client.post('/api/v1/queries',headers={'Idempotency-Key':'strict-follow'},json=follow).json()
+>       assert result['search_results']==[] and result['status']=='abstained'
+E       AssertionError: assert ([{'rank': 1, ...ract.', ...}}] == []
+E         
+E         Left contains one more item: {'rank': 1, 'evidence': {'display': 'excerpt', 'metadata': {'evidence_id': 'F1', 'evidence_kind': 'passage', 'source_v...efore': '', 'excerpt': 'We reaffirm full-year revenue guidance, assuming timely renewal of the supply contract.', ...}}
+E         Use -v to get more diff)
+
+tests\test_semantic_search.py:329: AssertionError
+___________ test_malformed_operators_fail_closed[guidance unknown:] ___________
+
+desk = (<starlette.testclient.TestClient object at 0x0000021E1AC64050>, <generated local test credentials>)
+question = 'guidance unknown:'
+
+    @pytest.mark.parametrize('question',['guidance unknown:','guidance site: unmatched.example','guidance filetype:'])
+    def test_malformed_operators_fail_closed(desk,question):
+        client, credentials = desk
+        sign_in(client, credentials)
+        response = client.post('/api/v1/queries',headers={'Idempotency-Key':'malformed'},json=dict(question=question,issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K']))
+        assert response.status_code == 200,response.text
+>       assert response.json()['search_results']==[]
+E       AssertionError: assert [{'rank': 1, ...ract.', ...}}] == []
+E         
+E         Left contains one more item: {'rank': 1, 'evidence': {'display': 'excerpt', 'metadata': {'evidence_id': 'F1', 'evidence_kind': 'passage', 'source_v...efore': '', 'excerpt': 'We reaffirm full-year revenue guidance, assuming timely renewal of the supply contract.', ...}}
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:341: AssertionError
+___ test_malformed_operators_fail_closed[guidance site: unmatched.example] ____
+
+desk = (<starlette.testclient.TestClient object at 0x0000021E1AD21A90>, <generated local test credentials>)
+question = 'guidance site: unmatched.example'
+
+    @pytest.mark.parametrize('question',['guidance unknown:','guidance site: unmatched.example','guidance filetype:'])
+    def test_malformed_operators_fail_closed(desk,question):
+        client, credentials = desk
+        sign_in(client, credentials)
+        response = client.post('/api/v1/queries',headers={'Idempotency-Key':'malformed'},json=dict(question=question,issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K']))
+        assert response.status_code == 200,response.text
+>       assert response.json()['search_results']==[]
+E       AssertionError: assert [{'rank': 1, ...ract.', ...}}] == []
+E         
+E         Left contains one more item: {'rank': 1, 'evidence': {'display': 'excerpt', 'metadata': {'evidence_id': 'F1', 'evidence_kind': 'passage', 'source_v...efore': '', 'excerpt': 'We reaffirm full-year revenue guidance, assuming timely renewal of the supply contract.', ...}}
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:341: AssertionError
+__________ test_malformed_operators_fail_closed[guidance filetype:] ___________
+
+desk = (<starlette.testclient.TestClient object at 0x0000021E181D4FC0>, <generated local test credentials>)
+question = 'guidance filetype:'
+
+    @pytest.mark.parametrize('question',['guidance unknown:','guidance site: unmatched.example','guidance filetype:'])
+    def test_malformed_operators_fail_closed(desk,question):
+        client, credentials = desk
+        sign_in(client, credentials)
+        response = client.post('/api/v1/queries',headers={'Idempotency-Key':'malformed'},json=dict(question=question,issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K']))
+        assert response.status_code == 200,response.text
+>       assert response.json()['search_results']==[]
+E       AssertionError: assert [{'rank': 1, ...ract.', ...}}] == []
+E         
+E         Left contains one more item: {'rank': 1, 'evidence': {'display': 'excerpt', 'metadata': {'evidence_id': 'F1', 'evidence_kind': 'passage', 'source_v...efore': '', 'excerpt': 'We reaffirm full-year revenue guidance, assuming timely renewal of the supply contract.', ...}}
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:341: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_context_keeps_previous_strict_constraints_and_cannot_cross_login_sessions
+FAILED tests/test_semantic_search.py::test_malformed_operators_fail_closed[guidance unknown:]
+FAILED tests/test_semantic_search.py::test_malformed_operators_fail_closed[guidance site: unmatched.example]
+FAILED tests/test_semantic_search.py::test_malformed_operators_fail_closed[guidance filetype:]
+4 failed, 14 deselected in 13.20s

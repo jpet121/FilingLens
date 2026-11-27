@@ -1,0 +1,98 @@
+{
+  "scope": "Local authorized visual refresh and functional rehearsal; not application acceptance/release",
+  "implementation_base": "3562033497f74d631a7eee58c5066382cc4f52c8",
+  "reviewed_runtime_commit": "79efb9f303d09b9cb35b1bfc07cb906f4473b1d7",
+  "artifact_hash": "sha256:3f571327bb2a6d4951abb9f7bd78a073137e8fb6af2fc02bc24d324905b89385",
+  "verified_tls": true,
+  "served_assets": [
+    {
+      "file": "static/desk.css",
+      "sha256": "40654f9da85eea294da998438578c40692864dd157ebd9f0fb8934d0627e7681",
+      "served_bytes_match": true
+    },
+    {
+      "file": "static/desk.js",
+      "sha256": "4089648ffed666d02be64ace06d540bbda0c3e2cac24f22cbffe3f61ee82788f",
+      "served_bytes_match": true
+    }
+  ],
+  "full_suite": {
+    "tests": 151,
+    "failures": 0,
+    "errors": 0,
+    "seconds": 1457.49,
+    "path": "full-suite.xml"
+  },
+  "visual_accounts": {
+    "passed": 22,
+    "failed": 0
+  },
+  "exact_demo": {
+    "passed": 36,
+    "failed": 0,
+    "positive_answers": 150,
+    "additional_reset_guards": 30
+  },
+  "semantic_browser": {
+    "passed": 22,
+    "failed": 0
+  },
+  "guide_workflow_browser": {
+    "passed": 22,
+    "failed": 0
+  },
+  "native_keyboard_zoom": {
+    "passed": 4,
+    "failed": 0,
+    "zoom": [
+      1,
+      2
+    ]
+  },
+  "result_position": {
+    "passed": 4,
+    "failed": 0
+  },
+  "isolated_operational_gate": {
+    "passed": 2,
+    "failed": 0,
+    "main_never_paused": true,
+    "owned_test_servers_stopped": true
+  },
+  "stale_responses": {
+    "passed": 2,
+    "failed": 0
+  },
+  "startup_session": {
+    "passed": 4,
+    "failed": 0
+  },
+  "startup_script": {
+    "passed": 4,
+    "failed": 0
+  },
+  "independent_review": {
+    "standards_remaining": 0,
+    "spec_remaining": 0
+  },
+  "typecheck": "29 application files passed",
+  "javascript_syntax": "passed",
+  "frozen_artifacts_unchanged": 7,
+  "original_input_identities_unchanged": 5,
+  "accounts": [
+    "analyst",
+    "analyst2",
+    "analyst3",
+    "analyst4",
+    "analyst5",
+    "supervisor",
+    "supervisor2",
+    "outsider",
+    "operator",
+    "compliance",
+    "owner"
+  ],
+  "coverage_note": "Full functional/template suite and account matrices exercised the visual refresh. The scroll-only 79efb9f repair is additionally checked by four complete focused visual journeys and the final native suite. Later changes are test/evidence only. Counts overlap and must not be summed.",
+  "readiness": "Local UI implementation and exact demo verified; original acceptance/release gates held",
+  "remaining": "Manual assistive-technology/full WCAG, independent corpus/human/pilot, representative performance/host/firm acceptance and all separately deferred milestones unchanged"
+}

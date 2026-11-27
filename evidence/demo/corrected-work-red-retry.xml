@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="102.218" timestamp="2026-11-27T10:27:52.685923-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_demo_data" name="test_demo_preflight_blocks_corrected_evidence_in_actionable_saved_work" time="101.964"><failure message="AssertionError: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.&#10;    from starlette.testclient import TestClient as TestClient  # noqa&#10;  {&quot;error_code&quot;: &quot;DEMO_BLOCKED&quot;, &quot;detail&quot;: &quot;POST /api/v1/queries: HTTP 503 UNAVAILABLE&quot;}&#10;  &#10;assert 1 == 0&#10;[+1 more line; full report in element text]">desk = (&lt;starlette.testclient.TestClient object at 0x000001F946B0FA10&gt;, &lt;generated local test credentials&gt;)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-127/test_demo_preflight_blocks_cor0')
+
+    def test_demo_preflight_blocks_corrected_evidence_in_actionable_saved_work(desk, tmp_path):
+        import subprocess, sys
+    
+        client, credentials = desk
+&gt;       cli("prepare-demo", "--new-run", *authorized_file(tmp_path, credentials, "compliance"))
+
+tests\test_demo_data.py:287: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = ('prepare-demo', '--new-run', '--actor', 'compliance', '--password-file', 'C:\\Users\\jpetr\\AppData\\Local\\Temp\\pytest-of-jpetr\\pytest-127\\test_demo_preflight_blocks_cor0\\compliance-secret')
+
+    def cli(*args):
+        result = subprocess.run(
+            [sys.executable, "-m", "filinglens", *args], text=True, capture_output=True
+        )
+&gt;       assert result.returncode == 0, result.stderr
+E       AssertionError: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+E           from starlette.testclient import TestClient as TestClient  # noqa
+E         {"error_code": "DEMO_BLOCKED", "detail": "POST /api/v1/queries: HTTP 503 UNAVAILABLE"}
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['C:\\Users\\jpetr\\Documents\\Codex\\2026-11-26\\execute-the-post-compilation-implementation-wo...lient as TestClient  # noqa\n{"error_code": "DEMO_BLOCKED", "detail": "POST /api/v1/queries: HTTP 503 UNAVAILABLE"}\n').returncode
+
+tests\test_ingestion.py:14: AssertionError</failure></testcase></testsuite></testsuites>

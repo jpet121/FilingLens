@@ -1,0 +1,76 @@
+FFFF                                                                     [100%]
+================================== FAILURES ===================================
+___________ test_unrelated_millions_text_cannot_supply_a_table_unit ___________
+
+desk = (<starlette.testclient.TestClient object at 0x0000020C6AEF9940>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-85/test_unrelated_millions_text_c0')
+
+    def test_unrelated_millions_text_cannot_supply_a_table_unit(desk,tmp_path):
+        raw=Path('fixtures/revenue.html').read_text(encoding='utf-8')
+        raw=raw.replace('USD in millions','USD in thousands').replace('</body>','<aside>Unrelated metrics: USD in millions.</aside></body>')
+        path=tmp_path/'units.html';path.write_text(raw,encoding='utf-8')
+        result=cli('parse','--file',str(path))
+>       assert result['calculation'] is None
+E       AssertionError: assert {'claim_ids': [], 'metric': 'Consolidated Q2 revenue', 'current': {'cell_id': 'cell-bc7e2db15282-1-2-1', 'amount': '12....}, 'prior': {'cell_id': 'cell-bc7e2db15282-1-2-2', 'amount': '10000000', 'unit': 'USD', 'scale': '1000000', ...}, ...} is None
+
+tests\test_review_repairs.py:17: AssertionError
+________ test_unrecognized_material_subquestion_keeps_a_partial_status ________
+
+desk = (<starlette.testclient.TestClient object at 0x0000020C6B307D90>, <generated local test credentials>)
+
+    def test_unrecognized_material_subquestion_keeps_a_partial_status(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        result=ask(client,question='What is full-year revenue guidance and dividend policy?',sources=['8-K']).json()
+>       assert result['status']=='partial'
+E       AssertionError: assert 'answered' == 'partial'
+E         
+E         - partial
+E         + answered
+
+tests\test_review_repairs.py:24: AssertionError
+____________ test_operations_does_not_expose_attempt_evidence_ids _____________
+
+desk = (<starlette.testclient.TestClient object at 0x0000020C6B49A710>, <generated local test credentials>)
+
+    def test_operations_does_not_expose_attempt_evidence_ids(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        assert ask(client,sources=['8-K']).status_code==200
+        sign_in(client,credentials,'operator')
+        result=client.get('/api/v1/ops/status').json()
+>       assert result['attempts'] and all(attempt['evidence_ids']==[] for attempt in result['attempts'])
+E       AssertionError: assert ([{'attempt_id': '7703b2acf5f08d9b7a5a000c1c3aeb3b', 'query_id': 'ab25660926386981e99b92d8a4b2d2fd', 'attempt': 1, 'status': 'ok', ...}] and False)
+E        +  where False = all(<generator object test_operations_does_not_expose_attempt_evidence_ids.<locals>.<genexpr> at 0x0000020C6B998380>)
+
+tests\test_review_repairs.py:33: AssertionError
+________ test_truncated_external_ledger_cannot_reopen_an_old_snapshot _________
+
+desk = (<starlette.testclient.TestClient object at 0x0000020C6B057A80>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-85/test_truncated_external_ledger0')
+
+    def test_truncated_external_ledger_cannot_reopen_an_old_snapshot(desk,tmp_path):
+        client,credentials=desk
+        snapshot=tmp_path/'snapshot.enc'
+        cli('backup','--file',str(snapshot),*authorized_file(tmp_path,credentials,'operator'))
+        path=tmp_path/'revoke.json';path.write_text(json.dumps({'source_id':'news','changes':{'revoked':True}}))
+        cli('policy','--file',str(path),*authorized_file(tmp_path,credentials,'compliance'))
+        ledger=Path(os.environ['FILINGLENS_HOME'])/'external/controls.log'
+        lines=ledger.read_bytes().splitlines(keepends=True)
+        ledger.write_bytes(b''.join(lines[:-1]))
+        result=subprocess.run([sys.executable,'-m','filinglens','restore','--file',str(snapshot),*authorized_file(tmp_path,credentials,'operator')],capture_output=True,text=True)
+>       assert result.returncode!=0
+E       AssertionError: assert 0 != 0
+E        +  where 0 = CompletedProcess(args=['C:\\Users\\jpetr\\Documents\\Codex\\2026-11-26\\execute-the-post-compilation-implementation-wo...ient` is deprecated; install `httpx2` instead.\n  from starlette.testclient import TestClient as TestClient  # noqa\n').returncode
+
+tests\test_review_repairs.py:46: AssertionError
+============================== warnings summary ===============================
+..\..\work\venv\Lib\site-packages\fastapi\testclient.py:1
+  C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+    from starlette.testclient import TestClient as TestClient  # noqa
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ===========================
+FAILED tests/test_review_repairs.py::test_unrelated_millions_text_cannot_supply_a_table_unit
+FAILED tests/test_review_repairs.py::test_unrecognized_material_subquestion_keeps_a_partial_status
+FAILED tests/test_review_repairs.py::test_operations_does_not_expose_attempt_evidence_ids
+FAILED tests/test_review_repairs.py::test_truncated_external_ledger_cannot_reopen_an_old_snapshot
+4 failed, 1 warning in 13.07s

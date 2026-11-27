@@ -1,0 +1,55 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_ test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance and EBITDA?-EBITDA] _
+
+desk = (<starlette.testclient.TestClient object at 0x00000247C4AB4830>, <generated local test credentials>)
+question = 'What is full-year revenue guidance and EBITDA?', missing = 'EBITDA'
+
+    @pytest.mark.parametrize('question,missing',[
+        ('What is full-year revenue guidance and EBITDA?', 'EBITDA'),
+        ('What is full-year revenue guidance for 2025 and 2026?', '2025'),
+    ])
+    def test_interpretation_does_not_drop_unsupported_metrics_or_requested_years(desk,question,missing):
+        client,credentials=desk
+        sign_in(client,credentials)
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'preserve-constraints'},json={
+            'question':question,'issuer_ids':['alder'],'as_of_utc':'2026-06-01T09:40:00Z',
+            'display_timezone':'UTC','source_types':['8-K']})
+        assert response.status_code==200,response.text
+        result=response.json()
+>       assert result['status']=='partial'
+E       AssertionError: assert 'answered' == 'partial'
+E         
+E         - partial
+E         + answered
+
+tests\test_semantic_search.py:35: AssertionError
+_ test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance for 2025 and 2026?-2025] _
+
+desk = (<starlette.testclient.TestClient object at 0x00000247DB63FED0>, <generated local test credentials>)
+question = 'What is full-year revenue guidance for 2025 and 2026?'
+missing = '2025'
+
+    @pytest.mark.parametrize('question,missing',[
+        ('What is full-year revenue guidance and EBITDA?', 'EBITDA'),
+        ('What is full-year revenue guidance for 2025 and 2026?', '2025'),
+    ])
+    def test_interpretation_does_not_drop_unsupported_metrics_or_requested_years(desk,question,missing):
+        client,credentials=desk
+        sign_in(client,credentials)
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'preserve-constraints'},json={
+            'question':question,'issuer_ids':['alder'],'as_of_utc':'2026-06-01T09:40:00Z',
+            'display_timezone':'UTC','source_types':['8-K']})
+        assert response.status_code==200,response.text
+        result=response.json()
+>       assert result['status']=='partial'
+E       AssertionError: assert 'answered' == 'partial'
+E         
+E         - partial
+E         + answered
+
+tests\test_semantic_search.py:35: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance and EBITDA?-EBITDA]
+FAILED tests/test_semantic_search.py::test_interpretation_does_not_drop_unsupported_metrics_or_requested_years[What is full-year revenue guidance for 2025 and 2026?-2025]
+2 failed, 1 deselected in 6.64s

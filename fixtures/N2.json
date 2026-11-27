@@ -1,0 +1,20 @@
+{
+  "evidence_id": "N2",
+  "source_id": "news",
+  "issuer_id": "alder",
+  "source_type": "news",
+  "item_id": "HL-0601-R1",
+  "locator": "Correction / paragraph 1",
+  "publisher_or_form": "Harbor Ledger (synthetic)",
+  "publication_or_acceptance_at": "2026-06-01T10:00:00Z",
+  "verified_available_at": "2026-06-01T10:00:00Z",
+  "observed_at": "2026-06-01T10:05:00Z",
+  "content": "We incorrectly reported that Alder Systems raised guidance. The issuer reaffirmed full-year revenue guidance.",
+  "mode": "synthetic",
+  "proof_kind": "authenticated_metadata",
+  "logical_id": "HL-0601",
+  "section": "body",
+  "replaces": "N1",
+  "revision_label": "Correction to N1",
+  "claim_period": "FY2026"
+}

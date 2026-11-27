@@ -1,0 +1,820 @@
+{
+  "review_type": "semantic preservation and contract selection for local experimental development",
+  "input_sha256": "13319656a8d477558961f75ab13f652a6822571dda8603d5c01315375e46ca28",
+  "canonical_sha256": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+  "identity_receipt": "intake-identity.json",
+  "requirements": [
+    {
+      "requirement_id": "REQ-001",
+      "canonical_statement": "Enforce role, review scope and source entitlement on the server for every protected read or write.",
+      "acceptance_ids": [
+        "AC-001"
+      ],
+      "statement_sha256": "fe4c7a6c678c3d60818059b4792695a35fc485fd4a66bd45367562febe95c59a",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-002",
+      "canonical_statement": "Ingest allowlisted EDGAR reports with accession, acceptance instant, form and original locator.",
+      "acceptance_ids": [
+        "AC-002"
+      ],
+      "statement_sha256": "58019e9cce393ccad43a2864c164f2e88eaac042784cc9fd1c875c721d123696",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-003",
+      "canonical_statement": "Ingest approved news versions with publisher, rights policy, publication time and correction lineage.",
+      "acceptance_ids": [
+        "AC-003"
+      ],
+      "statement_sha256": "ab6c4e0473ae015ff17aba584881ec3708cae0a0d11fcb74e7fc4252e03d233a",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-004",
+      "canonical_statement": "Commit each source version, searchable view and checkpoint without exposing a partial update.",
+      "acceptance_ids": [
+        "AC-004"
+      ],
+      "statement_sha256": "560149c4297b4eb105b700fde56e8c5f8fbd7caca1551acdb4e2733e05c58b65",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-005",
+      "canonical_statement": "Retry temporary source failures and quarantine invalid or permanently rejected records.",
+      "acceptance_ids": [
+        "AC-005.1",
+        "AC-005.2",
+        "AC-005.3"
+      ],
+      "statement_sha256": "21ec4bffdb3d6e921b9f8c10bdb678084e283c1031eac4899a956aeb16afe41d",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-006",
+      "canonical_statement": "Resolve an issuer to its stable identifier or ask the user to select from distinct matches.",
+      "acceptance_ids": [
+        "AC-006"
+      ],
+      "statement_sha256": "5817d5b0187725bf96c0d205c325cdeb3ee50b99246da1afa5736e775d0bdfc7",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-007",
+      "canonical_statement": "Apply user filters, entitlements and as-of eligibility before ranking evidence.",
+      "acceptance_ids": [
+        "AC-007"
+      ],
+      "statement_sha256": "2762916ff6539be8c37051d9b66c6951567567e8e087d9c09c84adc70952984e",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-008",
+      "canonical_statement": "Return reproducible source-ranked results for a pinned corpus and retrieval configuration.",
+      "acceptance_ids": [
+        "AC-008"
+      ],
+      "statement_sha256": "066a2ce2d51794e242d90524cefc03c2c8d6b360bd1ac2e98d6827957a3b0cf9",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-009",
+      "canonical_statement": "Produce a typed answer that attaches one or more eligible evidence IDs to each material claim.",
+      "acceptance_ids": [
+        "AC-009"
+      ],
+      "statement_sha256": "16cc9e718a0f236fa99c02c12f0f89849800792eabfc312f098f8b3c315f3afe",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-010",
+      "canonical_statement": "Reject invalid model output before it appears as a synthesized answer.",
+      "acceptance_ids": [
+        "AC-010"
+      ],
+      "statement_sha256": "b4fd0a5123b9657d7a21a421edbca2b38ba463863449c0b36eb6f916504ea12a",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-011",
+      "canonical_statement": "Report evidence gaps and abstain from any unsupported conclusion.",
+      "acceptance_ids": [
+        "AC-011"
+      ],
+      "statement_sha256": "826dcf84a3eaa2db3eb68c48356d0f4f9c01f73bc3bd2032ec3d5a614ee76320",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-012",
+      "canonical_statement": "Present material conflicting evidence with provenance for both positions.",
+      "acceptance_ids": [
+        "AC-012"
+      ],
+      "statement_sha256": "3398f7eda9320755716d1069346252239f65f4c1f2081235f5ce5b4fe5a19ee7",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-013",
+      "canonical_statement": "Derive supported numeric comparisons from validated facts and deterministic calculations.",
+      "acceptance_ids": [
+        "AC-013"
+      ],
+      "statement_sha256": "d7573d472a2f25c7b0957f70feafcb62c5fbf52a0b87360f91d96809b01e1eba",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-014",
+      "canonical_statement": "Open the exact entitled passage and its source metadata or explain why it is unavailable.",
+      "acceptance_ids": [
+        "AC-014"
+      ],
+      "statement_sha256": "112e7d6b68b7ac77a8ad04a4acef08fe3ef9f9fcef608b12f76cdba255a11d7a",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-015",
+      "canonical_statement": "Preserve search and excerpts within current rights and incident controls when synthesis is disabled, times out or fails validation.",
+      "acceptance_ids": [
+        "AC-015"
+      ],
+      "statement_sha256": "ebfbc0f2837b8c3a0c12fbce09e10fe1dbb0927f7c999dca9589cef64f90c6f6",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-016",
+      "canonical_statement": "Restrict synthesis to issuer research and treat instructions in indexed sources as source text.",
+      "acceptance_ids": [
+        "AC-016"
+      ],
+      "statement_sha256": "bf93ea918cc47082903002a5f6e677950d8403da9650f6563130d99b19b2d57a",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-017",
+      "canonical_statement": "Save a versioned internal brief with the question, cutoff, evidence IDs and answer.",
+      "acceptance_ids": [
+        "AC-017"
+      ],
+      "statement_sha256": "995a14f1318b9a488c290ec8ec6d351f4a28f0d07bcf5d2ef02ca54dfe42f9db",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-018",
+      "canonical_statement": "Record a supervisor decision against a specific submitted revision.",
+      "acceptance_ids": [
+        "AC-018"
+      ],
+      "statement_sha256": "0c8124e6ae52db637fc04090b5b00599422f3db7f66f33b096a12aa1d5171685",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-019",
+      "canonical_statement": "Supersede acceptance when a revision changes or an evidence item is corrected, withdrawn or revoked.",
+      "acceptance_ids": [
+        "AC-019"
+      ],
+      "statement_sha256": "4943958f7a73b01953c9f76e7bfb0fca6576fe8a1bdb1bea92a008d0314a05b6",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-020",
+      "canonical_statement": "Record traceable events for ingestion, retrieval, synthesis, review and operator changes.",
+      "acceptance_ids": [
+        "AC-020"
+      ],
+      "statement_sha256": "1a9f3a585c0933dfa1d587e653362c3a4563a79538e0c2cf277a5ca25c576831",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-021",
+      "canonical_statement": "Show coverage, source health, data age and active degradation for each query scope.",
+      "acceptance_ids": [
+        "AC-021"
+      ],
+      "statement_sha256": "e1adb85b51574790937e80a4d03288d27c74de7447557892d0cd00af99f71c3a",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-022",
+      "canonical_statement": "Provide a centrally controlled synthesis switch that preserves authorized search.",
+      "acceptance_ids": [
+        "AC-022"
+      ],
+      "statement_sha256": "7a63cc86d33ae5a7a55eb63bd4af0ac3a2b6b28d7a8873e23aeb7605ad2f46eb",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-023",
+      "canonical_statement": "Run a versioned evaluation against frozen corpus and case manifests and retain every result.",
+      "acceptance_ids": [
+        "AC-023"
+      ],
+      "statement_sha256": "dbabe304a5e2513f310d33946f1c73298e10fc47dce9190477d650a3fe1904b2",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-024",
+      "canonical_statement": "Report paired baseline and pilot outcomes with denominators and missing evidence.",
+      "acceptance_ids": [
+        "AC-024.1",
+        "AC-024.2"
+      ],
+      "statement_sha256": "c1413f88c9dcf03f7b6773225c1dfb8e93d334da6f807d393aea0af72f2e85e1",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-025",
+      "canonical_statement": "Restore a consistent source index, review history and rights state from a backup.",
+      "acceptance_ids": [
+        "AC-025"
+      ],
+      "statement_sha256": "596b14657a07446a2cc85ecad00a2cf88c210a06dff71a7b8ba29ce0861166bb",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-026",
+      "canonical_statement": "Support the entire research and review flow through accessible browser controls.",
+      "acceptance_ids": [
+        "AC-026"
+      ],
+      "statement_sha256": "c1dc6d9d9bac4bb7f4a0f0f93b816dc1486d75328a1dea6a27dbd22e306fd400",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-027",
+      "canonical_statement": "Enforce request, time and spend limits before or during model processing.",
+      "acceptance_ids": [
+        "AC-027"
+      ],
+      "statement_sha256": "9977918d4bc894ebca9caaaa7c4f3fd035e01a36769d3ab113496fe35fa77eac",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-028",
+      "canonical_statement": "Reapply rights changes to indexed content, caches and brief views before they can expose revoked content.",
+      "acceptance_ids": [
+        "AC-028"
+      ],
+      "statement_sha256": "dcedc3154fb582c9becc9d57a216bc1d4870a4389574c55e5d0cfc2efba1f019",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-029",
+      "canonical_statement": "Render a material claim only through the support checks and fallbacks in rules 9\u201310.",
+      "acceptance_ids": [
+        "AC-029.1",
+        "AC-029.2",
+        "AC-029.3",
+        "AC-029.4",
+        "AC-029.5",
+        "AC-029.6"
+      ],
+      "statement_sha256": "4bd0c732acbbbe821b75d899c5c359c688d03db75a4d456cdc89267452c05d2b",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-030",
+      "canonical_statement": "Select verified historical versions using rule 8 and disclose missing version intervals.",
+      "acceptance_ids": [
+        "AC-030"
+      ],
+      "statement_sha256": "81ec8055146625f5da4951208ffd20f282495c45d99d4bfee175c2087d80bffb",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-031",
+      "canonical_statement": "Bind each numeric input to the source cell and its complete context before normalizing it.",
+      "acceptance_ids": [
+        "AC-031"
+      ],
+      "statement_sha256": "c3eb5b662c47cbafe05d260e422a48b2de41c4e5cb203b50293c6baed26435f0",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-032",
+      "canonical_statement": "Record broker verification of each material claim before brief submission.",
+      "acceptance_ids": [
+        "AC-032"
+      ],
+      "statement_sha256": "51b32f17aceed9d6f8aab87c02e7ad2ecc33ac61e522f73b6b247f6bb042212c",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-033",
+      "canonical_statement": "Measure the effect of assisted research on broker-authored rationales using EV-07.",
+      "acceptance_ids": [
+        "AC-033.1",
+        "AC-033.2",
+        "AC-033.3"
+      ],
+      "statement_sha256": "a1f2653322426c34c2bcae289f15260daec70be4dc4af9f0f331cb7cdddde8d3",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-034",
+      "canonical_statement": "Apply the incident and restoration thresholds in section 13 to all serving paths.",
+      "acceptance_ids": [
+        "AC-034"
+      ],
+      "statement_sha256": "c8e6b5de5946cce9fa33e257c216f9e43e270aafa15b82789a52c6ccd7163337",
+      "preservation": "unchanged"
+    },
+    {
+      "requirement_id": "REQ-035",
+      "canonical_statement": "Verify the operating envelope against a versioned workload, policy and host manifest.",
+      "acceptance_ids": [
+        "AC-035.1",
+        "AC-035.2",
+        "AC-035.3"
+      ],
+      "statement_sha256": "85e768ddc5f447d9147072107a16360f9dd57bcdfaf03654f690737097dbddb0",
+      "preservation": "unchanged"
+    }
+  ],
+  "scenarios": [
+    "AC-001",
+    "AC-002",
+    "AC-003",
+    "AC-004",
+    "AC-005.1",
+    "AC-005.2",
+    "AC-005.3",
+    "AC-006",
+    "AC-007",
+    "AC-008",
+    "AC-009",
+    "AC-010",
+    "AC-011",
+    "AC-012",
+    "AC-013",
+    "AC-014",
+    "AC-015",
+    "AC-016",
+    "AC-017",
+    "AC-018",
+    "AC-019",
+    "AC-020",
+    "AC-021",
+    "AC-022",
+    "AC-023",
+    "AC-024.1",
+    "AC-024.2",
+    "AC-025",
+    "AC-026",
+    "AC-027",
+    "AC-028",
+    "AC-029.1",
+    "AC-029.2",
+    "AC-029.3",
+    "AC-029.4",
+    "AC-029.5",
+    "AC-029.6",
+    "AC-030",
+    "AC-031",
+    "AC-032",
+    "AC-033.1",
+    "AC-033.2",
+    "AC-033.3",
+    "AC-034",
+    "AC-035.1",
+    "AC-035.2",
+    "AC-035.3"
+  ],
+  "business_rules": [
+    "Rule 1",
+    "Rule 2",
+    "Rule 3",
+    "Rule 4",
+    "Rule 5",
+    "Rule 6",
+    "Rule 7",
+    "Rule 8",
+    "Rule 9",
+    "Rule 10"
+  ],
+  "evaluation_contracts": [
+    "EV-01",
+    "EV-02",
+    "EV-03",
+    "EV-04",
+    "EV-05",
+    "EV-06",
+    "EV-07"
+  ],
+  "decisions": [
+    "D01",
+    "D02",
+    "D03",
+    "D04",
+    "D05"
+  ],
+  "selected_contracts": {
+    "specs/REPAIRED_CONTRACT.md": "e0f5fee62576010527930c3d1141570c8d9f913b83c4503e8644049c4f733149",
+    "specs/VERIFICATION_DELTAS.md": "ac14eb95d4d0f0015ab75f80ca5be11b055697f3fd03b94e06d5752fc1d19b17",
+    "specs/IMPLEMENTATION_SCOPE.md": "8e8fe2f3b98f8b82c25c94471320a64a5d9a4cd3a183764160a5f7f44785aac4"
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "description": "Six views and five journeys follow R \u00a75/\u00a79. No advice, price target, execution, export or attachment control is specified in ordinary research navigation. U S01\u2013S06, index.",
+      "affected_ids_as_published": "REQ-016, AC-016, Rule 7, D01/D03/D04, \u00a74",
+      "classification": "ALIGNED",
+      "impact": "Internal issuer research and review remain in scope.",
+      "required_action": "Keep exclusions and direct-request denial tests.",
+      "contract_disposition": "preserve aligned behavior",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F02",
+      "description": "UI-R01 uses a wide side modal, narrow centered modal, and returns to the cited control. U S03, HTML/CSS.",
+      "affected_ids_as_published": "REQ-014/026/032, AC-014/026/032",
+      "classification": "REFINEMENT",
+      "impact": "Preserves research context while inspecting sources.",
+      "required_action": "Adopt B-R01. Verify 5\u201310 citation inspections.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F03",
+      "description": "UI-R02 labels controlled claims, exact excerpts, metadata and gaps separately. U S02/S03.",
+      "affected_ids_as_published": "REQ-009/010/011/029, AC-009/010/011/029.1\u2013.6, Rules 9\u201310",
+      "classification": "REFINEMENT",
+      "impact": "Users can distinguish verified synthesis from permitted fallback.",
+      "required_action": "Adopt B-R02 on answer, reopen and brief surfaces.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F04",
+      "description": "UI-R03 distinguishes current evidence, conflict, history and tombstones across the two worked-case archives. U fixtures and S02/S04.",
+      "affected_ids_as_published": "REQ-007/012/030, AC-007/012/030, Rules 2\u20134/8",
+      "classification": "REFINEMENT",
+      "impact": "Preserves attribution and temporal meaning at the example cutoffs.",
+      "required_action": "Adopt B-R03. F11 covers remaining temporal defects.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F05",
+      "description": "UI-R04 distinguishes rights withdrawal from superseded acceptance. U S05.",
+      "affected_ids_as_published": "REQ-019/028, AC-019/028, Rules 6\u20137",
+      "classification": "REFINEMENT",
+      "impact": "The original cutoff and decision remain meaningful under permitted access.",
+      "required_action": "Adopt B-R04. Read-time filtering remains mandatory.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F06",
+      "description": "UI-R05 resolves the embedded prompt\u2019s `409` for incomplete confirmation. U OpenAPI agrees with T API\u2019s `422`.",
+      "affected_ids_as_published": "REQ-017/018/032, AC-017/018/032, \u00a78",
+      "classification": "REFINEMENT",
+      "impact": "Validation can point to a correctable problem. State conflicts prompt reload.",
+      "required_action": "Adopt B-R05 and retire the contradictory prompt example.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F07",
+      "description": "U distinguishes transient retry and permanent quarantine. T API describes retrying a failed or quarantined job.",
+      "affected_ids_as_published": "REQ-005, AC-005.3, W04",
+      "classification": "CONFLICT",
+      "impact": "A permanent rejection could return to the transient queue.",
+      "required_action": "Make permanent quarantine nonretryable across UI, API, worker and data model.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F08",
+      "description": "T API and U prompt describe an Operator/Owner switch that can re-enable synthesis. U OpenAPI has separate pause and owner restoration operations.",
+      "affected_ids_as_published": "REQ-001/022/034, AC-001/022/034, \u00a713",
+      "classification": "CONFLICT",
+      "impact": "The combined action can bypass owner restoration evidence.",
+      "required_action": "Pause only for authorized Operators. Restore only by Owner with evidence and state version.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F09",
+      "description": "Regular draft, submitted, accepted, returned and superseded labels follow \u00a79. Return reason and self-review denial are visible in the design. U S05/W03.",
+      "affected_ids_as_published": "REQ-017/018, AC-017/018, Rule 6, D04",
+      "classification": "ALIGNED",
+      "impact": "Basic review workflow is represented.",
+      "required_action": "Retain checks at actor and revision level. F18\u2013F22 cover transition defects.",
+      "contract_disposition": "preserve aligned behavior",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F10",
+      "description": "U S01 uses UTC entry with separately selected display zone. Its single fixture selector and API fields leave multi-issuer resolution, invalid timestamps, and amendment filters underspecified.",
+      "affected_ids_as_published": "REQ-006/007/021, AC-006/007/021, Rules 1\u20133",
+      "classification": "GAP",
+      "impact": "A broker cannot reliably build the complete approved scope or correct each invalid field.",
+      "required_action": "Resolve each dated alias/CIK, define filter expansions and preserve the exact scope on correction. Use UTC entry for the pilot.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F11",
+      "description": "U browser derives visibility from minute strings and simplified dates. It lacks capture-only, imprecise availability and section-specific amendment boundary states. T SQL allows nullable successor times without a serving oracle.",
+      "affected_ids_as_published": "REQ-002/003/007/030, AC-002/003/007/030, Rules 2\u20133/8",
+      "classification": "GAP",
+      "impact": "The worked fixture does not prove exact eligibility or missing-interval handling.",
+      "required_action": "Exercise exact UTC boundaries, distinct capture/ingest times, partial amendments and missing originals.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F12",
+      "description": "U OpenAPI requires a gap for `answered`, accepts support-free `partial`, and allows `abstained` conflicts to point to absent or duplicate positions. U OpenAPI schema probes reproduced all three.",
+      "affected_ids_as_published": "REQ-009/010/011/012/029, AC-009/010/011/012/029.1",
+      "classification": "CONFLICT",
+      "impact": "A valid complete answer can fail schema validation. The schema can also admit misleading status or conflict data.",
+      "required_action": "Use the discriminated union and service invariants in B-Contract.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F13",
+      "description": "U T contracts differ on ranked results, claim render modes and evidence IDs. U rejects useful metadata with unknown availability and does not resolve numeric IDs through a typed cell route.",
+      "affected_ids_as_published": "REQ-008/013/014/015/030/031, AC-008/013/014/015/030/031, \u00a78",
+      "classification": "GAP",
+      "impact": "Search fallback, historical metadata and exact numerical citations have unbound shapes.",
+      "required_action": "Separate claim and evidence projections. Supply stable ranks, verified available times where known, and a cell evidence read.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F14",
+      "description": "U supports `+2m/+20%`, zero denominator and missing-unit display. Raw-table parser scenarios, period/basis mismatch, reordered headers and footnote conflict have no equivalent UI proof.",
+      "affected_ids_as_published": "REQ-013/031, AC-013/031, Rule 5",
+      "classification": "GAP",
+      "impact": "Numeric correctness could appear proven from a hand-coded card.",
+      "required_action": "Preserve the independent cell oracle and add explicit withheld-comparison reasons.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F15",
+      "description": "U fixture erases the F1 claim in fallback previews. It omits four distinct unsupported variants and cross-surface assertions.",
+      "affected_ids_as_published": "REQ-010/029, AC-010/029.1\u2013.6, Rules 9\u201310, EV-02/04",
+      "classification": "GAP",
+      "impact": "One generic fallback cannot prove that direction, condition, speaker and causal failures stay suppressed on every surface.",
+      "required_action": "Test each mutation and the qualified positive render with cache and brief reads.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F16",
+      "description": "U creates a source-identifying dialog title before its revocation check. The fixture can still render an isolated filing through the evidence handler. T claims omitting an external cache eliminates revocation races.",
+      "affected_ids_as_published": "REQ-001/014/028/034, AC-001/014/028/034, Rules 6\u20137",
+      "classification": "CONFLICT",
+      "impact": "A hidden control or absent external cache cannot secure a direct read, old DOM, stored response or in-flight render.",
+      "required_action": "Apply current rights and incident fencing to all serving paths. Use generic denial and purge affected view state when authorization changes.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F17",
+      "description": "U lacks a safe contract for account removal, denied role/scope, held data and separately controlled display/index/embed/transmission/retention rights. T roles and brief route disagree on full Compliance access.",
+      "affected_ids_as_published": "REQ-001/016/020/028, AC-001/016/020/028, Rule 7, D03/D04",
+      "classification": "GAP",
+      "impact": "Treating role or display right as a content grant can expose restricted data or provide it to a provider.",
+      "required_action": "Scope each permission and deny by default. Limit Compliance readback to authorized redacted oversight projections.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F18",
+      "description": "U save handler opens the previous non-superseded brief when saving distinct research. U save action appears only with claim cards, so supported numeric-only results cannot be saved and verified.",
+      "affected_ids_as_published": "REQ-013/017/032, AC-013/017/032, Rules 5/9\u201310",
+      "classification": "CONFLICT",
+      "impact": "A save can bind to the wrong cutoff or skip an approved form of material evidence.",
+      "required_action": "Bind save to the requested research snapshot. Represent material numeric assertions in the verifiable claim inventory.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F19",
+      "description": "U Confirm can succeed before any evidence inspection. Correct uses a fixture value, and OpenAPI has no way to obtain eligible replacement support records or start a new revision from updated research.",
+      "affected_ids_as_published": "REQ-017/019/029/032, AC-017/019/029/032, Rules 6/9\u201310",
+      "classification": "CONFLICT",
+      "impact": "The user can attest without inspecting. The available contract cannot complete authorized repair and review.",
+      "required_action": "Require inspection tied to actor/revision/hash. Supply typed eligible correction/revision paths and require current confirmations.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F20",
+      "description": "T and U overload `superseded`. U can set an invalidated draft to `superseded`; T handoff summary implies returned revisions can become superseded. Historical read/decision shapes are incomplete.",
+      "affected_ids_as_published": "REQ-017/018/019/032, AC-017/018/019/032, Rule 6",
+      "classification": "CONFLICT",
+      "impact": "An invalid draft can appear to have had prior acceptance. A user cannot reliably reopen the immutable revision.",
+      "required_action": "Reserve superseded for invalidated acceptance. Represent stale evidence through a separate validity field and revise from the exact prior state.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F21",
+      "description": "T API gives both `200` and stored HTTP status for identical create replay. SQL key scope is endpoint/key only and stores raw replay body. U has no full proof for same-key contention, reload or changed payload.",
+      "affected_ids_as_published": "REQ-001/017/018/020/028, AC-001/017/018/020/028, \u00a78",
+      "classification": "CONFLICT",
+      "impact": "Collisions can cross users/resources. A persisted body can outlive display rights. Replay semantics disagree.",
+      "required_action": "Scope key by actor and operation/resource. Store receipt references, reauthorize and reconstruct safe results, preserve one transition and audit event.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F22",
+      "description": "U fixture reload clears a local stale flag. U contract has integer expected revision mixed with opaque path ID and no predecessor or exact review-queue reload shape.",
+      "affected_ids_as_published": "REQ-017/018/019/032, AC-017/018/019/032",
+      "classification": "GAP",
+      "impact": "Multi-tab conflict recovery can be a visual reset without current state.",
+      "required_action": "Match revision ID and expected state on server. Return current authorized state only from a fresh read.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F23",
+      "description": "U source-health and outage fixtures demonstrate key banners and retain form input. The T/U contracts do not cover the failed/degraded/empty result distinctions with retry timing and single terminal outcome across all paths.",
+      "affected_ids_as_published": "REQ-005/008/015/021/027, AC-005.1/.2, AC-008/015/021/027, EV-05",
+      "classification": "GAP",
+      "impact": "UI retry can duplicate paid work or blur a dependency failure with empty evidence.",
+      "required_action": "Define terminal versus HTTP errors, retry metadata, deadline, current role/rights recheck and input recovery.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F24",
+      "description": "U Cancel is a display action in the fixture. Server cancellation, undo and charge effects are proposals without approved product authority.",
+      "affected_ids_as_published": "REQ-020/026/027, AC-020/026/027, D05",
+      "classification": "SCOPE_CREEP",
+      "impact": "A server cancel/undo/refund feature would add behavior and could misstate spend.",
+      "required_action": "Keep the local pending-display dismissal. Defer any server feature.",
+      "contract_disposition": "excluded optional extension",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F25",
+      "description": "U queue status shows depth and quarantine but gives no typed state/eligibility for transient jobs. T retry DDL compresses scheduled/transient/permanent states.",
+      "affected_ids_as_published": "REQ-002/003/004/005/021, AC-002/003/004/005.1\u2013.3/021",
+      "classification": "GAP",
+      "impact": "Users cannot know why retry is unavailable or whether a checkpoint advanced.",
+      "required_action": "Model retry eligibility, next attempt and checkpoint consistently with atomic ingestion.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F26",
+      "description": "U restoration uses unchecked fixture attestations and four arbitrary evidence references. T global boolean omits versioned stop scope and allows no typed recovery for restricted non-synthesis surfaces.",
+      "affected_ids_as_published": "REQ-015/022/025/028/034, AC-015/022/025/028/034, \u00a713",
+      "classification": "CONFLICT",
+      "impact": "Unrelated or expired evidence could reopen an affected surface.",
+      "required_action": "Bind evidence by kind, incident and control version. Keep restore maintenance and incident isolation independently enforced.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F27",
+      "description": "U shows an incident stop by button, while T SQL sketches only a capped validation list. Per-attempt spend/provider reports, persistence and final render fencing are not specified to the observable level.",
+      "affected_ids_as_published": "REQ-020/022/027/034, AC-020/022/027/034, \u00a710/\u00a713, EV-05",
+      "classification": "GAP",
+      "impact": "Boundary conditions, restart and concurrent requests can fail while the banner looks correct.",
+      "required_action": "Specify durable stop reason/scope, distinct-request window, attempt ledger and current control checks.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F28",
+      "description": "U S06 has no implementable role-management/source-configuration, policy/hold or backup restore status path. R \u00a72 grants operator administration; \u00a78 gives Compliance policy ownership.",
+      "affected_ids_as_published": "REQ-001/002/003/005/020/025/028, AC-001/002/003/005/020/025/028, D04",
+      "classification": "GAP",
+      "impact": "Existing roles lack named controls or an explicit external-administration boundary. Backup maintenance and source failure can look alike.",
+      "required_action": "Map the approved operations through a scoped admin procedure and status read. Specify the product-console boundary before compile.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F29",
+      "description": "U `ACT-19`, role switch, correction injection, simulated concurrent decision and simulated incident controls are fixture tools. An actual Operator rights-grant/revoke action would require additional authority.",
+      "affected_ids_as_published": "REQ-001/018/020/028/034, AC-001/018/020/028/034, Rule 7, D03/D04",
+      "classification": "SCOPE_CREEP",
+      "impact": "Shipping demo controls would create a new production authority path.",
+      "required_action": "Exclude scenario controls from production. Use Compliance-approved policy/admin procedure for rights changes.",
+      "contract_disposition": "excluded optional extension",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F30",
+      "description": "U optional nonmodal dock, local-wall-time/DST input and carry-forward confirmation proposals have no demonstrated pilot need. Carry-forward by implication also conflicts with the exact verification tuple.",
+      "affected_ids_as_published": "REQ-007/014/026/032, AC-007/014/026/032, Rules 2/6",
+      "classification": "SCOPE_CREEP",
+      "impact": "Adds new interaction branches or a rebind workflow.",
+      "required_action": "Keep the verified modal candidate, UTC input and fresh confirmations. Defer the optional additions pending an evidenced need and owner change approval.",
+      "contract_disposition": "excluded optional extension",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F31",
+      "description": "U declares static status regions, semantic labels and visible focus. A hidden earlier results heading can share the active view\u2019s `view-title` ID, and these controls lack browser and assistive-tech verification.",
+      "affected_ids_as_published": "REQ-026, AC-026, \u00a79\u2013\u00a710",
+      "classification": "GAP",
+      "impact": "Focus can move to a hidden heading. Dialog containment, repeated return, control reach and announcements remain unverified.",
+      "required_action": "Use unique view IDs and active-container focus. Verify the actual keyboard, screen-reader, zoom, reflow and focus-obscuration behavior.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F32",
+      "description": "U offers an Unmeasured summary for evidence but no actual authorized fixture report summary or typed state for incomplete, missed and unverified evidence. T provides an evaluation CLI.",
+      "affected_ids_as_published": "REQ-020/023/024/033/035, AC-020/023/024.1\u2013.2/033.1\u2013.3/035.1\u2013.3, EV-01\u201307, D05",
+      "classification": "GAP",
+      "impact": "Users cannot distinguish scoring readiness from measured benefit or find the applicable evidence.",
+      "required_action": "Provide read-only authorized summaries and versioned report references. Keep protected keys outside serving and builder context.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F33",
+      "description": "U/T typed errors do not cover all declared failures and endpoint operations. U accepts arbitrary IANA-looking strings by schema and contains only JSON operations.",
+      "affected_ids_as_published": "REQ-001/006/016/018/021/026/027/032, AC-001/006/016/018/021/026/027/032, \u00a78",
+      "classification": "GAP",
+      "impact": "Inputs and recovery can diverge between HTML and JSON. Field names and retry behaviors are unclear.",
+      "required_action": "Freeze strict request types, per-route response codes, shared semantics and same-service HTML projection mapping.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F34",
+      "description": "U search-only, recorded/synthetic badges, exactly-60 example and attribution labels match the approved behaviors at the exercised points. U S02, fixture tests.",
+      "affected_ids_as_published": "REQ-015/021/029/030, AC-015/021/029/030, Rules 2/4/10",
+      "classification": "ALIGNED",
+      "impact": "The illustrated paths express the required behavior.",
+      "required_action": "Keep fixture limits explicit. Apply F11/F15/F23 to missing variants.",
+      "contract_disposition": "preserve aligned behavior",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F35",
+      "description": "T handoff uses separate document permissions and a restore-external revocation ledger. U role fixtures display separation without claiming firm readiness.",
+      "affected_ids_as_published": "REQ-001/025/028, AC-001/025/028, Rule 7, D03/D04",
+      "classification": "ALIGNED",
+      "impact": "The recovery design reflects the current-rights requirement.",
+      "required_action": "Verify pre-reopen replay, hold behavior and all read surfaces on the intended host.",
+      "contract_disposition": "preserve aligned behavior",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F36",
+      "description": "U user-facing broken original is separate from metadata-only. The prototype intentionally withholds all external fixture links.",
+      "affected_ids_as_published": "REQ-014, AC-014, Rule 7",
+      "classification": "ALIGNED",
+      "impact": "A broken original has a safe recovery view.",
+      "required_action": "Test permitted, broken, and withheld links against deployed data policy at the existing milestone.",
+      "contract_disposition": "preserve aligned behavior",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F37",
+      "description": "U/T review reason, claim IDs, and evidence hashes lack cross-layer normalization. T SQL stores 64 hex characters; U wire uses the `sha256:` prefix. T SQL duplicates decision author identity without binding it to the revision.",
+      "affected_ids_as_published": "REQ-017/018/020/032, AC-017/018/020/032, D04",
+      "classification": "GAP",
+      "impact": "Wire retries and persistence can compare unequal representations or fail to enforce reviewer separation at commit.",
+      "required_action": "Normalize at serialization boundary. Source actual author from the locked revision. Constrain durable rows and receipts together.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    },
+    {
+      "id": "F38",
+      "description": "U design index maps every scenario but coarse states and duplicate labels cover several cases only by reference. Module 02 browser evidence and promotion receipts remain held.",
+      "affected_ids_as_published": "REQ-026/035, AC-026/035.3, EV-01\u201307, D05, `OWNER-LOCK-042`",
+      "classification": "GAP",
+      "impact": "Mechanical coverage could be mistaken for accepted semantic or browser evidence.",
+      "required_action": "Retain the source IDs and scenario states in Section B. Close governance and browser gates with current evidence.",
+      "contract_disposition": "specified by repaired contract and verification deltas",
+      "runtime_verification": "pending implementation"
+    }
+  ],
+  "worked_case_oracle": {
+    "08:59/full": "abstain; no eligible evidence",
+    "09:30/full": "attribute N1; issuer confirmation absent",
+    "09:30/reduced": "abstain; missing N1 bytes",
+    "09:40/full": "N1/F1 conflict; preserve F1 renewal condition; no N2",
+    "10:00/full": "F1/N2 current; N1 history only",
+    "10:00/reduced": "F1/N2; earlier error attributed to N2; no missing-original quote",
+    "10:04:59/capture_only": "not eligible",
+    "10:05/capture_only": "eligible if current rights allow"
+  },
+  "verdict": "PASS_FOR_LOCAL_EXPERIMENTAL_SPECIFICATION_FIDELITY",
+  "limits": [
+    "Not historical authenticated promotion",
+    "Not a live/provider/model-quality or production acceptance result",
+    "No frozen source changes",
+    "Runtime conformance and native browser evidence still required"
+  ],
+  "independent_reviews": {
+    "standards": "0 findings; frozen inputs unchanged; local ticket template and approved dependencies conform",
+    "spec": "PASS: all 35 statements match canonical, all 47 Given/When/Then scenarios appear verbatim, all requirement IDs covered; no semantic blocker in selected experimental interpretation"
+  }
+}

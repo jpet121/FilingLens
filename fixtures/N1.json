@@ -1,0 +1,20 @@
+{
+  "evidence_id": "N1",
+  "source_id": "news",
+  "issuer_id": "alder",
+  "source_type": "news",
+  "item_id": "HL-0601",
+  "locator": "Markets / paragraph 2",
+  "publisher_or_form": "Harbor Ledger (synthetic)",
+  "publication_or_acceptance_at": "2026-06-01T09:00:00Z",
+  "verified_available_at": "2026-06-01T09:00:00Z",
+  "observed_at": "2026-06-01T10:05:00Z",
+  "content": "Alder Systems raised its full-year revenue guidance.",
+  "mode": "synthetic",
+  "proof_kind": "authenticated_metadata",
+  "logical_id": "HL-0601",
+  "section": "body",
+  "replaces": null,
+  "revision_label": "Original edition",
+  "claim_period": "FY2026"
+}

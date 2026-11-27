@@ -1,0 +1,23 @@
+[
+  {
+    "question": "What changed?",
+    "status": "abstained",
+    "evidence_ids": [],
+    "claim_count": 0,
+    "gap_kinds": [
+      "insufficient_evidence"
+    ]
+  },
+  {
+    "question": "What is the full-year revenue guidance?",
+    "status": "partial",
+    "evidence_ids": [
+      "F1",
+      "N1"
+    ],
+    "claim_count": 2,
+    "gap_kinds": [
+      "insufficient_evidence"
+    ]
+  }
+]

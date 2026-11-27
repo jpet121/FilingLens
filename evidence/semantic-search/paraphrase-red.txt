@@ -1,0 +1,25 @@
+F                                                                        [100%]
+================================== FAILURES ===================================
+_ test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer _
+
+desk = (<starlette.testclient.TestClient object at 0x00000259663FC6E0>, <generated local test credentials>)
+
+    def test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer(desk):
+        client,credentials=desk
+        sign_in(client,credentials)
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'semantic-guidance'},json={
+            'question':'where are sales expected to land this year?',
+            'issuer_ids':['alder'],'as_of_utc':'2026-06-01T09:40:00Z',
+            'display_timezone':'UTC','source_types':['8-K']})
+        assert response.status_code==200,response.text
+        result=response.json()
+>       assert result['status']=='answered'
+E       AssertionError: assert 'abstained' == 'answered'
+E         
+E         - answered
+E         + abstained
+
+tests\test_semantic_search.py:15: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer
+1 failed in 2.88s

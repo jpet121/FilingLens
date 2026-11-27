@@ -1,0 +1,65 @@
+{
+  "scope": "Actual local UI; automated evidence does not establish application acceptance or full WCAG conformance",
+  "passed": 3,
+  "failed": 1,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst",
+      "phase": "workspace",
+      "passed": false,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": []
+      },
+      "stage": "guide and prepared brief",
+      "failure_type": "AssertionError",
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "operator",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "compliance",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "evaluation": [],
+        "audit": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "owner",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "evaluation": [],
+        "audit": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    }
+  ]
+}

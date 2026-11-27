@@ -1,0 +1,20 @@
+{
+  "fixed_point": "input-baseline",
+  "fixed_point_sha": "cb73f402f9546d7e7444ba4ee65821e675657035",
+  "full_comparison": "git diff input-baseline...HEAD",
+  "full_diff_nonempty": true,
+  "previous_reviewed_handoff": "fde21ec",
+  "followup_comparison": "git diff fde21ec...HEAD",
+  "reviewed_repair": "7656746",
+  "standards": {
+    "reviewer": "short_question_standards",
+    "findings": 0,
+    "verdict": "pass"
+  },
+  "spec": {
+    "reviewer": "short_question_spec",
+    "findings": 0,
+    "verdict": "pass"
+  },
+  "scope": "Read-only fresh parallel reviewers; historical live/human gates remain held"
+}

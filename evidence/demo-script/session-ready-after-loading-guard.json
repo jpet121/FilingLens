@@ -1,0 +1,43 @@
+{
+  "scenario": "Sign out before the real session GET is delivered",
+  "passed": 4,
+  "failed": 0,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "actor": "operator",
+      "passed": true,
+      "delete_count": 1,
+      "delete_statuses": [
+        200
+      ]
+    },
+    {
+      "browser": "Chrome",
+      "actor": "analyst",
+      "passed": true,
+      "delete_count": 1,
+      "delete_statuses": [
+        200
+      ]
+    },
+    {
+      "browser": "Edge",
+      "actor": "operator",
+      "passed": true,
+      "delete_count": 1,
+      "delete_statuses": [
+        200
+      ]
+    },
+    {
+      "browser": "Edge",
+      "actor": "analyst",
+      "passed": true,
+      "delete_count": 1,
+      "delete_statuses": [
+        200
+      ]
+    }
+  ]
+}

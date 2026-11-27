@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="235.623" timestamp="2026-11-27T09:56:39.008873-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_demo_data" name="test_all_demo_accounts_have_nonempty_verified_rehearsal_paths" time="235.442"><failure message="AssertionError: [{'actor_id': 'analyst5', 'case_id': 'alder/type-10Q', 'passed': False, 'failure': 'Browser action failed or returned no evidence', ...}]&#10;assert [{'actor_id':...idence', ...}] == []&#10;  &#10;  Left contains one more item: {'actor_id': 'analyst5', 'case_id': 'alder/type-10Q', 'passed': False, 'failure': 'Browser action failed or returned no evidence', ...}&#10;  Use -v to get more diff">desk = (&lt;starlette.testclient.TestClient object at 0x000001FED259F620&gt;, &lt;generated local test credentials&gt;)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-118/test_all_demo_accounts_have_no0')
+
+    def test_all_demo_accounts_have_nonempty_verified_rehearsal_paths(desk, tmp_path):
+        import subprocess, sys
+    
+        client, credentials = desk
+        cli(
+            "prepare-demo",
+            "--new-run",
+            *authorized_file(tmp_path, credentials, "compliance")
+        )
+        result = subprocess.run(
+            [
+                sys.executable,
+                "-m",
+                "filinglens",
+                "demo-preflight",
+                *authorized_file(tmp_path, credentials, "compliance"),
+            ],
+            capture_output=True,
+            text=True,
+        )
+        report = json.loads(result.stdout)
+        failures = [row for row in report["checks"] if not row["passed"]]
+&gt;       assert failures == [], failures
+E       AssertionError: [{'actor_id': 'analyst5', 'case_id': 'alder/type-10Q', 'passed': False, 'failure': 'Browser action failed or returned no evidence', ...}]
+E       assert [{'actor_id':...idence', ...}] == []
+E         
+E         Left contains one more item: {'actor_id': 'analyst5', 'case_id': 'alder/type-10Q', 'passed': False, 'failure': 'Browser action failed or returned no evidence', ...}
+E         Use -v to get more diff
+
+tests\test_demo_data.py:136: AssertionError</failure></testcase></testsuite></testsuites>

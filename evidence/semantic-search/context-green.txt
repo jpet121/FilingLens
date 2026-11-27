@@ -1,0 +1,31 @@
+......F                                                                  [100%]
+================================== FAILURES ===================================
+_______ test_followup_uses_only_explicit_same_author_compatible_context _______
+
+desk = (<starlette.testclient.TestClient object at 0x000001EFB479E470>, <generated local test credentials>)
+
+    def test_followup_uses_only_explicit_same_author_compatible_context(desk):
+        client,credentials=desk;cli('ingest','--file','fixtures/Q2.json');sign_in(client,credentials)
+        body=dict(question='Compare Q2 revenue year over year',issuer_ids=['alder'],as_of_utc='2026-07-01T12:00:00Z',display_timezone='UTC',source_types=['10-Q'])
+        first=client.post('/api/v1/queries',headers={'Idempotency-Key':'first'},json=body).json()
+        follow=dict(body,question='how much did it go up?',context_query_id=first['query_id'])
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'follow'},json=follow)
+        assert response.status_code==200,response.text
+        result=response.json()
+        assert result['status']=='answered'
+        assert result['computations'][0]['percent_change']=='20.00'
+        assert result['understanding']['context_query_id']==first['query_id']
+        changed=client.post('/api/v1/queries',headers={'Idempotency-Key':'changed'},json=dict(follow,issuer_ids=['alpine'])).json()
+        assert changed['status']=='clarify' and changed['status_reason']=='CONTEXT_SCOPE_CHANGED'
+        sign_in(client,credentials,'analyst2')
+        assert client.post('/api/v1/queries',headers={'Idempotency-Key':'other'},json=follow).status_code==403
+>       assert client.get('/api/v1/issuers/resolve',params={'alias':'Aldar','as_of_utc':body['as_of_utc']}).json()['candidates']==[]
+E       AssertionError: assert [{'issuer': {...until': None}] == []
+E         
+E         Left contains one more item: {'issuer': {'issuer_id': 'alder', 'cik': '0000123456', 'legal_name': 'Alder Systems'}, 'alias': 'ALD', 'effective_from': '2000-01-01T00:00:00Z', 'effective_until': None}
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:96: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_followup_uses_only_explicit_same_author_compatible_context
+1 failed, 6 passed in 24.89s

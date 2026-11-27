@@ -1,0 +1,504 @@
+{
+  "scope": "Exact published local semantic demo; native browsers, actual sources and local encoder; no acceptance/release claim",
+  "started_from_commit": "e4991af66cfebddc43e0362721734395a13d19fb",
+  "recorded_at_utc": "2026-11-27T20:46:15.933627+00:00",
+  "passed": 0,
+  "failed": 3,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst",
+      "issuer": "alder",
+      "cutoff": "2026-11-20T18:00:00Z",
+      "steps": [
+        {
+          "step": "login",
+          "passed": true
+        },
+        {
+          "step": "issuer",
+          "input": "Aldar Systms",
+          "confirmed": "Alder Systems",
+          "cik": "0000123456"
+        },
+        {
+          "step": "prediction",
+          "input": "where are sal",
+          "chosen": "What is full-year revenue guidance?"
+        },
+        {
+          "step": "prediction answer",
+          "question": "What is full-year revenue guidance?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 10,
+          "verified_text": [
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "alder",
+            "alder",
+            "alder"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "typo answer",
+          "question": "revnue guidnce?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 10,
+          "verified_text": [
+            "revnue \u2192 revenue",
+            "guidnce \u2192 guidance",
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "alder",
+            "alder",
+            "alder"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "inspect source and Escape",
+          "passed": true
+        },
+        {
+          "step": "conversational guidance",
+          "question": "where are sales expected to land this year?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 10,
+          "verified_text": [
+            "Interpreted as:",
+            "2026",
+            "full-year revenue guidance",
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "alder",
+            "alder",
+            "alder"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "2026 comparison",
+          "question": "Compare Q2 2026 revenue year over year",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 11,
+          "verified_text": [
+            "30.00%",
+            "13000000 USD vs 10000000 USD"
+          ]
+        },
+        {
+          "step": "2026 source identity and operands",
+          "source_issuers": [
+            "alder",
+            "alder"
+          ],
+          "cells": [
+            [
+              "2026-06-30",
+              "13000000"
+            ],
+            [
+              "2025-06-30",
+              "10000000"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "step": "2025 follow-up",
+          "question": "what about 2025?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 11,
+          "verified_text": [
+            "33.33%",
+            "12000000 USD vs 9000000 USD",
+            "Using your previous research context with the same filters."
+          ]
+        },
+        {
+          "step": "2025 source identity and operands",
+          "source_issuers": [
+            "alder",
+            "alder"
+          ],
+          "cells": [
+            [
+              "2025-06-30",
+              "12000000"
+            ],
+            [
+              "2024-06-30",
+              "9000000"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "step": "Reset",
+          "passed": true
+        }
+      ],
+      "passed": false,
+      "failure_type": "AssertionError",
+      "stage": "Reset",
+      "observed_status": "Abstained",
+      "error_visible": false,
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst",
+      "issuer": "alpine",
+      "cutoff": "2026-11-20T18:00:00Z",
+      "steps": [
+        {
+          "step": "login",
+          "passed": true
+        },
+        {
+          "step": "issuer",
+          "input": "Alpine Systems",
+          "confirmed": "Alpine Systems",
+          "cik": "0000654321"
+        },
+        {
+          "step": "prediction",
+          "input": "where are sal",
+          "chosen": "What is full-year revenue guidance?"
+        },
+        {
+          "step": "prediction answer",
+          "question": "What is full-year revenue guidance?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "alpine",
+            "alpine"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "typo answer",
+          "question": "revnue guidnce?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "revnue \u2192 revenue",
+            "guidnce \u2192 guidance",
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "alpine",
+            "alpine"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "inspect source and Escape",
+          "passed": true
+        },
+        {
+          "step": "conversational guidance",
+          "question": "where are sales expected to land this year?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "Interpreted as:",
+            "2026",
+            "full-year revenue guidance",
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "alpine",
+            "alpine"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "2026 comparison",
+          "question": "Compare Q2 2026 revenue year over year",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "30.00%",
+            "26000000 USD vs 20000000 USD"
+          ]
+        },
+        {
+          "step": "2026 source identity and operands",
+          "source_issuers": [
+            "alpine",
+            "alpine"
+          ],
+          "cells": [
+            [
+              "2026-06-30",
+              "26000000"
+            ],
+            [
+              "2025-06-30",
+              "20000000"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "step": "2025 follow-up",
+          "question": "what about 2025?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "33.33%",
+            "24000000 USD vs 18000000 USD",
+            "Using your previous research context with the same filters."
+          ]
+        },
+        {
+          "step": "2025 source identity and operands",
+          "source_issuers": [
+            "alpine",
+            "alpine"
+          ],
+          "cells": [
+            [
+              "2025-06-30",
+              "24000000"
+            ],
+            [
+              "2024-06-30",
+              "18000000"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "step": "Reset",
+          "passed": true
+        }
+      ],
+      "passed": false,
+      "failure_type": "AssertionError",
+      "stage": "Reset",
+      "observed_status": "Abstained",
+      "error_visible": false,
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "outsider",
+      "issuer": "cedar",
+      "cutoff": "2026-11-20T18:00:00Z",
+      "steps": [
+        {
+          "step": "login",
+          "passed": true
+        },
+        {
+          "step": "issuer",
+          "input": "Cedar",
+          "confirmed": "Cedar Systems",
+          "cik": "0000777777"
+        },
+        {
+          "step": "prediction",
+          "input": "where are sal",
+          "chosen": "What is full-year revenue guidance?"
+        },
+        {
+          "step": "prediction answer",
+          "question": "What is full-year revenue guidance?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "cedar",
+            "cedar"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "typo answer",
+          "question": "revnue guidnce?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "revnue \u2192 revenue",
+            "guidnce \u2192 guidance",
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "cedar",
+            "cedar"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "inspect source and Escape",
+          "passed": true
+        },
+        {
+          "step": "conversational guidance",
+          "question": "where are sales expected to land this year?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "Interpreted as:",
+            "2026",
+            "full-year revenue guidance",
+            "assuming timely renewal of the supply contract"
+          ]
+        },
+        {
+          "step": "claim source identity",
+          "source_issuers": [
+            "cedar",
+            "cedar"
+          ],
+          "cells": [],
+          "passed": true
+        },
+        {
+          "step": "2026 comparison",
+          "question": "Compare Q2 2026 revenue year over year",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "30.00%",
+            "39000000 USD vs 30000000 USD"
+          ]
+        },
+        {
+          "step": "2026 source identity and operands",
+          "source_issuers": [
+            "cedar",
+            "cedar"
+          ],
+          "cells": [
+            [
+              "2026-06-30",
+              "39000000"
+            ],
+            [
+              "2025-06-30",
+              "30000000"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "step": "2025 follow-up",
+          "question": "what about 2025?",
+          "passed": true,
+          "http_status": 200,
+          "status": "Answered",
+          "citations": 8,
+          "verified_text": [
+            "33.33%",
+            "36000000 USD vs 27000000 USD",
+            "Using your previous research context with the same filters."
+          ]
+        },
+        {
+          "step": "2025 source identity and operands",
+          "source_issuers": [
+            "cedar",
+            "cedar"
+          ],
+          "cells": [
+            [
+              "2025-06-30",
+              "36000000"
+            ],
+            [
+              "2024-06-30",
+              "27000000"
+            ]
+          ],
+          "passed": true
+        },
+        {
+          "step": "Reset",
+          "passed": true
+        }
+      ],
+      "passed": false,
+      "failure_type": "AssertionError",
+      "stage": "Reset",
+      "observed_status": "Abstained",
+      "error_visible": false,
+      "javascript_error_count": 0
+    }
+  ]
+}

@@ -1,0 +1,1 @@
+{"passed": 0, "failed": 1, "rows": [{"browser": "Chrome", "version": "158.0.8127.88", "actor_id": "analyst", "passed": false, "stage": "late response after filter change", "failure": "AssertionError"}]}

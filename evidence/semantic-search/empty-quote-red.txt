@@ -1,0 +1,68 @@
+...FF                                                                    [100%]
+================================== FAILURES ===================================
+______________ test_malformed_operators_fail_closed[guidance ""] ______________
+
+desk = (<starlette.testclient.TestClient object at 0x000002D6B54848A0>, <generated local test credentials>)
+question = 'guidance ""'
+
+    @pytest.mark.parametrize(
+        "question",
+        ["guidance unknown:", "guidance site: unmatched.example", "guidance filetype:", 'guidance ""', 'guidance " "'],
+    )
+    def test_malformed_operators_fail_closed(desk, question):
+        client, credentials = desk
+        sign_in(client, credentials)
+        response = client.post(
+            "/api/v1/queries",
+            headers={"Idempotency-Key": "malformed"},
+            json=dict(
+                question=question,
+                issuer_ids=["alder"],
+                as_of_utc="2026-06-01T09:40:00Z",
+                display_timezone="UTC",
+                source_types=["8-K"],
+            ),
+        )
+        assert response.status_code == 200, response.text
+>       assert response.json()["search_results"] == []
+E       AssertionError: assert [{'rank': 1, ...ract.', ...}}] == []
+E         
+E         Left contains one more item: {'rank': 1, 'evidence': {'display': 'excerpt', 'metadata': {'evidence_id': 'F1', 'evidence_kind': 'passage', 'source_v...efore': '', 'excerpt': 'We reaffirm full-year revenue guidance, assuming timely renewal of the supply contract.', ...}}
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:371: AssertionError
+_____________ test_malformed_operators_fail_closed[guidance " "] ______________
+
+desk = (<starlette.testclient.TestClient object at 0x000002D6B540FE10>, <generated local test credentials>)
+question = 'guidance " "'
+
+    @pytest.mark.parametrize(
+        "question",
+        ["guidance unknown:", "guidance site: unmatched.example", "guidance filetype:", 'guidance ""', 'guidance " "'],
+    )
+    def test_malformed_operators_fail_closed(desk, question):
+        client, credentials = desk
+        sign_in(client, credentials)
+        response = client.post(
+            "/api/v1/queries",
+            headers={"Idempotency-Key": "malformed"},
+            json=dict(
+                question=question,
+                issuer_ids=["alder"],
+                as_of_utc="2026-06-01T09:40:00Z",
+                display_timezone="UTC",
+                source_types=["8-K"],
+            ),
+        )
+        assert response.status_code == 200, response.text
+>       assert response.json()["search_results"] == []
+E       AssertionError: assert [{'rank': 1, ...ract.', ...}}] == []
+E         
+E         Left contains one more item: {'rank': 1, 'evidence': {'display': 'excerpt', 'metadata': {'evidence_id': 'F1', 'evidence_kind': 'passage', 'source_v...efore': '', 'excerpt': 'We reaffirm full-year revenue guidance, assuming timely renewal of the supply contract.', ...}}
+E         Use -v to get more diff
+
+tests\test_semantic_search.py:371: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_malformed_operators_fail_closed[guidance ""]
+FAILED tests/test_semantic_search.py::test_malformed_operators_fail_closed[guidance " "]
+2 failed, 3 passed, 18 deselected in 19.41s

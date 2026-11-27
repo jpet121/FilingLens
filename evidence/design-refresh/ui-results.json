@@ -1,0 +1,349 @@
+{
+  "scope": "Actual local UI; automated evidence does not establish application acceptance or full WCAG conformance",
+  "passed": 22,
+  "failed": 0,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst2",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst3",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst4",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst5",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "compliance",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "evaluation": [],
+        "audit": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "operator",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "outsider",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "owner",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "evaluation": [],
+        "audit": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "supervisor",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "supervisor2",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "analyst",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "analyst2",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "analyst3",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "analyst4",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "analyst5",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "compliance",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "evaluation": [],
+        "audit": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "operator",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "outsider",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "owner",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "operations": [],
+        "evaluation": [],
+        "audit": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "supervisor",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.45",
+      "actor": "supervisor2",
+      "phase": "workspace",
+      "passed": true,
+      "accessibility": {
+        "sign-in": [],
+        "answer": [],
+        "source reader": [],
+        "demo guide": [],
+        "prepared brief": [],
+        "320px": []
+      },
+      "javascript_error_count": 0
+    }
+  ]
+}

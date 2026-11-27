@@ -1,0 +1,14 @@
+d39ea63 Keep denial auditing responsive during database startup failure
+89f3ecc Recover transient database startups and isolate authentication waits
+c127ad6 Preserve proof-context CLI and align browser assertions with request budget
+f9c4cfd Reject stale demo review work and retain safe failure diagnostics
+f057fff Bind demo readiness to the complete roster and current rehearsal work
+d5ad563 Populate role-scoped demo corpus and repeatable rehearsal paths
+f6e8798 Record full regression and independent review evidence for short-question repair
+7656746 Fix short change questions that treated changed as a literal evidence term
+fde21ec Finalize ticket evidence, repaired acceptance boundaries and experimental handoff
+df548c6 Validate requested quarters and load approved issuer universes through Compliance
+cfa6259 Repair independent review findings and verify stale views, units and recovery fences
+2ab24d2 Complete local experimental research, operations, evaluation and browser workflows
+2660b4d Implement authenticated research, source-bound answers, finance, review and recovery slices
+dcdd8eb Select fidelity-preserving experimental scope and publish approved tickets

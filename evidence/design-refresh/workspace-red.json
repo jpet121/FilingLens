@@ -1,0 +1,20 @@
+{
+  "scope": "Actual local UI; automated evidence does not establish application acceptance or full WCAG conformance",
+  "passed": 0,
+  "failed": 1,
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "actor": "analyst",
+      "phase": "workspace",
+      "passed": false,
+      "accessibility": {
+        "sign-in": []
+      },
+      "stage": "answer and source layout",
+      "failure_type": "AssertionError",
+      "javascript_error_count": 0
+    }
+  ]
+}

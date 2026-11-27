@@ -1,0 +1,45 @@
+{
+  "scope": "Local fictional demonstration only; original acceptance and release gates remain held",
+  "corpus": {
+    "issuers": 3,
+    "document_versions": 60,
+    "parent_passage_versions": 84,
+    "financial_cells": 24,
+    "types": 7
+  },
+  "recipes": 13,
+  "user_issuer_recipe_cases": 195,
+  "accounts": 11,
+  "preflight": {
+    "path": "evidence/demo/local-https-preflight.json",
+    "verdict": "READY",
+    "passed": 222,
+    "failed": 0
+  },
+  "native_browsers": {
+    "path": "evidence/demo/browser/results.json",
+    "runs": 22,
+    "verdict": "passed"
+  },
+  "suite": {
+    "path": "evidence/demo/full-suite-final.xml",
+    "tests": 124,
+    "passed": 124,
+    "failures": 0,
+    "prior_detected_cli_regression": {
+      "path": "evidence/demo/full-suite.xml",
+      "passed": 120,
+      "failures": 1,
+      "repaired_control_cases": 13
+    },
+    "current_cases_with_passing_receipts": 124,
+    "case_receipts": "evidence/demo/case-receipts.json",
+    "remaining_failing_cases": 0
+  },
+  "review": {
+    "path": "docs/demo-review.md",
+    "Standards": "pass",
+    "Spec": "pass"
+  },
+  "workflow_links": 30
+}

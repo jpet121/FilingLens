@@ -1,0 +1,622 @@
+[
+  {
+    "classname": "tests.test_administration",
+    "test": "test_held_revocation_restricts_reads_and_cleanup_preserves_held_bytes",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_administration",
+    "test": "test_critical_isolation_cannot_be_cleared_by_policy_change_alone",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_question_character_limit_is_exact[2000-200]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_question_character_limit_is_exact[2001-422]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_reduced_archive_never_reconstructs_missing_original[reduced]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_account_removal_invalidates_existing_session",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_unknown_external_control_state_fences_research",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_inflight_result_rechecks_operator_stop_before_serving",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_actual_replay_delay_returns_fallback_within_the_whole_request_deadline",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_boundaries",
+    "test": "test_supported_subquestion_does_not_hide_an_unsupported_metric",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_briefs",
+    "test": "test_saving_distinct_research_makes_immutable_idempotent_briefs",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_briefs",
+    "test": "test_submission_requires_inspection_and_every_current_claim_confirmation",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_briefs",
+    "test": "test_only_one_of_two_supervisor_decisions_commits",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_briefs",
+    "test": "test_new_revision_supersedes_acceptance_and_requires_fresh_confirmations",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_briefs",
+    "test": "test_correcting_a_claim_creates_a_new_revision_with_fresh_verification",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_briefs",
+    "test": "test_browser_brief_fragment_exposes_real_inspect_confirm_submit_actions",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_change_requests",
+    "test": "test_broad_change_request_shows_evidence_and_an_explicit_comparison_gap[What changed?]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_change_requests",
+    "test": "test_broad_change_request_shows_evidence_and_an_explicit_comparison_gap[What has changed?]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_change_requests",
+    "test": "test_specific_unsupported_topic_does_not_turn_into_guidance_overview",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_change_requests",
+    "test": "test_change_overview_keeps_cutoff_and_correction_eligibility[08:59-ids0-abstained]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_change_requests",
+    "test": "test_change_overview_keeps_cutoff_and_correction_eligibility[10:00-ids1-partial]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_change_requests",
+    "test": "test_change_overview_preserves_search_when_operator_disables_synthesis",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_change_requests",
+    "test": "test_warm_change_overview_omits_text_when_excerpt_rights_are_removed",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_supported_filing_renders_qualified_claim_instead_of_abstaining",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_worked_case_keeps_conflict_and_history_distinct[08:59-abstained-0-history0]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_worked_case_keeps_conflict_and_history_distinct[09:30-partial-0-history1]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_worked_case_keeps_conflict_and_history_distinct[09:40-partial-1-history2]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_worked_case_keeps_conflict_and_history_distinct[10:00-answered-0-history3]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_unsupported_provider_variants_never_render_on_live_or_reopen[override0]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_unsupported_provider_variants_never_render_on_live_or_reopen[override1]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_unsupported_provider_variants_never_render_on_live_or_reopen[override2]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_unsupported_provider_variants_never_render_on_live_or_reopen[override3]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_sensitive_question_is_rejected_without_echoing_it[My customer Jane Doe has account 12345678. What guidance?]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_sensitive_question_is_rejected_without_echoing_it[My client lives at 42 Example Street. What guidance?]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_sensitive_question_is_rejected_without_echoing_it[Contact jane@example.com about guidance.]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_claims",
+    "test": "test_source_timeline_reports_publication_and_availability_without_inventing_event_times",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_connection_resilience",
+    "test": "test_login_recovers_a_failed_database_startup_before_any_action_commits",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_connection_resilience",
+    "test": "test_one_stalled_authenticated_lookup_does_not_freeze_another_user",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_connection_resilience",
+    "test": "test_a_database_stall_while_recording_a_denial_does_not_freeze_other_users",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_contract",
+    "test": "test_generated_contract_has_discriminated_terminal_outcomes_and_valid_document",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_only_operator_can_pause_and_stop_survives_application_restart",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_distinct_rejections_trip_only_inside_inclusive_ten_minute_window[10:10:00Z-True]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_distinct_rejections_trip_only_inside_inclusive_ten_minute_window[10:10:00.001Z-False]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_retry_attempts_cannot_exceed_the_five_cent_request_cap",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_restoration_rejects_operator_and_arbitrary_receipt_references",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_owner_restores_only_with_signed_current_category_bound_receipts",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_exact_provider_limits_and_one_unit_over[input_tokens-8000-answered]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_exact_provider_limits_and_one_unit_over[input_tokens-8001-search_only]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_exact_provider_limits_and_one_unit_over[visible_output_tokens-1200-answered]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_exact_provider_limits_and_one_unit_over[visible_output_tokens-1201-search_only]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_exact_provider_limits_and_one_unit_over[reserve_usd-0.05-answered]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_exact_provider_limits_and_one_unit_over[reserve_usd-0.05000001-search_only]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_controls",
+    "test": "test_concurrent_reservations_keep_monthly_spend_exact_and_idempotent",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_claims",
+    "test": "test_alpine_news_guidance_is_verified_against_the_selected_issuer",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_claims",
+    "test": "test_guidance_comparison_is_not_replaced_by_a_revenue_table",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_claims",
+    "test": "test_financial_query_uses_latest_or_explicitly_requested_period[Compare Q2 revenue year-over-year-2026-06-30]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_claims",
+    "test": "test_financial_query_uses_latest_or_explicitly_requested_period[Compare 2025 Q2 revenue year-over-year-2025-06-30]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_claims",
+    "test": "test_news_naming_another_issuer_cannot_support_the_selected_issuer",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_demo_seed_adds_all_types_and_keeps_roles_and_source_scope",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_demo_guide_is_role_scoped_and_defaults_to_the_demo_snapshot",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_prepare_demo_uses_real_workflow_states_for_every_role",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_demo_filing_coverage_keeps_the_synthetic_label",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_all_demo_accounts_have_nonempty_verified_rehearsal_paths",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_demo_preflight_blocks_an_incomplete_account_roster",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_current_demo_work_cannot_be_replaced_by_an_unrelated_old_draft",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_demo_preflight_blocks_a_lost_required_issuer_grant",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_demo_data",
+    "test": "test_demo_preflight_blocks_corrected_evidence_in_actionable_saved_work",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_ev06_preserves_missing_arm_denominator_and_d05_sensitivity",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_ev06_does_not_round_a_missed_threshold_into_a_pass",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_ev07_completion_and_critical_error_rules[clean-met-24]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_ev07_completion_and_critical_error_rules[missing-unverified-23]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_ev07_completion_and_critical_error_rules[critical-missed-24]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_operating_gate_distinguishes_completeness_from_target_attainment[2.00-met]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_operating_gate_distinguishes_completeness_from_target_attainment[2.01-missed]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_operating_gate_distinguishes_completeness_from_target_attainment[None-unverified]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_evaluations",
+    "test": "test_frozen_evaluation_runs_real_http_cases_and_rejects_changed_source_hash",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_financial",
+    "test": "test_raw_filing_cells_produce_exact_q2_change_and_locators",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_financial",
+    "test": "test_raw_table_flows_through_ingestion_query_and_cell_inspection",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_financial",
+    "test": "test_parser_boundary_cells_and_context[zero-None]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_financial",
+    "test": "test_parser_boundary_cells_and_context[units-missing_unit_header]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_financial",
+    "test": "test_parser_boundary_cells_and_context[footnote-conflicting_footnote]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_financial",
+    "test": "test_parser_boundary_cells_and_context[superscript-conflicting_footnote]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_financial",
+    "test": "test_parser_boundary_cells_and_context[reordered-None]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_ingestion",
+    "test": "test_dated_alias_resolution_never_silently_selects_an_issuer[0000123456-exact-1]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_ingestion",
+    "test": "test_dated_alias_resolution_never_silently_selects_an_issuer[SYS-ambiguous-2]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_ingestion",
+    "test": "test_dated_alias_resolution_never_silently_selects_an_issuer[OLD-inactive-0]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_ingestion",
+    "test": "test_two_workers_share_the_rolling_source_send_cap",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_ingestion",
+    "test": "test_retry_after_defers_only_the_affected_source_and_bad_records_quarantine",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_ingestion",
+    "test": "test_running_application_processes_queued_work_without_another_cli_command",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_every_allowlisted_form_preserves_its_accession_and_locator[10-K]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_every_allowlisted_form_preserves_its_accession_and_locator[10-Q]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_every_allowlisted_form_preserves_its_accession_and_locator[8-K]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_every_allowlisted_form_preserves_its_accession_and_locator[10-K/A]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_every_allowlisted_form_preserves_its_accession_and_locator[10-Q/A]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_every_allowlisted_form_preserves_its_accession_and_locator[8-K/A]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_invalid_intake_never_creates_a_passage[change0]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_invalid_intake_never_creates_a_passage[change1]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_intake_boundaries",
+    "test": "test_capture_only_bytes_become_eligible_at_capture_not_the_claimed_earlier_time",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_recovery",
+    "test": "test_revocation_filters_warm_queries_briefs_and_denies_replay",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_recovery",
+    "test": "test_restore_replays_post_backup_revocation_before_reopening",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_recovery",
+    "test": "test_ingested_correction_supersedes_prior_acceptance_without_changing_cutoff[before-correction]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_anonymous_research_exposes_no_source_content",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_seeded_analyst_can_sign_in_without_selecting_a_role",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_analyst_searches_recorded_filing_and_opens_exact_evidence",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_research_form_has_labeled_scope_controls",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_worked_case_selects_versions_by_verified_public_time[08:59-expected0]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_worked_case_selects_versions_by_verified_public_time[09:30-expected1]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_worked_case_selects_versions_by_verified_public_time[09:40-expected2]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_research",
+    "test": "test_worked_case_selects_versions_by_verified_public_time[10:00-expected3]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unrelated_millions_text_cannot_supply_a_table_unit",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unrecognized_material_subquestion_keeps_a_partial_status",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_operations_does_not_expose_attempt_evidence_ids",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_truncated_external_ledger_cannot_reopen_an_old_snapshot",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_database_outage_returns_a_typed_error_without_connection_details",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unsupported_requested_period_cannot_render_the_q2_comparison[Q1]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unsupported_requested_period_cannot_render_the_q2_comparison[Q3]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unsupported_requested_period_cannot_render_the_q2_comparison[Q5]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unsupported_requested_period_cannot_render_the_q2_comparison[third-quarter]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unsupported_requested_period_cannot_render_the_q2_comparison[fourth quarter]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_unsupported_requested_period_cannot_render_the_q2_comparison[year-to-date]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_compliance_can_import_the_selected_universe_without_granting_operator_source_rights",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_empty_alias_end_is_rejected_before_import",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_twenty_selected_issuers_can_replace_the_two_development_seeds",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  },
+  {
+    "classname": "tests.test_review_repairs",
+    "test": "test_mid_ingestion_failure_rolls_back_then_concurrent_redelivery_commits_once[before-correction]",
+    "passing_receipt": "evidence/demo/full-suite-final.xml"
+  }
+]

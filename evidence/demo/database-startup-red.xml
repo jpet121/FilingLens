@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="6.493" timestamp="2026-11-27T11:07:08.250033-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_connection_resilience" name="test_login_recovers_a_failed_database_startup_before_any_action_commits" time="6.272"><failure message="AssertionError: {&quot;error_code&quot;:&quot;UNAVAILABLE&quot;,&quot;message&quot;:&quot;The service could not complete this request. Retry after recovery.&quot;,&quot;field_errors&quot;:[],&quot;trace_id&quot;:&quot;720785ab5d712ca5aa60adee6079df43&quot;}&#10;assert 503 == 200&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">desk = (&lt;starlette.testclient.TestClient object at 0x000001A3C51C3620&gt;, &lt;generated local test credentials&gt;)
+monkeypatch = &lt;_pytest.monkeypatch.MonkeyPatch object at 0x000001A3C50B9E00&gt;
+
+    def test_login_recovers_a_failed_database_startup_before_any_action_commits(desk, monkeypatch):
+        _, credentials = desk
+        with stalled_first_handshake(os.environ["FILINGLENS_DSN"]) as (dsn, first):
+            monkeypatch.setenv("FILINGLENS_DSN", dsn)
+            with TestClient(create_app(), base_url="https://testserver") as client:
+                started = time.monotonic()
+                response = client.post("/api/v1/session", json={"username": "analyst", "password": credentials["analyst"]})
+                assert first.is_set()
+&gt;               assert response.status_code == 200, response.text
+E               AssertionError: {"error_code":"UNAVAILABLE","message":"The service could not complete this request. Retry after recovery.","field_errors":[],"trace_id":"720785ab5d712ca5aa60adee6079df43"}
+E               assert 503 == 200
+E                +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code
+
+tests\test_connection_resilience.py:73: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,66 @@
+{
+  "scope": "One post-regression synthetic engineering observation; not firm acceptance or release",
+  "conditions": "Full regression and browser runs completed; background local server/OS services remain. Original missed run is retained.",
+  "method": "Nearest-rank P95 of five simultaneous distinct users after one warmup; actual complete HTTP responses",
+  "workload": "Same recognized guidance query and previously indexed 15000-document fictional runtime; selective candidate pool, not arbitrary full-vector queries",
+  "warmup": {
+    "actor_id": "analyst",
+    "http_status": 200,
+    "status": "search_only",
+    "status_reason": "SYNTHESIS_DISABLED",
+    "seconds": 2.7084907999960706,
+    "results": 1,
+    "retrieval_stage": "hybrid_semantic"
+  },
+  "rows": [
+    {
+      "actor_id": "analyst",
+      "http_status": 200,
+      "status": "search_only",
+      "status_reason": "SYNTHESIS_DISABLED",
+      "seconds": 1.7057217999972636,
+      "results": 1,
+      "retrieval_stage": "hybrid_semantic"
+    },
+    {
+      "actor_id": "analyst2",
+      "http_status": 200,
+      "status": "search_only",
+      "status_reason": "SYNTHESIS_DISABLED",
+      "seconds": 1.5353852000116603,
+      "results": 1,
+      "retrieval_stage": "hybrid_semantic"
+    },
+    {
+      "actor_id": "analyst3",
+      "http_status": 200,
+      "status": "search_only",
+      "status_reason": "SYNTHESIS_DISABLED",
+      "seconds": 1.450557200005278,
+      "results": 1,
+      "retrieval_stage": "hybrid_semantic"
+    },
+    {
+      "actor_id": "analyst4",
+      "http_status": 200,
+      "status": "search_only",
+      "status_reason": "SYNTHESIS_DISABLED",
+      "seconds": 1.3260468999942532,
+      "results": 1,
+      "retrieval_stage": "hybrid_semantic"
+    },
+    {
+      "actor_id": "analyst5",
+      "http_status": 200,
+      "status": "search_only",
+      "status_reason": "SYNTHESIS_DISABLED",
+      "seconds": 1.6509866999986116,
+      "results": 1,
+      "retrieval_stage": "hybrid_semantic"
+    }
+  ],
+  "p95_seconds": 1.7057217999972636,
+  "target_seconds": 2,
+  "target_met": true,
+  "original_observation": "evidence/semantic-search/operating.json"
+}

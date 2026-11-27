@@ -1,0 +1,10 @@
+{
+  "scope": "Tracked public snapshot only; local private Git history is not published",
+  "files_scanned": 653,
+  "private_files_used_only_for_comparison": 59,
+  "distinct_private_values_compared": 217,
+  "known_private_values_or_high_confidence_keys_found": [],
+  "application_artifact_hash": "sha256:3f571327bb2a6d4951abb9f7bd78a073137e8fb6af2fc02bc24d324905b89385",
+  "accepted_artifact_match": true,
+  "runtime_source_diff_from_accepted": true
+}

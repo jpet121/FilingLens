@@ -1,0 +1,8 @@
+{
+  "scope": "Harness setup only; no application gate or passing check",
+  "stage": "private environment construction before initialization/server startup",
+  "failure_type": "TypeError",
+  "cause": "Duplicate FILINGLENS_HOME keyword while merging settings",
+  "main_workspace_modified": false,
+  "repair": "Explicit dictionary overlay; fresh private home for rerun"
+}

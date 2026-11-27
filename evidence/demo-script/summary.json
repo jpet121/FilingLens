@@ -1,0 +1,84 @@
+{
+  "scope": "Exact historical local demo; no application acceptance or release claim",
+  "reviewed_runtime_commit": "2f8b2e4a16892a6faa6204b9f0f3b599f436700d",
+  "runtime_delta_from_e4991af": [
+    "static/desk.js",
+    "templates/desk.html"
+  ],
+  "script_cutoff": "2026-11-20T18:00:00Z",
+  "accounts": [
+    "analyst",
+    "analyst2",
+    "analyst3",
+    "analyst4",
+    "analyst5",
+    "supervisor",
+    "supervisor2",
+    "outsider",
+    "operator",
+    "compliance",
+    "owner"
+  ],
+  "browsers": [
+    "Chrome 158.0.8127.88",
+    "Edge 158.0.4370.45"
+  ],
+  "exact_demo": {
+    "passed": 36,
+    "failed": 0,
+    "research_journeys": 30,
+    "operational_journeys": 6,
+    "positive_answers": 150,
+    "additional_reset_guards": 30,
+    "javascript_errors": 0
+  },
+  "prior_exact_demo": {
+    "research_passed": 30,
+    "operations_failed": 6,
+    "receipt": "before-signout-fix.json"
+  },
+  "delayed_session_regression": {
+    "before_failed": 4,
+    "after_passed": 4,
+    "receipts": [
+      "session-ready-before-fix.json",
+      "session-ready-after-loading-guard.json"
+    ]
+  },
+  "action_script_loading_regression": {
+    "before_failed": 4,
+    "after_passed": 4,
+    "receipts": [
+      "action-script-red.json",
+      "action-script-green.json"
+    ]
+  },
+  "intermediate_full_rehearsal": {
+    "passed": 35,
+    "failed": 1,
+    "receipt": "after-csrf-fix-before-loading-guard.json",
+    "precise_timeout_cause": "inferred, not directly captured; loading defect independently reproduced"
+  },
+  "existing_search_browser_regression": {
+    "passed": 22,
+    "failed": 0,
+    "receipt": "semantic-regression-browser/results.json"
+  },
+  "independent_review": {
+    "standards_findings": 0,
+    "spec_remaining_findings": 0,
+    "initial_spec_evidence_gaps_repaired": 2,
+    "report": "../../docs/demo-script-review.md"
+  },
+  "typecheck": "29 source files passed",
+  "javascript_syntax": "passed",
+  "frozen_artifacts_unchanged": 7,
+  "original_input_identities_unchanged": 5,
+  "previous_backend_suite": {
+    "passed": 151,
+    "rerun_this_followup": false,
+    "reason": "Application Python and backend contracts unchanged; current change is a browser session-initialization guard, exercised by the full current browser suites."
+  },
+  "readiness": "Exact local demo verified after repair; application acceptance and release remain held",
+  "deferred": "Unchanged: independent corpus/human/pilot/assistive-technology/representative-performance/host and firm acceptance; deferred milestones, paid/live providers, deployment and release"
+}

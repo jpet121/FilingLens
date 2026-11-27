@@ -1,0 +1,500 @@
+[
+  {
+    "acceptance_id": "AC-001",
+    "requirement_id": "REQ-001",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-001"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-002",
+    "requirement_id": "REQ-002",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-002"
+    ],
+    "limit": "Recorded fixture intake is verified for all six allowed filing/amendment forms and invalid records. Live SEC/feed integration remains unverified."
+  },
+  {
+    "acceptance_id": "AC-003",
+    "requirement_id": "REQ-003",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-003"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-004",
+    "requirement_id": "REQ-004",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-004"
+    ],
+    "limit": "Actual mid-ingestion file failure rolls back a correction; concurrent redelivery commits once. Public audit binds the immutable version ID. Not every possible process/power-loss boundary was fault-injected."
+  },
+  {
+    "acceptance_id": "AC-005.1",
+    "requirement_id": "REQ-005",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-005"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-005.2",
+    "requirement_id": "REQ-005",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-005"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-005.3",
+    "requirement_id": "REQ-005",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-005"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-006",
+    "requirement_id": "REQ-006",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-006"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-007",
+    "requirement_id": "REQ-007",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-007"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-008",
+    "requirement_id": "REQ-008",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-008"
+    ],
+    "limit": "Deterministic SQL ranking is implemented. Representative retrieval quality, sealed holdout and real-model quality are unverified.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-009",
+    "requirement_id": "REQ-009",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-009"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-010",
+    "requirement_id": "REQ-010",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-010"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-011",
+    "requirement_id": "REQ-011",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-011"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-012",
+    "requirement_id": "REQ-012",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-012"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-013",
+    "requirement_id": "REQ-013",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-013"
+    ],
+    "limit": "Conservative raw-table extractor supports verified consolidated Q2 USD-in-millions context. Other layouts/periods/currencies yield gaps; no broad table-extraction quality claim.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-014",
+    "requirement_id": "REQ-014",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-014"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-015",
+    "requirement_id": "REQ-015",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-015"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-016",
+    "requirement_id": "REQ-016",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-016"
+    ],
+    "limit": "Sensitive-pattern and allowlisted structured replay boundaries are tested. General free-text privacy classification and any external processor require separate approved verification.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-017",
+    "requirement_id": "REQ-017",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-017"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-018",
+    "requirement_id": "REQ-018",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-018"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-019",
+    "requirement_id": "REQ-019",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-019"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-020",
+    "requirement_id": "REQ-020",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-020"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-021",
+    "requirement_id": "REQ-021",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-021"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-022",
+    "requirement_id": "REQ-022",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-022"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-023",
+    "requirement_id": "REQ-023",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-023"
+    ],
+    "limit": "Frozen file and actual eligible-corpus hash pinning are implemented. Public development cases do not constitute the required sealed holdout."
+  },
+  {
+    "acceptance_id": "AC-024.1",
+    "requirement_id": "REQ-024",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-024"
+    ],
+    "limit": "Scoring mechanics verified on fixtures; actual paired pilot outcomes are absent."
+  },
+  {
+    "acceptance_id": "AC-024.2",
+    "requirement_id": "REQ-024",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-024"
+    ],
+    "limit": "Scoring mechanics verified on fixtures; actual paired pilot outcomes are absent."
+  },
+  {
+    "acceptance_id": "AC-025",
+    "requirement_id": "REQ-025",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-025"
+    ],
+    "limit": "Local encrypted restore and durable post-checkpoint controls are verified. Firm-host RPO/RTO and independent ledger/key custody remain unverified. Unknown attempt reservations keep recovery fenced.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-026",
+    "requirement_id": "REQ-026",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-026"
+    ],
+    "limit": "Chrome and Edge keyboard/modal/review/financial/retry/reflow/axe tasks passed at native 100%/200% zoom. Manual screen-reader tasks and full WCAG conformance are unverified.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-027",
+    "requirement_id": "REQ-027",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-027"
+    ],
+    "limit": "Replay cost/token/deadline/reservation limits are verified. Provider tokenizer, tariff and actual billing reconciliation remain unverified before a live endpoint."
+  },
+  {
+    "acceptance_id": "AC-028",
+    "requirement_id": "REQ-028",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-028"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-029.1",
+    "requirement_id": "REQ-029",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-029"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-029.2",
+    "requirement_id": "REQ-029",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-029"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-029.3",
+    "requirement_id": "REQ-029",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-029"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-029.4",
+    "requirement_id": "REQ-029",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-029"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-029.5",
+    "requirement_id": "REQ-029",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-029"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-029.6",
+    "requirement_id": "REQ-029",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-029"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-030",
+    "requirement_id": "REQ-030",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-030"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-031",
+    "requirement_id": "REQ-031",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-031"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-032",
+    "requirement_id": "REQ-032",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-032"
+    ],
+    "limit": "Only the listed local fixture behaviors are verified; the original criterion and its independent acceptance context remain unchanged."
+  },
+  {
+    "acceptance_id": "AC-033.1",
+    "requirement_id": "REQ-033",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-033"
+    ],
+    "limit": "EV-07 fixtures verify 24-pair completion, critical errors, missing-arm sensitivity and score thresholds. No actual broker-benefit result exists."
+  },
+  {
+    "acceptance_id": "AC-033.2",
+    "requirement_id": "REQ-033",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-033"
+    ],
+    "limit": "EV-07 fixtures verify 24-pair completion, critical errors, missing-arm sensitivity and score thresholds. No actual broker-benefit result exists."
+  },
+  {
+    "acceptance_id": "AC-033.3",
+    "requirement_id": "REQ-033",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-033"
+    ],
+    "limit": "EV-07 fixtures verify 24-pair completion, critical errors, missing-arm sensitivity and score thresholds. No actual broker-benefit result exists."
+  },
+  {
+    "acceptance_id": "AC-034",
+    "requirement_id": "REQ-034",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-034"
+    ],
+    "limit": "Local signed fixture receipts verify restoration mechanics. They are not firm signatures or real incident regression approval."
+  },
+  {
+    "acceptance_id": "AC-035.1",
+    "requirement_id": "REQ-035",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-035"
+    ],
+    "limit": "Five distinct simultaneous actors and 15,000 synthetic documents were measured for HTTP completion. Final-visible browser latency, representative firm workload and staffed/live observations remain unverified.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-035.2",
+    "requirement_id": "REQ-035",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-035"
+    ],
+    "limit": "Five distinct simultaneous actors and 15,000 synthetic documents were measured for HTTP completion. Final-visible browser latency, representative firm workload and staffed/live observations remain unverified.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  },
+  {
+    "acceptance_id": "AC-035.3",
+    "requirement_id": "REQ-035",
+    "engineering_status": "implemented_local_experimental",
+    "acceptance_status": "partial_or_unverified; original_scenario_not_closed",
+    "evidence_refs": [
+      "evidence/requirement-ledger.json#REQ-035"
+    ],
+    "limit": "Five distinct simultaneous actors and 15,000 synthetic documents were measured for HTTP completion. Final-visible browser latency, representative firm workload and staffed/live observations remain unverified.",
+    "semantic_addendum_evidence": "evidence/semantic-search/traceability.json"
+  }
+]

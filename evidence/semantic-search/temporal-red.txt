@@ -1,0 +1,46 @@
+FF                                                                       [100%]
+================================== FAILURES ===================================
+_ test_explicit_year_followup_replaces_prior_soft_year_and_uses_correct_cells _
+
+desk = (<starlette.testclient.TestClient object at 0x0000018174F923C0>, <generated local test credentials>)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-165/test_explicit_year_followup_re0')
+
+    def test_explicit_year_followup_replaces_prior_soft_year_and_uses_correct_cells(desk,tmp_path):
+        client,credentials=desk
+        cli('ingest','--file','fixtures/Q2.json')
+        source=json.loads(Path('fixtures/Q2.json').read_text())
+        source.update(evidence_id='HISTORICAL-Q2',logical_id='HISTORICAL-Q2',content=source['content'].replace('2025','2024').replace('2026','2025').replace('<td>12</td>','<td>15</td>'))
+        path=tmp_path/'historic.json';path.write_text(json.dumps(source));cli('ingest','--file',str(path))
+        sign_in(client,credentials)
+        body=dict(question='Compare Q2 2026 revenue year over year',issuer_ids=['alder'],as_of_utc='2026-07-01T12:00:00Z',display_timezone='UTC',source_types=['10-Q'])
+        first=client.post('/api/v1/queries',headers={'Idempotency-Key':'current'},json=body).json()
+        assert first['computations'][0]['percent_change']=='20.00'
+        follow=client.post('/api/v1/queries',headers={'Idempotency-Key':'explicit-prior'},json=dict(body,question='what about 2025?',context_query_id=first['query_id'])).json()
+        assert follow['status']=='answered'
+>       assert follow['computations'][0]['current']['period_end']=='2025-06-30'
+E       AssertionError: assert '2026-06-30' == '2025-06-30'
+E         
+E         - 2025-06-30
+E         ?    ^
+E         + 2026-06-30
+E         ?    ^
+
+tests\test_semantic_search.py:517: AssertionError
+____________ test_multiline_quoted_year_survives_relative_followup ____________
+
+desk = (<starlette.testclient.TestClient object at 0x000001810F9DC190>, <generated local test credentials>)
+
+    def test_multiline_quoted_year_survives_relative_followup(desk):
+        client,credentials=desk;sign_in(client,credentials)
+        body=dict(question='"2026\nrevenue guidance"',issuer_ids=['alder'],as_of_utc='2026-06-01T09:40:00Z',display_timezone='UTC',source_types=['8-K'])
+        first=client.post('/api/v1/queries',headers={'Idempotency-Key':'multiline-first'},json=body).json()
+        follow=client.post('/api/v1/queries',headers={'Idempotency-Key':'multiline-follow'},json=dict(body,question='what about last year?',context_query_id=first['query_id'])).json()
+        assert follow['status']=='abstained' and follow['search_results']==[]
+>       assert '"2026\nrevenue guidance"' in follow['understanding']['interpreted_question']
+E       assert '"2026\nrevenue guidance"' in 'Full-year revenue guidance 2025; Full-year revenue guidance ; "\nrevenue guidance"\n2025 what about last year?'
+
+tests\test_semantic_search.py:527: AssertionError
+=========================== short test summary info ===========================
+FAILED tests/test_semantic_search.py::test_explicit_year_followup_replaces_prior_soft_year_and_uses_correct_cells
+FAILED tests/test_semantic_search.py::test_multiline_quoted_year_survives_relative_followup
+2 failed, 23 deselected in 11.79s

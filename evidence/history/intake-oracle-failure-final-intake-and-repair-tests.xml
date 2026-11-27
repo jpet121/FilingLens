@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="2" skipped="0" tests="22" time="80.341" timestamp="2026-11-26T23:52:10.484946-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_intake_boundaries" name="test_every_allowlisted_form_preserves_its_accession_and_locator[10-K]" time="3.094" /><testcase classname="tests.test_intake_boundaries" name="test_every_allowlisted_form_preserves_its_accession_and_locator[10-Q]" time="3.045" /><testcase classname="tests.test_intake_boundaries" name="test_every_allowlisted_form_preserves_its_accession_and_locator[8-K]" time="3.100" /><testcase classname="tests.test_intake_boundaries" name="test_every_allowlisted_form_preserves_its_accession_and_locator[10-K/A]" time="3.623" /><testcase classname="tests.test_intake_boundaries" name="test_every_allowlisted_form_preserves_its_accession_and_locator[10-Q/A]" time="3.078" /><testcase classname="tests.test_intake_boundaries" name="test_every_allowlisted_form_preserves_its_accession_and_locator[8-K/A]" time="4.463" /><testcase classname="tests.test_intake_boundaries" name="test_invalid_intake_never_creates_a_passage[change0]" time="4.333"><failure message="AssertionError: assert 403 == 404&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code&#10; +    where &lt;Response [403 Forbidden]&gt; = get('/api/v1/passages/invalid')&#10; +      where get = &lt;starlette.testclient.TestClient object at 0x0000027B4CE6EE00&gt;.get">desk = (&lt;starlette.testclient.TestClient object at 0x0000027B4CE6EE00&gt;, &lt;generated local test credentials&gt;)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-97/test_invalid_intake_never_crea0')
+change = {'source_type': '20-F'}
+
+    @pytest.mark.parametrize("change", [{"source_type": "20-F"}, {"item_id": "missing"}])
+    def test_invalid_intake_never_creates_a_passage(desk, tmp_path, change):
+        client, credentials = desk
+        source = dict(
+            json.loads(Path("fixtures/F1.json").read_text()),
+            evidence_id="invalid",
+            logical_id="invalid",
+            **change
+        )
+        path = tmp_path / "invalid.json"
+        path.write_text(json.dumps(source))
+        result = subprocess.run(
+            [sys.executable, "-m", "filinglens", "ingest", "--file", str(path)],
+            capture_output=True,
+            text=True,
+        )
+        assert result.returncode != 0
+        sign_in(client, credentials)
+&gt;       assert client.get("/api/v1/passages/invalid").status_code == 404
+E       AssertionError: assert 403 == 404
+E        +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+E        +    where &lt;Response [403 Forbidden]&gt; = get('/api/v1/passages/invalid')
+E        +      where get = &lt;starlette.testclient.TestClient object at 0x0000027B4CE6EE00&gt;.get
+
+tests\test_intake_boundaries.py:53: AssertionError</failure></testcase><testcase classname="tests.test_intake_boundaries" name="test_invalid_intake_never_creates_a_passage[change1]" time="3.841"><failure message="AssertionError: assert 403 == 404&#10; +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code&#10; +    where &lt;Response [403 Forbidden]&gt; = get('/api/v1/passages/invalid')&#10; +      where get = &lt;starlette.testclient.TestClient object at 0x0000027B4D4797B0&gt;.get">desk = (&lt;starlette.testclient.TestClient object at 0x0000027B4D4797B0&gt;, &lt;generated local test credentials&gt;)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-97/test_invalid_intake_never_crea1')
+change = {'item_id': 'missing'}
+
+    @pytest.mark.parametrize("change", [{"source_type": "20-F"}, {"item_id": "missing"}])
+    def test_invalid_intake_never_creates_a_passage(desk, tmp_path, change):
+        client, credentials = desk
+        source = dict(
+            json.loads(Path("fixtures/F1.json").read_text()),
+            evidence_id="invalid",
+            logical_id="invalid",
+            **change
+        )
+        path = tmp_path / "invalid.json"
+        path.write_text(json.dumps(source))
+        result = subprocess.run(
+            [sys.executable, "-m", "filinglens", "ingest", "--file", str(path)],
+            capture_output=True,
+            text=True,
+        )
+        assert result.returncode != 0
+        sign_in(client, credentials)
+&gt;       assert client.get("/api/v1/passages/invalid").status_code == 404
+E       AssertionError: assert 403 == 404
+E        +  where 403 = &lt;Response [403 Forbidden]&gt;.status_code
+E        +    where &lt;Response [403 Forbidden]&gt; = get('/api/v1/passages/invalid')
+E        +      where get = &lt;starlette.testclient.TestClient object at 0x0000027B4D4797B0&gt;.get
+
+tests\test_intake_boundaries.py:53: AssertionError</failure></testcase><testcase classname="tests.test_intake_boundaries" name="test_capture_only_bytes_become_eligible_at_capture_not_the_claimed_earlier_time" time="3.549" /><testcase classname="tests.test_review_repairs" name="test_unrelated_millions_text_cannot_supply_a_table_unit" time="2.752" /><testcase classname="tests.test_review_repairs" name="test_unrecognized_material_subquestion_keeps_a_partial_status" time="2.369" /><testcase classname="tests.test_review_repairs" name="test_operations_does_not_expose_attempt_evidence_ids" time="2.968" /><testcase classname="tests.test_review_repairs" name="test_truncated_external_ledger_cannot_reopen_an_old_snapshot" time="5.142" /><testcase classname="tests.test_review_repairs" name="test_database_outage_returns_a_typed_error_without_connection_details" time="4.053" /><testcase classname="tests.test_review_repairs" name="test_unsupported_requested_period_cannot_render_the_q2_comparison[Q1]" time="3.251" /><testcase classname="tests.test_review_repairs" name="test_unsupported_requested_period_cannot_render_the_q2_comparison[Q3]" time="3.279" /><testcase classname="tests.test_review_repairs" name="test_unsupported_requested_period_cannot_render_the_q2_comparison[fourth quarter]" time="3.257" /><testcase classname="tests.test_review_repairs" name="test_unsupported_requested_period_cannot_render_the_q2_comparison[year-to-date]" time="3.248" /><testcase classname="tests.test_review_repairs" name="test_compliance_can_import_the_selected_universe_without_granting_operator_source_rights" time="6.341" /><testcase classname="tests.test_review_repairs" name="test_empty_alias_end_is_rejected_before_import" time="3.159" /><testcase classname="tests.test_review_repairs" name="test_twenty_selected_issuers_can_replace_the_two_development_seeds" time="3.370" /><testcase classname="tests.test_review_repairs" name="test_mid_ingestion_failure_rolls_back_then_concurrent_redelivery_commits_once[before-correction]" time="4.792" /></testsuite></testsuites>

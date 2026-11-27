@@ -1,0 +1,2267 @@
+{
+  "purpose": "Artifact identity verification only; no semantic fidelity PASS is asserted.",
+  "inputs": [
+    {
+      "name": "FilingLens_CODEX_REQUIREMENTS_HANDOFF_v0.1.0.json",
+      "sha256": "13319656a8d477558961f75ab13f652a6822571dda8603d5c01315375e46ca28",
+      "byte_count": 1503392
+    },
+    {
+      "name": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "sha256": "51c2930fe3681090bcfb75d28db83be68c8e160ed905eafed81296d762a50354",
+      "byte_count": 49214482
+    },
+    {
+      "name": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "sha256": "db0fde6792e9c7e21b9323af7d9391e1e6008e4c4c79b36609d14abad2e82a72",
+      "byte_count": 445568
+    },
+    {
+      "name": "FilingLens_Simple_Solution_Package_v0.4.3.zip",
+      "sha256": "658ae5012bba807a7d3aa6902fc28f088543dca260f13dd4e2129c4d26e445f6",
+      "byte_count": 19352
+    },
+    {
+      "name": "FilingLens_Requirements_v0.4.1.zip",
+      "sha256": "b51c40116bfadc17867783f58082cb7955fedd9b297bd96281e4e2a47b979238",
+      "byte_count": 48719761
+    }
+  ],
+  "manifest_checks": [
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "DESIGN_AUDIT.json",
+      "expected": "a355949de1a71a3364ecc5ba0d51c2630a3ff4e6ea1162ee702d0e27634a49f7",
+      "actual": "a355949de1a71a3364ecc5ba0d51c2630a3ff4e6ea1162ee702d0e27634a49f7",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "DESIGN_CHANGE_PROPOSALS.md",
+      "expected": "f0e11e93e851d4201e0e2be8d854c44f1a83c5b8c482098e2e5393c361092af4",
+      "actual": "f0e11e93e851d4201e0e2be8d854c44f1a83c5b8c482098e2e5393c361092af4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "DESIGN_REQUIREMENTS.json",
+      "expected": "4b72646383c3a72cb5ba99b5731b4c673cf16bdf5ed1463bed8aa737b8db1a3a",
+      "actual": "4b72646383c3a72cb5ba99b5731b4c673cf16bdf5ed1463bed8aa737b8db1a3a",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "DESIGN_SCHEMA.json",
+      "expected": "6cf7f2807ae317d8e5167773fa1c98efd94d746d9f6a8794f0cecf220bcc1017",
+      "actual": "6cf7f2807ae317d8e5167773fa1c98efd94d746d9f6a8794f0cecf220bcc1017",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "DESIGN_SYSTEM.json",
+      "expected": "6c1747d8080e9c208eb6bed78275f32a6e71ced254d0130fddfe1ace641db0c7",
+      "actual": "6c1747d8080e9c208eb6bed78275f32a6e71ced254d0130fddfe1ace641db0c7",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "DESIGN_SYSTEM.md",
+      "expected": "840c3ea24fb518e94552785da39d133567c0882980f187b7bfe8bd9918c9a512",
+      "actual": "840c3ea24fb518e94552785da39d133567c0882980f187b7bfe8bd9918c9a512",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/INPUT_INTEGRITY.json",
+      "expected": "69619942dadaaa756e7596587aaa7af98f3cd895fbe2b2e889104d4705a2e9d9",
+      "actual": "69619942dadaaa756e7596587aaa7af98f3cd895fbe2b2e889104d4705a2e9d9",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/MODULE_02_FROZEN_DISPOSITION.json",
+      "expected": "997bc23c20674d4a1519f2c92029e77ea3ac0f90a8fd24a21527be8f92421efc",
+      "actual": "997bc23c20674d4a1519f2c92029e77ea3ac0f90a8fd24a21527be8f92421efc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/REFERENCE_READABILITY.json",
+      "expected": "585761a318853301a8f9ade53d85197443f2bd6cae43c3073ccffce07a1a2c9f",
+      "actual": "585761a318853301a8f9ade53d85197443f2bd6cae43c3073ccffce07a1a2c9f",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/REPAIR_LOG.md",
+      "expected": "0e0d5ec7091c439e21eb33de11c3e61f9b832948912f42e17a5e2fca7c0eee07",
+      "actual": "0e0d5ec7091c439e21eb33de11c3e61f9b832948912f42e17a5e2fca7c0eee07",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/browser_status.md",
+      "expected": "3e9ee96505864394603e8b38e8a4b3204063044b199705c5b00f2ea409b49106",
+      "actual": "3e9ee96505864394603e8b38e8a4b3204063044b199705c5b00f2ea409b49106",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/design_checks.log",
+      "expected": "fce2f6c0a4dc23fcc804f31f0f750279eda6deb01c85eeb9600334c4739799c9",
+      "actual": "fce2f6c0a4dc23fcc804f31f0f750279eda6deb01c85eeb9600334c4739799c9",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/fixture_tests.tap",
+      "expected": "4c36fe28df559dbb94cb6886edc5e189a28aed9d3c75bdff116d8a70579a6f6c",
+      "actual": "4c36fe28df559dbb94cb6886edc5e189a28aed9d3c75bdff116d8a70579a6f6c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/coverage.log",
+      "expected": "ceef1a79b4cc211130c1174144ab4fca72a7b4f8fd43708e78bb17c4d7b82b2b",
+      "actual": "ceef1a79b4cc211130c1174144ab4fca72a7b4f8fd43708e78bb17c4d7b82b2b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/exit_codes.txt",
+      "expected": "6a732a215a8a559008416bec787407be1bbf0bd63a4a6119f7a65e8700f582c5",
+      "actual": "6a732a215a8a559008416bec787407be1bbf0bd63a4a6119f7a65e8700f582c5",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/frozen.log",
+      "expected": "235a56ffd2c4a4d21b9cd7f9ec05fd3ab004bb42c0e495402027b2b52a61301c",
+      "actual": "235a56ffd2c4a4d21b9cd7f9ec05fd3ab004bb42c0e495402027b2b52a61301c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/invoice.log",
+      "expected": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "actual": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/library.log",
+      "expected": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "actual": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/mutations.log",
+      "expected": "926d02cdabe75476078146c21d17a861d4bb50403f0ecb02b5871d9f9c7fbed3",
+      "actual": "926d02cdabe75476078146c21d17a861d4bb50403f0ecb02b5871d9f9c7fbed3",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/prototype.log",
+      "expected": "fb44f5b0d293eb64051926c20a857729cfc3fc7b54118f221d7a38d57be42df1",
+      "actual": "fb44f5b0d293eb64051926c20a857729cfc3fc7b54118f221d7a38d57be42df1",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/semantics.log",
+      "expected": "291fd1b9f8b51dc9695cb06158ce88197dc9923bab71d18875e8fe14aa5dbaa0",
+      "actual": "291fd1b9f8b51dc9695cb06158ce88197dc9923bab71d18875e8fe14aa5dbaa0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "EVIDENCE/module-replay/tests.log",
+      "expected": "3f7614486104fd0bc79560cf58e1713b0618fe88fba8d526bb4718b78b22a81d",
+      "actual": "3f7614486104fd0bc79560cf58e1713b0618fe88fba8d526bb4718b78b22a81d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "FACTORY_DESIGN_HANDOFF.md",
+      "expected": "7c7eb42e5ffca875d24c7a07acd45b892cc621c712f53ee3b0c2479e07d9e3bd",
+      "actual": "7c7eb42e5ffca875d24c7a07acd45b892cc621c712f53ee3b0c2479e07d9e3bd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "INTERFACE_RECOMMENDATIONS.md",
+      "expected": "b914a4ae16f472354832a02a459b627341e07f194a703d443b3eff62151699b4",
+      "actual": "b914a4ae16f472354832a02a459b627341e07f194a703d443b3eff62151699b4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "OPENAPI.json",
+      "expected": "f86e0aac11e75b9b721b64c64bb1d3d40a5d93782351b38aedc0c04fcccc6ea4",
+      "actual": "f86e0aac11e75b9b721b64c64bb1d3d40a5d93782351b38aedc0c04fcccc6ea4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "OWNER_BLUEPRINT.md",
+      "expected": "188ffe49ed4509e56e58cb09556e3de7d34b358935917488b092a0bf468d436f",
+      "actual": "188ffe49ed4509e56e58cb09556e3de7d34b358935917488b092a0bf468d436f",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "PRODUCT_DESIGN.md",
+      "expected": "bb051f925a10dc31577bf582fcab7e2c66d9112465b32a937567c4fa32c80856",
+      "actual": "bb051f925a10dc31577bf582fcab7e2c66d9112465b32a937567c4fa32c80856",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "README.md",
+      "expected": "6cf68fefca83aef91dd6ef5f1450fbf4b7f3e4985a4fce8dc7dbee4b895bc6e4",
+      "actual": "6cf68fefca83aef91dd6ef5f1450fbf4b7f3e4985a4fce8dc7dbee4b895bc6e4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "REFERENCE_TO_PRACTICE.md",
+      "expected": "75fda7ed4bfbe5f50bedbe8f3635188786f36bd1083f8d5238121da0151d1c28",
+      "actual": "75fda7ed4bfbe5f50bedbe8f3635188786f36bd1083f8d5238121da0151d1c28",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SCREEN_SPECIFICATIONS.md",
+      "expected": "7a5fca68ecf810cad64cda96400a50c27b1bc0895327661e0e24d8737e8a9598",
+      "actual": "7a5fca68ecf810cad64cda96400a50c27b1bc0895327661e0e24d8737e8a9598",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/01_MODULE_02_EXECUTION_DIRECTIVE.md",
+      "expected": "46e1b992d83e159e536eeee8fff9270c4470369a9d87aa6a1d4d08bb11d1f09c",
+      "actual": "46e1b992d83e159e536eeee8fff9270c4470369a9d87aa6a1d4d08bb11d1f09c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/02_FROZEN_ACCEPTANCE_SPEC.md",
+      "expected": "9e33ecf94920a9cbd312de2b5778ee651ca50bc0f77862743005075aca016deb",
+      "actual": "9e33ecf94920a9cbd312de2b5778ee651ca50bc0f77862743005075aca016deb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/API_AND_STATE_CONTRACT.md",
+      "expected": "d5235149b24de42028a1b3fae4fe56e17551f6cfcf096868f532daf7f3e4a880",
+      "actual": "d5235149b24de42028a1b3fae4fe56e17551f6cfcf096868f532daf7f3e4a880",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "actual": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/DATA_MODEL_AND_INVARIANTS.sql",
+      "expected": "999294370fec7291ab899fcfbc47851c9de55791ee9d6547e0b90750b394e48f",
+      "actual": "999294370fec7291ab899fcfbc47851c9de55791ee9d6547e0b90750b394e48f",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/HANDOFF_MANIFEST.json",
+      "expected": "051464b67b7b4331179fd41b595d56b05aa2aa7e75a6a99b65d688ec3ce6d9cb",
+      "actual": "051464b67b7b4331179fd41b595d56b05aa2aa7e75a6a99b65d688ec3ce6d9cb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/MODULE01_REQUIREMENTS_DESIGN_HANDOFF.md",
+      "expected": "cabffc2eb1cdc3cd17afcd9182e266b746f1b8036b77e09fdd0d4a15fadfeec0",
+      "actual": "cabffc2eb1cdc3cd17afcd9182e266b746f1b8036b77e09fdd0d4a15fadfeec0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/MODULE01_REQUIREMENTS_SCHEMA.json",
+      "expected": "3d85f41d94460f49e82a3245f04a70451a7b994ef4735d1856d5da08311061d0",
+      "actual": "3d85f41d94460f49e82a3245f04a70451a7b994ef4735d1856d5da08311061d0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/ORIGINAL_IDEA.txt",
+      "expected": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "actual": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/OWNER_APPROVAL.json",
+      "expected": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "actual": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/PACKAGE_MANIFEST.json",
+      "expected": "cde219d4ff4f22f0f874fd20c843d3481a7104c72e4a06b7bb7468f1592711aa",
+      "actual": "cde219d4ff4f22f0f874fd20c843d3481a7104c72e4a06b7bb7468f1592711aa",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/REQUIREMENTS.json",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/REQUIREMENTS.md",
+      "expected": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "actual": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/REQUIREMENTS_AUDIT.json",
+      "expected": "7c57f43d65dc60badf59706d7d74a49c1358e6b626f6ee4a0ee23d44f4468728",
+      "actual": "7c57f43d65dc60badf59706d7d74a49c1358e6b626f6ee4a0ee23d44f4468728",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/SOLUTION_HANDOFF_FOR_UI_BUILDER.md",
+      "expected": "a3916512f3465c39f8fb5671a331d2b81326ef73adbc0c6a24910fd11ccfa427",
+      "actual": "a3916512f3465c39f8fb5671a331d2b81326ef73adbc0c6a24910fd11ccfa427",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/SOURCE_PROVENANCE.json",
+      "expected": "f39f91d935b6eebd7e5ad58f9d19e7c74566eebe713d1153d74df82c5339117e",
+      "actual": "f39f91d935b6eebd7e5ad58f9d19e7c74566eebe713d1153d74df82c5339117e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/TRACEABILITY.json",
+      "expected": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "actual": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "SOURCES/UI_HANDOFF_PROMPT.md",
+      "expected": "cb1b8eeec97324d6295fbc655bb66e06f8c9d8643f3f51b004aa776eb5bea523",
+      "actual": "cb1b8eeec97324d6295fbc655bb66e06f8c9d8643f3f51b004aa776eb5bea523",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "TRACEABILITY_MATRIX.json",
+      "expected": "75d9c9d725342abbb82691fcb078ef4bf41729766aa3383e37dcb96ec2e67f6d",
+      "actual": "75d9c9d725342abbb82691fcb078ef4bf41729766aa3383e37dcb96ec2e67f6d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "USER_JOURNEYS.md",
+      "expected": "4a065017549a766275ae9ee3fbd0b51163f78e05e8d61df31a2238489c3b0ca3",
+      "actual": "4a065017549a766275ae9ee3fbd0b51163f78e05e8d61df31a2238489c3b0ca3",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "VISUAL_PROTOTYPE/browser.js",
+      "expected": "3d75f48eb937defcae5ca3792ca364eea69d619ac53acc4f176cab0e87c883f7",
+      "actual": "3d75f48eb937defcae5ca3792ca364eea69d619ac53acc4f176cab0e87c883f7",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "VISUAL_PROTOTYPE/fixtures.js",
+      "expected": "8259a6b1cbfd76b9a9b2cecdca1b58f9af301e0dacf2973c124f4f472b3cf43b",
+      "actual": "8259a6b1cbfd76b9a9b2cecdca1b58f9af301e0dacf2973c124f4f472b3cf43b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "VISUAL_PROTOTYPE/index.html",
+      "expected": "6428d56aead5321b2b90d1a9bdc95f9bc5ca829a201dc4fa2ee1c780025c71ac",
+      "actual": "6428d56aead5321b2b90d1a9bdc95f9bc5ca829a201dc4fa2ee1c780025c71ac",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "VISUAL_PROTOTYPE/style.css",
+      "expected": "e69d5f3129f1c5571cd9d6d4e584811a5f9787e328bb09bd27e9d7145681eb7b",
+      "actual": "e69d5f3129f1c5571cd9d6d4e584811a5f9787e328bb09bd27e9d7145681eb7b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "requirements.lock",
+      "expected": "f77743cf022a90d2a83a11c27a67bc3d14ce47694ce6d0b256b108c94b3250fe",
+      "actual": "f77743cf022a90d2a83a11c27a67bc3d14ce47694ce6d0b256b108c94b3250fe",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "tests/verify_design.py",
+      "expected": "8cb27cd1bbfe92b4785f689723e187d9c5504501ded266fe9c4e086347dcf9fa",
+      "actual": "8cb27cd1bbfe92b4785f689723e187d9c5504501ded266fe9c4e086347dcf9fa",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "tests/verify_fixtures.cjs",
+      "expected": "f2a3da3d7fd1360de19bc63214c7e2ec0f72ec712c23e1665237e572efb573f8",
+      "actual": "f2a3da3d7fd1360de19bc63214c7e2ec0f72ec712c23e1665237e572efb573f8",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "BUILD_MANIFEST.json",
+      "member": "validate_design.py",
+      "expected": "bfde6cdd0881d9c2ffb22eed9b4c3a588647d5d264d6b8984faf754248c962d0",
+      "actual": "bfde6cdd0881d9c2ffb22eed9b4c3a588647d5d264d6b8984faf754248c962d0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "DESIGN_AUDIT.json",
+      "expected": "a355949de1a71a3364ecc5ba0d51c2630a3ff4e6ea1162ee702d0e27634a49f7",
+      "actual": "a355949de1a71a3364ecc5ba0d51c2630a3ff4e6ea1162ee702d0e27634a49f7",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "DESIGN_CHANGE_PROPOSALS.md",
+      "expected": "f0e11e93e851d4201e0e2be8d854c44f1a83c5b8c482098e2e5393c361092af4",
+      "actual": "f0e11e93e851d4201e0e2be8d854c44f1a83c5b8c482098e2e5393c361092af4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "DESIGN_REQUIREMENTS.json",
+      "expected": "4b72646383c3a72cb5ba99b5731b4c673cf16bdf5ed1463bed8aa737b8db1a3a",
+      "actual": "4b72646383c3a72cb5ba99b5731b4c673cf16bdf5ed1463bed8aa737b8db1a3a",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "DESIGN_SCHEMA.json",
+      "expected": "6cf7f2807ae317d8e5167773fa1c98efd94d746d9f6a8794f0cecf220bcc1017",
+      "actual": "6cf7f2807ae317d8e5167773fa1c98efd94d746d9f6a8794f0cecf220bcc1017",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "DESIGN_SYSTEM.json",
+      "expected": "6c1747d8080e9c208eb6bed78275f32a6e71ced254d0130fddfe1ace641db0c7",
+      "actual": "6c1747d8080e9c208eb6bed78275f32a6e71ced254d0130fddfe1ace641db0c7",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "DESIGN_SYSTEM.md",
+      "expected": "840c3ea24fb518e94552785da39d133567c0882980f187b7bfe8bd9918c9a512",
+      "actual": "840c3ea24fb518e94552785da39d133567c0882980f187b7bfe8bd9918c9a512",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/INPUT_INTEGRITY.json",
+      "expected": "69619942dadaaa756e7596587aaa7af98f3cd895fbe2b2e889104d4705a2e9d9",
+      "actual": "69619942dadaaa756e7596587aaa7af98f3cd895fbe2b2e889104d4705a2e9d9",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/MODULE_02_FROZEN_DISPOSITION.json",
+      "expected": "997bc23c20674d4a1519f2c92029e77ea3ac0f90a8fd24a21527be8f92421efc",
+      "actual": "997bc23c20674d4a1519f2c92029e77ea3ac0f90a8fd24a21527be8f92421efc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/REFERENCE_READABILITY.json",
+      "expected": "585761a318853301a8f9ade53d85197443f2bd6cae43c3073ccffce07a1a2c9f",
+      "actual": "585761a318853301a8f9ade53d85197443f2bd6cae43c3073ccffce07a1a2c9f",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/REPAIR_LOG.md",
+      "expected": "0e0d5ec7091c439e21eb33de11c3e61f9b832948912f42e17a5e2fca7c0eee07",
+      "actual": "0e0d5ec7091c439e21eb33de11c3e61f9b832948912f42e17a5e2fca7c0eee07",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/browser_status.md",
+      "expected": "3e9ee96505864394603e8b38e8a4b3204063044b199705c5b00f2ea409b49106",
+      "actual": "3e9ee96505864394603e8b38e8a4b3204063044b199705c5b00f2ea409b49106",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/design_checks.log",
+      "expected": "fce2f6c0a4dc23fcc804f31f0f750279eda6deb01c85eeb9600334c4739799c9",
+      "actual": "fce2f6c0a4dc23fcc804f31f0f750279eda6deb01c85eeb9600334c4739799c9",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/fixture_tests.tap",
+      "expected": "4c36fe28df559dbb94cb6886edc5e189a28aed9d3c75bdff116d8a70579a6f6c",
+      "actual": "4c36fe28df559dbb94cb6886edc5e189a28aed9d3c75bdff116d8a70579a6f6c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/coverage.log",
+      "expected": "ceef1a79b4cc211130c1174144ab4fca72a7b4f8fd43708e78bb17c4d7b82b2b",
+      "actual": "ceef1a79b4cc211130c1174144ab4fca72a7b4f8fd43708e78bb17c4d7b82b2b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/exit_codes.txt",
+      "expected": "6a732a215a8a559008416bec787407be1bbf0bd63a4a6119f7a65e8700f582c5",
+      "actual": "6a732a215a8a559008416bec787407be1bbf0bd63a4a6119f7a65e8700f582c5",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/frozen.log",
+      "expected": "235a56ffd2c4a4d21b9cd7f9ec05fd3ab004bb42c0e495402027b2b52a61301c",
+      "actual": "235a56ffd2c4a4d21b9cd7f9ec05fd3ab004bb42c0e495402027b2b52a61301c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/invoice.log",
+      "expected": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "actual": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/library.log",
+      "expected": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "actual": "edb07ac89c36ca94fa181fd95764b77f1da1500b48344ebca4780027e6f27bec",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/mutations.log",
+      "expected": "926d02cdabe75476078146c21d17a861d4bb50403f0ecb02b5871d9f9c7fbed3",
+      "actual": "926d02cdabe75476078146c21d17a861d4bb50403f0ecb02b5871d9f9c7fbed3",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/prototype.log",
+      "expected": "fb44f5b0d293eb64051926c20a857729cfc3fc7b54118f221d7a38d57be42df1",
+      "actual": "fb44f5b0d293eb64051926c20a857729cfc3fc7b54118f221d7a38d57be42df1",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/semantics.log",
+      "expected": "291fd1b9f8b51dc9695cb06158ce88197dc9923bab71d18875e8fe14aa5dbaa0",
+      "actual": "291fd1b9f8b51dc9695cb06158ce88197dc9923bab71d18875e8fe14aa5dbaa0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "EVIDENCE/module-replay/tests.log",
+      "expected": "3f7614486104fd0bc79560cf58e1713b0618fe88fba8d526bb4718b78b22a81d",
+      "actual": "3f7614486104fd0bc79560cf58e1713b0618fe88fba8d526bb4718b78b22a81d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "FACTORY_DESIGN_HANDOFF.md",
+      "expected": "7c7eb42e5ffca875d24c7a07acd45b892cc621c712f53ee3b0c2479e07d9e3bd",
+      "actual": "7c7eb42e5ffca875d24c7a07acd45b892cc621c712f53ee3b0c2479e07d9e3bd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "INTERFACE_RECOMMENDATIONS.md",
+      "expected": "b914a4ae16f472354832a02a459b627341e07f194a703d443b3eff62151699b4",
+      "actual": "b914a4ae16f472354832a02a459b627341e07f194a703d443b3eff62151699b4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "OPENAPI.json",
+      "expected": "f86e0aac11e75b9b721b64c64bb1d3d40a5d93782351b38aedc0c04fcccc6ea4",
+      "actual": "f86e0aac11e75b9b721b64c64bb1d3d40a5d93782351b38aedc0c04fcccc6ea4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "OWNER_BLUEPRINT.md",
+      "expected": "188ffe49ed4509e56e58cb09556e3de7d34b358935917488b092a0bf468d436f",
+      "actual": "188ffe49ed4509e56e58cb09556e3de7d34b358935917488b092a0bf468d436f",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "PRODUCT_DESIGN.md",
+      "expected": "bb051f925a10dc31577bf582fcab7e2c66d9112465b32a937567c4fa32c80856",
+      "actual": "bb051f925a10dc31577bf582fcab7e2c66d9112465b32a937567c4fa32c80856",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "README.md",
+      "expected": "6cf68fefca83aef91dd6ef5f1450fbf4b7f3e4985a4fce8dc7dbee4b895bc6e4",
+      "actual": "6cf68fefca83aef91dd6ef5f1450fbf4b7f3e4985a4fce8dc7dbee4b895bc6e4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "REFERENCE_TO_PRACTICE.md",
+      "expected": "75fda7ed4bfbe5f50bedbe8f3635188786f36bd1083f8d5238121da0151d1c28",
+      "actual": "75fda7ed4bfbe5f50bedbe8f3635188786f36bd1083f8d5238121da0151d1c28",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SCREEN_SPECIFICATIONS.md",
+      "expected": "7a5fca68ecf810cad64cda96400a50c27b1bc0895327661e0e24d8737e8a9598",
+      "actual": "7a5fca68ecf810cad64cda96400a50c27b1bc0895327661e0e24d8737e8a9598",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/01_MODULE_02_EXECUTION_DIRECTIVE.md",
+      "expected": "46e1b992d83e159e536eeee8fff9270c4470369a9d87aa6a1d4d08bb11d1f09c",
+      "actual": "46e1b992d83e159e536eeee8fff9270c4470369a9d87aa6a1d4d08bb11d1f09c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/02_FROZEN_ACCEPTANCE_SPEC.md",
+      "expected": "9e33ecf94920a9cbd312de2b5778ee651ca50bc0f77862743005075aca016deb",
+      "actual": "9e33ecf94920a9cbd312de2b5778ee651ca50bc0f77862743005075aca016deb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/API_AND_STATE_CONTRACT.md",
+      "expected": "d5235149b24de42028a1b3fae4fe56e17551f6cfcf096868f532daf7f3e4a880",
+      "actual": "d5235149b24de42028a1b3fae4fe56e17551f6cfcf096868f532daf7f3e4a880",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "actual": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/DATA_MODEL_AND_INVARIANTS.sql",
+      "expected": "999294370fec7291ab899fcfbc47851c9de55791ee9d6547e0b90750b394e48f",
+      "actual": "999294370fec7291ab899fcfbc47851c9de55791ee9d6547e0b90750b394e48f",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/HANDOFF_MANIFEST.json",
+      "expected": "051464b67b7b4331179fd41b595d56b05aa2aa7e75a6a99b65d688ec3ce6d9cb",
+      "actual": "051464b67b7b4331179fd41b595d56b05aa2aa7e75a6a99b65d688ec3ce6d9cb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/MODULE01_REQUIREMENTS_DESIGN_HANDOFF.md",
+      "expected": "cabffc2eb1cdc3cd17afcd9182e266b746f1b8036b77e09fdd0d4a15fadfeec0",
+      "actual": "cabffc2eb1cdc3cd17afcd9182e266b746f1b8036b77e09fdd0d4a15fadfeec0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/MODULE01_REQUIREMENTS_SCHEMA.json",
+      "expected": "3d85f41d94460f49e82a3245f04a70451a7b994ef4735d1856d5da08311061d0",
+      "actual": "3d85f41d94460f49e82a3245f04a70451a7b994ef4735d1856d5da08311061d0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/ORIGINAL_IDEA.txt",
+      "expected": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "actual": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/OWNER_APPROVAL.json",
+      "expected": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "actual": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/PACKAGE_MANIFEST.json",
+      "expected": "cde219d4ff4f22f0f874fd20c843d3481a7104c72e4a06b7bb7468f1592711aa",
+      "actual": "cde219d4ff4f22f0f874fd20c843d3481a7104c72e4a06b7bb7468f1592711aa",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/REQUIREMENTS.json",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/REQUIREMENTS.md",
+      "expected": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "actual": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/REQUIREMENTS_AUDIT.json",
+      "expected": "7c57f43d65dc60badf59706d7d74a49c1358e6b626f6ee4a0ee23d44f4468728",
+      "actual": "7c57f43d65dc60badf59706d7d74a49c1358e6b626f6ee4a0ee23d44f4468728",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/SOLUTION_HANDOFF_FOR_UI_BUILDER.md",
+      "expected": "a3916512f3465c39f8fb5671a331d2b81326ef73adbc0c6a24910fd11ccfa427",
+      "actual": "a3916512f3465c39f8fb5671a331d2b81326ef73adbc0c6a24910fd11ccfa427",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/SOURCE_PROVENANCE.json",
+      "expected": "f39f91d935b6eebd7e5ad58f9d19e7c74566eebe713d1153d74df82c5339117e",
+      "actual": "f39f91d935b6eebd7e5ad58f9d19e7c74566eebe713d1153d74df82c5339117e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/TRACEABILITY.json",
+      "expected": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "actual": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "SOURCES/UI_HANDOFF_PROMPT.md",
+      "expected": "cb1b8eeec97324d6295fbc655bb66e06f8c9d8643f3f51b004aa776eb5bea523",
+      "actual": "cb1b8eeec97324d6295fbc655bb66e06f8c9d8643f3f51b004aa776eb5bea523",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "TRACEABILITY_MATRIX.json",
+      "expected": "75d9c9d725342abbb82691fcb078ef4bf41729766aa3383e37dcb96ec2e67f6d",
+      "actual": "75d9c9d725342abbb82691fcb078ef4bf41729766aa3383e37dcb96ec2e67f6d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "USER_JOURNEYS.md",
+      "expected": "4a065017549a766275ae9ee3fbd0b51163f78e05e8d61df31a2238489c3b0ca3",
+      "actual": "4a065017549a766275ae9ee3fbd0b51163f78e05e8d61df31a2238489c3b0ca3",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "VISUAL_PROTOTYPE/browser.js",
+      "expected": "3d75f48eb937defcae5ca3792ca364eea69d619ac53acc4f176cab0e87c883f7",
+      "actual": "3d75f48eb937defcae5ca3792ca364eea69d619ac53acc4f176cab0e87c883f7",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "VISUAL_PROTOTYPE/fixtures.js",
+      "expected": "8259a6b1cbfd76b9a9b2cecdca1b58f9af301e0dacf2973c124f4f472b3cf43b",
+      "actual": "8259a6b1cbfd76b9a9b2cecdca1b58f9af301e0dacf2973c124f4f472b3cf43b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "VISUAL_PROTOTYPE/index.html",
+      "expected": "6428d56aead5321b2b90d1a9bdc95f9bc5ca829a201dc4fa2ee1c780025c71ac",
+      "actual": "6428d56aead5321b2b90d1a9bdc95f9bc5ca829a201dc4fa2ee1c780025c71ac",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "VISUAL_PROTOTYPE/style.css",
+      "expected": "e69d5f3129f1c5571cd9d6d4e584811a5f9787e328bb09bd27e9d7145681eb7b",
+      "actual": "e69d5f3129f1c5571cd9d6d4e584811a5f9787e328bb09bd27e9d7145681eb7b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "requirements.lock",
+      "expected": "f77743cf022a90d2a83a11c27a67bc3d14ce47694ce6d0b256b108c94b3250fe",
+      "actual": "f77743cf022a90d2a83a11c27a67bc3d14ce47694ce6d0b256b108c94b3250fe",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "tests/verify_design.py",
+      "expected": "8cb27cd1bbfe92b4785f689723e187d9c5504501ded266fe9c4e086347dcf9fa",
+      "actual": "8cb27cd1bbfe92b4785f689723e187d9c5504501ded266fe9c4e086347dcf9fa",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "tests/verify_fixtures.cjs",
+      "expected": "f2a3da3d7fd1360de19bc63214c7e2ec0f72ec712c23e1665237e572efb573f8",
+      "actual": "f2a3da3d7fd1360de19bc63214c7e2ec0f72ec712c23e1665237e572efb573f8",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "validate_design.py",
+      "expected": "bfde6cdd0881d9c2ffb22eed9b4c3a588647d5d264d6b8984faf754248c962d0",
+      "actual": "bfde6cdd0881d9c2ffb22eed9b4c3a588647d5d264d6b8984faf754248c962d0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_UI_Handoff_v0.1.0.zip",
+      "manifest": "SHA256SUMS.json",
+      "member": "BUILD_MANIFEST.json",
+      "expected": "9a3e3be81e69457eeb43c5860e0347143a7f7ed6c608a70853029f773aac3729",
+      "actual": "9a3e3be81e69457eeb43c5860e0347143a7f7ed6c608a70853029f773aac3729",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "actual": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "CHANGES.diff",
+      "expected": "4b67f39184fa9f68192d171819fe3f7a9bab509ba9fa844537ef8cd54b8ca544",
+      "actual": "4b67f39184fa9f68192d171819fe3f7a9bab509ba9fa844537ef8cd54b8ca544",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/approval-preservation.json",
+      "expected": "f1c6eae9afb7d4150f86e7e02e3fc764c4d146b2dedf3242958d3dd673a15a99",
+      "actual": "f1c6eae9afb7d4150f86e7e02e3fc764c4d146b2dedf3242958d3dd673a15a99",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/candidate.json",
+      "expected": "12ff834437cf0f9f89adb902cc5eddab3f5855c4d8421ee1a579f51a1d6942a9",
+      "actual": "12ff834437cf0f9f89adb902cc5eddab3f5855c4d8421ee1a579f51a1d6942a9",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/manifest-checks.json",
+      "expected": "38c36b1f3a0b8991dbcd731b675b9e66ee27bcd31413f5c47f972f0427b4bcd5",
+      "actual": "38c36b1f3a0b8991dbcd731b675b9e66ee27bcd31413f5c47f972f0427b4bcd5",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/narrative-check.json",
+      "expected": "d18f8727ed38a802d086425b71a2d61733dc643c3bdbec89d5954b6690b26ddc",
+      "actual": "d18f8727ed38a802d086425b71a2d61733dc643c3bdbec89d5954b6690b26ddc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/predecessor-comparison.json",
+      "expected": "72550ad3d775c9a375ecf7e2fabad2a067494e12f7c96ef121b7586209226463",
+      "actual": "72550ad3d775c9a375ecf7e2fabad2a067494e12f7c96ef121b7586209226463",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/predecessor.json",
+      "expected": "abcc889b5373af5273a5ad9a7e0bd65a05b1d417bb9da9f0e764fba3476c671d",
+      "actual": "abcc889b5373af5273a5ad9a7e0bd65a05b1d417bb9da9f0e764fba3476c671d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/run.log",
+      "expected": "700ba821c8816f108377157cb4a6457702d83a572d2e15e3ff46861ad6ea5e8e",
+      "actual": "700ba821c8816f108377157cb4a6457702d83a572d2e15e3ff46861ad6ea5e8e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/summary.json",
+      "expected": "1d0f5a88118be9d93a452ed32fb0ce24bdefe478abdba1790d8b87c22d92aa29",
+      "actual": "1d0f5a88118be9d93a452ed32fb0ce24bdefe478abdba1790d8b87c22d92aa29",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/baseline-recheck/verify_baseline.py",
+      "expected": "7db1b0b1c49c5380be7268fa5603dbe0115b869ef8effec8edcead4ca7126a5b",
+      "actual": "7db1b0b1c49c5380be7268fa5603dbe0115b869ef8effec8edcead4ca7126a5b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/candidate.json",
+      "expected": "5d250a5d977a860a545bc2ad2d097bbd25ebe2a8062a3533f392746e6222195b",
+      "actual": "5d250a5d977a860a545bc2ad2d097bbd25ebe2a8062a3533f392746e6222195b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/check_package.py",
+      "expected": "48b39a6fb9f0e9a61365fc567078a4f8865aa83aa3f2d75a95987593c249a233",
+      "actual": "48b39a6fb9f0e9a61365fc567078a4f8865aa83aa3f2d75a95987593c249a233",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/consistency.json",
+      "expected": "b47a02ea8a77ec7aca89002ecac24a5f8a9b9c12584b2d8960cc4fd1be12678b",
+      "actual": "b47a02ea8a77ec7aca89002ecac24a5f8a9b9c12584b2d8960cc4fd1be12678b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/historical-chain.json",
+      "expected": "c6756f13d8eef327db41da2ed2186475eb2ff555ee748ffd5e634c7d48fd7920",
+      "actual": "c6756f13d8eef327db41da2ed2186475eb2ff555ee748ffd5e634c7d48fd7920",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/owner-response.txt",
+      "expected": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "actual": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/predecessor.json",
+      "expected": "3d02b04289c24f49c822b764e4cb2082d48e28789af726e753c5b9c2018aef19",
+      "actual": "3d02b04289c24f49c822b764e4cb2082d48e28789af726e753c5b9c2018aef19",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/preservation.json",
+      "expected": "e473ef417725199f55c5a830a79605b4f19f30947ff48db357093962c19460fc",
+      "actual": "e473ef417725199f55c5a830a79605b4f19f30947ff48db357093962c19460fc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/requirements-lock-owner-response.txt",
+      "expected": "87b42e40c2a290e01d87b721bf381c3c5e259d1eb0a4660e41fdbf8bc73f7ddd",
+      "actual": "87b42e40c2a290e01d87b721bf381c3c5e259d1eb0a4660e41fdbf8bc73f7ddd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/semantic-review.json",
+      "expected": "153ad2af18ccd8f9bc96ebd32209dad9352ee08ae45b1dab99b211799df16289",
+      "actual": "153ad2af18ccd8f9bc96ebd32209dad9352ee08ae45b1dab99b211799df16289",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/source-verification.json",
+      "expected": "46210faf53f7b5c0eb5753b5150a7a5e05078622dfef7ebccae1efc6564246fd",
+      "actual": "46210faf53f7b5c0eb5753b5150a7a5e05078622dfef7ebccae1efc6564246fd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "8890e649921394718207101303b95f8fe0bf1e2bbff6ceb69ec2956ffc42a6ed",
+      "actual": "8890e649921394718207101303b95f8fe0bf1e2bbff6ceb69ec2956ffc42a6ed",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/CHANGES.diff",
+      "expected": "fd015de53e4f88b31b346fd07f6b1add91a23ee563289cf2ddd24b81f28ea31d",
+      "actual": "fd015de53e4f88b31b346fd07f6b1add91a23ee563289cf2ddd24b81f28ea31d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/evidence/validator.json",
+      "expected": "07a94ed7ca71f6f0772579715f4e99360e93a814196068f739044a45df17e967",
+      "actual": "07a94ed7ca71f6f0772579715f4e99360e93a814196068f739044a45df17e967",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/HANDOFF_MANIFEST.json",
+      "expected": "3d05e92b92fed4a6344b5955cc633f62dba29d50411413f9f46260ea0eebc373",
+      "actual": "3d05e92b92fed4a6344b5955cc633f62dba29d50411413f9f46260ea0eebc373",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/README.md",
+      "expected": "eac4f254b6c5b881ca28df3bec79b8dd4ecbc11a9920ed03019b052e7b87d8be",
+      "actual": "eac4f254b6c5b881ca28df3bec79b8dd4ecbc11a9920ed03019b052e7b87d8be",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/REQUIREMENTS.json",
+      "expected": "812d15faeced6f62c0133450ef6ddbef845a39ffef1791d3788e46fc4a029acb",
+      "actual": "812d15faeced6f62c0133450ef6ddbef845a39ffef1791d3788e46fc4a029acb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/REQUIREMENTS.md",
+      "expected": "819df52d62634090da77a6c26283b89262df0e73f594124f7f625d9533c7e42c",
+      "actual": "819df52d62634090da77a6c26283b89262df0e73f594124f7f625d9533c7e42c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/REQUIREMENTS_AUDIT.json",
+      "expected": "fd45190049df601f5992eef3233bd4f2c4aca80a48487829954af9270db188d4",
+      "actual": "fd45190049df601f5992eef3233bd4f2c4aca80a48487829954af9270db188d4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/SOURCE_PROVENANCE.json",
+      "expected": "2760b91bd49f17239f87cf991032a0720ceb0dac6e3d705f4b0756679acdd3b2",
+      "actual": "2760b91bd49f17239f87cf991032a0720ceb0dac6e3d705f4b0756679acdd3b2",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/TRACEABILITY.json",
+      "expected": "f9e1415d0cc0c6f662ece9d396ce3e70086fc4c76f4b116b9d4f26d86128b932",
+      "actual": "f9e1415d0cc0c6f662ece9d396ce3e70086fc4c76f4b116b9d4f26d86128b932",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "bdedc590dbcd365e86af3501d61c8fa9957e806f2ea6066261cc4aa507000b45",
+      "actual": "bdedc590dbcd365e86af3501d61c8fa9957e806f2ea6066261cc4aa507000b45",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/CHANGES.diff",
+      "expected": "84bedf1875e8a8b9ae50be97a0a7e7a773d083f62bce327a886f5c3ea194f7fe",
+      "actual": "84bedf1875e8a8b9ae50be97a0a7e7a773d083f62bce327a886f5c3ea194f7fe",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/evidence/candidate.json",
+      "expected": "c8342e4996ec520c69fab4472e80bdfd98a0fc75a1163a55fdbf0871b687f978",
+      "actual": "c8342e4996ec520c69fab4472e80bdfd98a0fc75a1163a55fdbf0871b687f978",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/evidence/predecessor.json",
+      "expected": "723f88e44deb10192639005c9f5f786f4d858c2c88fc53a59212ffeaaf197f2d",
+      "actual": "723f88e44deb10192639005c9f5f786f4d858c2c88fc53a59212ffeaaf197f2d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/HANDOFF_MANIFEST.json",
+      "expected": "ffe965da49597391148a35328debcedbf4941b0828bf5380ee130512c9808824",
+      "actual": "ffe965da49597391148a35328debcedbf4941b0828bf5380ee130512c9808824",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/README.md",
+      "expected": "576b4856dd9f29e4239674640788417e6e9ec7b31d26d66c766ceb368c961791",
+      "actual": "576b4856dd9f29e4239674640788417e6e9ec7b31d26d66c766ceb368c961791",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/REQUIREMENTS.json",
+      "expected": "e718e14111cf84141a33ee620d18203a75b776f450e06722607c7ea8855cfb2c",
+      "actual": "e718e14111cf84141a33ee620d18203a75b776f450e06722607c7ea8855cfb2c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/REQUIREMENTS.md",
+      "expected": "59f7b8f919c165a1f85a1df8c375eb018467b82e46af323c52aa634e4787f274",
+      "actual": "59f7b8f919c165a1f85a1df8c375eb018467b82e46af323c52aa634e4787f274",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/REQUIREMENTS_AUDIT.json",
+      "expected": "4ab95c40d858aa2d428a0bd721d9236cdf63e7a205a0a5f9483e665b9191d5ca",
+      "actual": "4ab95c40d858aa2d428a0bd721d9236cdf63e7a205a0a5f9483e665b9191d5ca",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/SOURCE_PROVENANCE.json",
+      "expected": "4c82fcddea8903ef4b511f8bbc8a5e93210d9b9aaf27147d3f0b789a9db4507b",
+      "actual": "4c82fcddea8903ef4b511f8bbc8a5e93210d9b9aaf27147d3f0b789a9db4507b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/TRACEABILITY.json",
+      "expected": "5e5c97c3177842336d5817c73ef70054cd3bb1627e0645486fd65752e7c4fc32",
+      "actual": "5e5c97c3177842336d5817c73ef70054cd3bb1627e0645486fd65752e7c4fc32",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "0307e643f681242d92471621be0198060c79fbfd593fa62708e9850a62503da2",
+      "actual": "0307e643f681242d92471621be0198060c79fbfd593fa62708e9850a62503da2",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/CHANGES.diff",
+      "expected": "6e13d3b5360f0436eacb6c0a806c262cb82daab484ba0ef7459b95e811952132",
+      "actual": "6e13d3b5360f0436eacb6c0a806c262cb82daab484ba0ef7459b95e811952132",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/evidence/candidate.json",
+      "expected": "e40996cf4597f9ce6a1c4ba2fc5369ab2a258cc822887e7e319bdb6a593b1f57",
+      "actual": "e40996cf4597f9ce6a1c4ba2fc5369ab2a258cc822887e7e319bdb6a593b1f57",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/evidence/owner-response.txt",
+      "expected": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "actual": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/evidence/predecessor.json",
+      "expected": "47e24b0f87309b418ec795efc55109b3c5141c4ea9e8c4f1b53981ecc4853e3a",
+      "actual": "47e24b0f87309b418ec795efc55109b3c5141c4ea9e8c4f1b53981ecc4853e3a",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/HANDOFF_MANIFEST.json",
+      "expected": "0d8cf1f25f80b95557e7ca6cab6cda00f252d896ae45821a60dba933de136468",
+      "actual": "0d8cf1f25f80b95557e7ca6cab6cda00f252d896ae45821a60dba933de136468",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/ORIGINAL_IDEA.txt",
+      "expected": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "actual": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/README.md",
+      "expected": "a970747debbf15f48b27de8c3ff033f576266095231c2030fbc6145c9ad03014",
+      "actual": "a970747debbf15f48b27de8c3ff033f576266095231c2030fbc6145c9ad03014",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/REQUIREMENTS.json",
+      "expected": "34c8f3db3a0d9e45313dbf7ab92a55c41818c39026192a4cb759d85bc7bb91b0",
+      "actual": "34c8f3db3a0d9e45313dbf7ab92a55c41818c39026192a4cb759d85bc7bb91b0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/REQUIREMENTS.md",
+      "expected": "fb42b0cbee86c0d8f319a0910dc1febb2229181bfd408654cf2a6802c1b861cb",
+      "actual": "fb42b0cbee86c0d8f319a0910dc1febb2229181bfd408654cf2a6802c1b861cb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/REQUIREMENTS_AUDIT.json",
+      "expected": "1fba33367f6bd3b7b037c57511b572b0af9fe59e4bb1e104a26787aeca1b40a6",
+      "actual": "1fba33367f6bd3b7b037c57511b572b0af9fe59e4bb1e104a26787aeca1b40a6",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/SOURCE_PROVENANCE.json",
+      "expected": "fdce24b04410534a5502094193205f13301c7e42ed52e42ce1d73497462681a0",
+      "actual": "fdce24b04410534a5502094193205f13301c7e42ed52e42ce1d73497462681a0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.1/TRACEABILITY.json",
+      "expected": "013d3989d0d85c6566cbd03e7e85a4a1c7be525735916f9c667d9ff03c90691e",
+      "actual": "013d3989d0d85c6566cbd03e7e85a4a1c7be525735916f9c667d9ff03c90691e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "7f3aee8aabac5bebb136f32bbbdc3bb85950a6ca7e38c4b637c8953f66c37806",
+      "actual": "7f3aee8aabac5bebb136f32bbbdc3bb85950a6ca7e38c4b637c8953f66c37806",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/CHANGES.diff",
+      "expected": "b205d78a0b24c7f9a62cf03f19d611e9aaf0b94d6b838f5d5955d940a93fa419",
+      "actual": "b205d78a0b24c7f9a62cf03f19d611e9aaf0b94d6b838f5d5955d940a93fa419",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/candidate.json",
+      "expected": "12ff834437cf0f9f89adb902cc5eddab3f5855c4d8421ee1a579f51a1d6942a9",
+      "actual": "12ff834437cf0f9f89adb902cc5eddab3f5855c4d8421ee1a579f51a1d6942a9",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/manifest-checks.json",
+      "expected": "38c36b1f3a0b8991dbcd731b675b9e66ee27bcd31413f5c47f972f0427b4bcd5",
+      "actual": "38c36b1f3a0b8991dbcd731b675b9e66ee27bcd31413f5c47f972f0427b4bcd5",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/narrative-check.json",
+      "expected": "d18f8727ed38a802d086425b71a2d61733dc643c3bdbec89d5954b6690b26ddc",
+      "actual": "d18f8727ed38a802d086425b71a2d61733dc643c3bdbec89d5954b6690b26ddc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/predecessor-comparison.json",
+      "expected": "72550ad3d775c9a375ecf7e2fabad2a067494e12f7c96ef121b7586209226463",
+      "actual": "72550ad3d775c9a375ecf7e2fabad2a067494e12f7c96ef121b7586209226463",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/predecessor.json",
+      "expected": "abcc889b5373af5273a5ad9a7e0bd65a05b1d417bb9da9f0e764fba3476c671d",
+      "actual": "abcc889b5373af5273a5ad9a7e0bd65a05b1d417bb9da9f0e764fba3476c671d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/run.log",
+      "expected": "700ba821c8816f108377157cb4a6457702d83a572d2e15e3ff46861ad6ea5e8e",
+      "actual": "700ba821c8816f108377157cb4a6457702d83a572d2e15e3ff46861ad6ea5e8e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/summary.json",
+      "expected": "1d0f5a88118be9d93a452ed32fb0ce24bdefe478abdba1790d8b87c22d92aa29",
+      "actual": "1d0f5a88118be9d93a452ed32fb0ce24bdefe478abdba1790d8b87c22d92aa29",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/baseline-recheck/verify_baseline.py",
+      "expected": "7db1b0b1c49c5380be7268fa5603dbe0115b869ef8effec8edcead4ca7126a5b",
+      "actual": "7db1b0b1c49c5380be7268fa5603dbe0115b869ef8effec8edcead4ca7126a5b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/candidate.json",
+      "expected": "276a65731fd9b551683c88ac87995aae90e46841d8876b49303110eed69b10f3",
+      "actual": "276a65731fd9b551683c88ac87995aae90e46841d8876b49303110eed69b10f3",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/check_package.py",
+      "expected": "48b39a6fb9f0e9a61365fc567078a4f8865aa83aa3f2d75a95987593c249a233",
+      "actual": "48b39a6fb9f0e9a61365fc567078a4f8865aa83aa3f2d75a95987593c249a233",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/consistency.json",
+      "expected": "2b733fe846f87f71346ed4e0a41f4f08a6ac040fcc7e4885cefb6bce92644e30",
+      "actual": "2b733fe846f87f71346ed4e0a41f4f08a6ac040fcc7e4885cefb6bce92644e30",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/historical-chain.json",
+      "expected": "bd23a22c20d562f6f616455aa3784a796ec9f63cb54179ec6b9d7a062cd83a8b",
+      "actual": "bd23a22c20d562f6f616455aa3784a796ec9f63cb54179ec6b9d7a062cd83a8b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/owner-response.txt",
+      "expected": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "actual": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/predecessor.json",
+      "expected": "9bf46b70b67fa8ad190a974f281bc2e2d73cf4dd01c08a262c1089973e461009",
+      "actual": "9bf46b70b67fa8ad190a974f281bc2e2d73cf4dd01c08a262c1089973e461009",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/preservation.json",
+      "expected": "e473ef417725199f55c5a830a79605b4f19f30947ff48db357093962c19460fc",
+      "actual": "e473ef417725199f55c5a830a79605b4f19f30947ff48db357093962c19460fc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/semantic-review.json",
+      "expected": "153ad2af18ccd8f9bc96ebd32209dad9352ee08ae45b1dab99b211799df16289",
+      "actual": "153ad2af18ccd8f9bc96ebd32209dad9352ee08ae45b1dab99b211799df16289",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/evidence/source-verification.json",
+      "expected": "46210faf53f7b5c0eb5753b5150a7a5e05078622dfef7ebccae1efc6564246fd",
+      "actual": "46210faf53f7b5c0eb5753b5150a7a5e05078622dfef7ebccae1efc6564246fd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/HANDOFF_MANIFEST.json",
+      "expected": "e6b79fa6e709d3bcfc6d9663eccf5e9ca16c9b0b761b2bb326220ba5a07acdde",
+      "actual": "e6b79fa6e709d3bcfc6d9663eccf5e9ca16c9b0b761b2bb326220ba5a07acdde",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/ORIGINAL_IDEA.txt",
+      "expected": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "actual": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/README.md",
+      "expected": "316e6a7e310fa70171b6cfdde9970c348cf635b9c8e8bb331b735e5f314982a6",
+      "actual": "316e6a7e310fa70171b6cfdde9970c348cf635b9c8e8bb331b735e5f314982a6",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/REQUIREMENTS.json",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/REQUIREMENTS.md",
+      "expected": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "actual": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/REQUIREMENTS_AUDIT.json",
+      "expected": "7166852f5ed8389244e8ee9602d9f57341d4a5cb1ef8e7cb244cd1b48f750fbd",
+      "actual": "7166852f5ed8389244e8ee9602d9f57341d4a5cb1ef8e7cb244cd1b48f750fbd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/SOURCE_PROVENANCE.json",
+      "expected": "fd31b2fc20ba825898c5b511323343eaedc7cc7ed1f77c3ea6602978bf89667e",
+      "actual": "fd31b2fc20ba825898c5b511323343eaedc7cc7ed1f77c3ea6602978bf89667e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.2/TRACEABILITY.json",
+      "expected": "f2835c8266f80064408240cf9b6ba65faaa659268dec069a355b30c50df29425",
+      "actual": "f2835c8266f80064408240cf9b6ba65faaa659268dec069a355b30c50df29425",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "ORIGINAL_IDEA.txt",
+      "expected": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "actual": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "originals/2_Existing-Requirements Refinement Task(2).txt",
+      "expected": "5d2b7f366c0170650cc375cd5b8ec960a594ce73d5842fe54ab86145b976ece4",
+      "actual": "5d2b7f366c0170650cc375cd5b8ec960a594ce73d5842fe54ab86145b976ece4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "originals/3_Grill with Docs Run.txt",
+      "expected": "0cb6ee58d4c30072223585169751b64b4bd24b1f5eefc4dff426431fc057a05d",
+      "actual": "0cb6ee58d4c30072223585169751b64b4bd24b1f5eefc4dff426431fc057a05d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "originals/Market_Intelligence_Assistant_Requirements_v0.2.0(1).md",
+      "expected": "7bb70ba24473d6928d58d35a23861f6f753e7e8959f2a4f7348293e43e16a2bc",
+      "actual": "7bb70ba24473d6928d58d35a23861f6f753e7e8959f2a4f7348293e43e16a2bc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "originals/MODULE_01_REQUIREMENTS_BUILDER_v2.3.0_CLEAN(5).zip",
+      "expected": "2dedce3bca625511dbd92fa8945cfb364ffae1f21e6f2111bda528b5bdf823db",
+      "actual": "2dedce3bca625511dbd92fa8945cfb364ffae1f21e6f2111bda528b5bdf823db",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "OWNER_APPROVAL.json",
+      "expected": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "actual": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "README.md",
+      "expected": "ed1e5bd63e4d52adb0b591c32a7328f2b4d7fc4ef987cb66572f55b032d2cd78",
+      "actual": "ed1e5bd63e4d52adb0b591c32a7328f2b4d7fc4ef987cb66572f55b032d2cd78",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "REQUIREMENTS.json",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "REQUIREMENTS.md",
+      "expected": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "actual": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "REQUIREMENTS_AUDIT.json",
+      "expected": "7c57f43d65dc60badf59706d7d74a49c1358e6b626f6ee4a0ee23d44f4468728",
+      "actual": "7c57f43d65dc60badf59706d7d74a49c1358e6b626f6ee4a0ee23d44f4468728",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "SOURCE_PROVENANCE.json",
+      "expected": "f39f91d935b6eebd7e5ad58f9d19e7c74566eebe713d1153d74df82c5339117e",
+      "actual": "f39f91d935b6eebd7e5ad58f9d19e7c74566eebe713d1153d74df82c5339117e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.3_Approval_Record.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "TRACEABILITY.json",
+      "expected": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "actual": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "0307e643f681242d92471621be0198060c79fbfd593fa62708e9850a62503da2",
+      "actual": "0307e643f681242d92471621be0198060c79fbfd593fa62708e9850a62503da2",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "CHANGES.diff",
+      "expected": "6e13d3b5360f0436eacb6c0a806c262cb82daab484ba0ef7459b95e811952132",
+      "actual": "6e13d3b5360f0436eacb6c0a806c262cb82daab484ba0ef7459b95e811952132",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "ORIGINAL_IDEA.txt",
+      "expected": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "actual": "f389d94582b0da2ad279a7b4e086956d90ccb73d88e2533ae8236a61f3fcbbbd",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "README.md",
+      "expected": "a970747debbf15f48b27de8c3ff033f576266095231c2030fbc6145c9ad03014",
+      "actual": "a970747debbf15f48b27de8c3ff033f576266095231c2030fbc6145c9ad03014",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "REQUIREMENTS.json",
+      "expected": "34c8f3db3a0d9e45313dbf7ab92a55c41818c39026192a4cb759d85bc7bb91b0",
+      "actual": "34c8f3db3a0d9e45313dbf7ab92a55c41818c39026192a4cb759d85bc7bb91b0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "REQUIREMENTS.md",
+      "expected": "fb42b0cbee86c0d8f319a0910dc1febb2229181bfd408654cf2a6802c1b861cb",
+      "actual": "fb42b0cbee86c0d8f319a0910dc1febb2229181bfd408654cf2a6802c1b861cb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "REQUIREMENTS_AUDIT.json",
+      "expected": "1fba33367f6bd3b7b037c57511b572b0af9fe59e4bb1e104a26787aeca1b40a6",
+      "actual": "1fba33367f6bd3b7b037c57511b572b0af9fe59e4bb1e104a26787aeca1b40a6",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "SOURCE_PROVENANCE.json",
+      "expected": "fdce24b04410534a5502094193205f13301c7e42ed52e42ce1d73497462681a0",
+      "actual": "fdce24b04410534a5502094193205f13301c7e42ed52e42ce1d73497462681a0",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "TRACEABILITY.json",
+      "expected": "013d3989d0d85c6566cbd03e7e85a4a1c7be525735916f9c667d9ff03c90691e",
+      "actual": "013d3989d0d85c6566cbd03e7e85a4a1c7be525735916f9c667d9ff03c90691e",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/candidate.json",
+      "expected": "e40996cf4597f9ce6a1c4ba2fc5369ab2a258cc822887e7e319bdb6a593b1f57",
+      "actual": "e40996cf4597f9ce6a1c4ba2fc5369ab2a258cc822887e7e319bdb6a593b1f57",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/owner-response.txt",
+      "expected": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "actual": "e7009b3dbd2d83160bfcd87b64cf93e415a2aa230a2fb4714b3ea23e0c8f50ae",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "evidence/predecessor.json",
+      "expected": "47e24b0f87309b418ec795efc55109b3c5141c4ea9e8c4f1b53981ecc4853e3a",
+      "actual": "47e24b0f87309b418ec795efc55109b3c5141c4ea9e8c4f1b53981ecc4853e3a",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "8890e649921394718207101303b95f8fe0bf1e2bbff6ceb69ec2956ffc42a6ed",
+      "actual": "8890e649921394718207101303b95f8fe0bf1e2bbff6ceb69ec2956ffc42a6ed",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/CHANGES.diff",
+      "expected": "fd015de53e4f88b31b346fd07f6b1add91a23ee563289cf2ddd24b81f28ea31d",
+      "actual": "fd015de53e4f88b31b346fd07f6b1add91a23ee563289cf2ddd24b81f28ea31d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/HANDOFF_MANIFEST.json",
+      "expected": "3d05e92b92fed4a6344b5955cc633f62dba29d50411413f9f46260ea0eebc373",
+      "actual": "3d05e92b92fed4a6344b5955cc633f62dba29d50411413f9f46260ea0eebc373",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/README.md",
+      "expected": "eac4f254b6c5b881ca28df3bec79b8dd4ecbc11a9920ed03019b052e7b87d8be",
+      "actual": "eac4f254b6c5b881ca28df3bec79b8dd4ecbc11a9920ed03019b052e7b87d8be",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/REQUIREMENTS.json",
+      "expected": "812d15faeced6f62c0133450ef6ddbef845a39ffef1791d3788e46fc4a029acb",
+      "actual": "812d15faeced6f62c0133450ef6ddbef845a39ffef1791d3788e46fc4a029acb",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/REQUIREMENTS.md",
+      "expected": "819df52d62634090da77a6c26283b89262df0e73f594124f7f625d9533c7e42c",
+      "actual": "819df52d62634090da77a6c26283b89262df0e73f594124f7f625d9533c7e42c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/REQUIREMENTS_AUDIT.json",
+      "expected": "fd45190049df601f5992eef3233bd4f2c4aca80a48487829954af9270db188d4",
+      "actual": "fd45190049df601f5992eef3233bd4f2c4aca80a48487829954af9270db188d4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/SOURCE_PROVENANCE.json",
+      "expected": "2760b91bd49f17239f87cf991032a0720ceb0dac6e3d705f4b0756679acdd3b2",
+      "actual": "2760b91bd49f17239f87cf991032a0720ceb0dac6e3d705f4b0756679acdd3b2",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/TRACEABILITY.json",
+      "expected": "f9e1415d0cc0c6f662ece9d396ce3e70086fc4c76f4b116b9d4f26d86128b932",
+      "actual": "f9e1415d0cc0c6f662ece9d396ce3e70086fc4c76f4b116b9d4f26d86128b932",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.3.0/evidence/validator.json",
+      "expected": "07a94ed7ca71f6f0772579715f4e99360e93a814196068f739044a45df17e967",
+      "actual": "07a94ed7ca71f6f0772579715f4e99360e93a814196068f739044a45df17e967",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "bdedc590dbcd365e86af3501d61c8fa9957e806f2ea6066261cc4aa507000b45",
+      "actual": "bdedc590dbcd365e86af3501d61c8fa9957e806f2ea6066261cc4aa507000b45",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/CHANGES.diff",
+      "expected": "84bedf1875e8a8b9ae50be97a0a7e7a773d083f62bce327a886f5c3ea194f7fe",
+      "actual": "84bedf1875e8a8b9ae50be97a0a7e7a773d083f62bce327a886f5c3ea194f7fe",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/HANDOFF_MANIFEST.json",
+      "expected": "ffe965da49597391148a35328debcedbf4941b0828bf5380ee130512c9808824",
+      "actual": "ffe965da49597391148a35328debcedbf4941b0828bf5380ee130512c9808824",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/README.md",
+      "expected": "576b4856dd9f29e4239674640788417e6e9ec7b31d26d66c766ceb368c961791",
+      "actual": "576b4856dd9f29e4239674640788417e6e9ec7b31d26d66c766ceb368c961791",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/REQUIREMENTS.json",
+      "expected": "e718e14111cf84141a33ee620d18203a75b776f450e06722607c7ea8855cfb2c",
+      "actual": "e718e14111cf84141a33ee620d18203a75b776f450e06722607c7ea8855cfb2c",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/REQUIREMENTS.md",
+      "expected": "59f7b8f919c165a1f85a1df8c375eb018467b82e46af323c52aa634e4787f274",
+      "actual": "59f7b8f919c165a1f85a1df8c375eb018467b82e46af323c52aa634e4787f274",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/REQUIREMENTS_AUDIT.json",
+      "expected": "4ab95c40d858aa2d428a0bd721d9236cdf63e7a205a0a5f9483e665b9191d5ca",
+      "actual": "4ab95c40d858aa2d428a0bd721d9236cdf63e7a205a0a5f9483e665b9191d5ca",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/SOURCE_PROVENANCE.json",
+      "expected": "4c82fcddea8903ef4b511f8bbc8a5e93210d9b9aaf27147d3f0b789a9db4507b",
+      "actual": "4c82fcddea8903ef4b511f8bbc8a5e93210d9b9aaf27147d3f0b789a9db4507b",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/TRACEABILITY.json",
+      "expected": "5e5c97c3177842336d5817c73ef70054cd3bb1627e0645486fd65752e7c4fc32",
+      "actual": "5e5c97c3177842336d5817c73ef70054cd3bb1627e0645486fd65752e7c4fc32",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/evidence/candidate.json",
+      "expected": "c8342e4996ec520c69fab4472e80bdfd98a0fc75a1163a55fdbf0871b687f978",
+      "actual": "c8342e4996ec520c69fab4472e80bdfd98a0fc75a1163a55fdbf0871b687f978",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "history/v0.4.0/evidence/predecessor.json",
+      "expected": "723f88e44deb10192639005c9f5f786f4d858c2c88fc53a59212ffeaaf197f2d",
+      "actual": "723f88e44deb10192639005c9f5f786f4d858c2c88fc53a59212ffeaaf197f2d",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "originals/2_Existing-Requirements Refinement Task(2).txt",
+      "expected": "5d2b7f366c0170650cc375cd5b8ec960a594ce73d5842fe54ab86145b976ece4",
+      "actual": "5d2b7f366c0170650cc375cd5b8ec960a594ce73d5842fe54ab86145b976ece4",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "originals/MODULE_01_REQUIREMENTS_BUILDER_v2.3.0_CLEAN(5).zip",
+      "expected": "2dedce3bca625511dbd92fa8945cfb364ffae1f21e6f2111bda528b5bdf823db",
+      "actual": "2dedce3bca625511dbd92fa8945cfb364ffae1f21e6f2111bda528b5bdf823db",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Requirements_v0.4.1.zip",
+      "manifest": "HANDOFF_MANIFEST.json",
+      "member": "originals/Market_Intelligence_Assistant_Requirements_v0.2.0(1).md",
+      "expected": "7bb70ba24473d6928d58d35a23861f6f753e7e8959f2a4f7348293e43e16a2bc",
+      "actual": "7bb70ba24473d6928d58d35a23861f6f753e7e8959f2a4f7348293e43e16a2bc",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Simple_Solution_Package_v0.4.3.zip",
+      "manifest": "PACKAGE_MANIFEST.json",
+      "member": "README.md",
+      "expected": "b0e05a449a2824da0d6041ea5b24b34e6be92c771857c3300da17ee6f2b727fa",
+      "actual": "b0e05a449a2824da0d6041ea5b24b34e6be92c771857c3300da17ee6f2b727fa",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Simple_Solution_Package_v0.4.3.zip",
+      "manifest": "PACKAGE_MANIFEST.json",
+      "member": "SOLUTION_HANDOFF_FOR_UI_BUILDER.md",
+      "expected": "a3916512f3465c39f8fb5671a331d2b81326ef73adbc0c6a24910fd11ccfa427",
+      "actual": "a3916512f3465c39f8fb5671a331d2b81326ef73adbc0c6a24910fd11ccfa427",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Simple_Solution_Package_v0.4.3.zip",
+      "manifest": "PACKAGE_MANIFEST.json",
+      "member": "API_AND_STATE_CONTRACT.md",
+      "expected": "d5235149b24de42028a1b3fae4fe56e17551f6cfcf096868f532daf7f3e4a880",
+      "actual": "d5235149b24de42028a1b3fae4fe56e17551f6cfcf096868f532daf7f3e4a880",
+      "passed": true
+    },
+    {
+      "archive": "FilingLens_Simple_Solution_Package_v0.4.3.zip",
+      "manifest": "PACKAGE_MANIFEST.json",
+      "member": "DATA_MODEL_AND_INVARIANTS.sql",
+      "expected": "999294370fec7291ab899fcfbc47851c9de55791ee9d6547e0b90750b394e48f",
+      "actual": "999294370fec7291ab899fcfbc47851c9de55791ee9d6547e0b90750b394e48f",
+      "passed": true
+    }
+  ],
+  "binding_checks": [
+    {
+      "name": "Approval canonical",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "name": "Handoff canonical snapshot bytes",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "name": "Handoff structured canonical content (normalized JSON digests)",
+      "expected": "f6a9b02114795f506df38c0fd39514e0fb6391fa3334bc1572c2c7910dd02b63",
+      "actual": "f6a9b02114795f506df38c0fd39514e0fb6391fa3334bc1572c2c7910dd02b63",
+      "passed": true
+    },
+    {
+      "name": "UI archive reference",
+      "expected": "db0fde6792e9c7e21b9323af7d9391e1e6008e4c4c79b36609d14abad2e82a72",
+      "actual": "db0fde6792e9c7e21b9323af7d9391e1e6008e4c4c79b36609d14abad2e82a72",
+      "passed": true
+    },
+    {
+      "name": "UI canonical source",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "name": "Owner approval object (normalized JSON digests)",
+      "expected": "c44073eae8ca9f50196021f8e3a7a34663b4bf6b2fa28712bc544edc46fbd274",
+      "actual": "c44073eae8ca9f50196021f8e3a7a34663b4bf6b2fa28712bc544edc46fbd274",
+      "passed": true
+    },
+    {
+      "name": "Technical package source: REQUIREMENTS.json",
+      "expected": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "actual": "c23110e276a27ced492a5eb1b1ef6a8d766df1ea3309f66738cd4a14033bd93e",
+      "passed": true
+    },
+    {
+      "name": "Technical package source: REQUIREMENTS.md",
+      "expected": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "actual": "3e2e9e00eb17f0e4dfc755ad0f2fb585025446ca91450d1c9a6e365cdea0508b",
+      "passed": true
+    },
+    {
+      "name": "Technical package source: OWNER_APPROVAL.json",
+      "expected": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "actual": "0e56eabe3f5e51a1c08908618edec21b322f91af840fb6c0feef1523135242f0",
+      "passed": true
+    },
+    {
+      "name": "Technical package source: ASSUMPTIONS_AND_DECISIONS.md",
+      "expected": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "actual": "cfa130c33add293180677eddd124bb6827be588e256cc069e56e602b38f6995c",
+      "passed": true
+    },
+    {
+      "name": "Technical package source: TRACEABILITY.json",
+      "expected": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "actual": "bef095739696c9791b9241055c0e64963725dc74446ab27e1bba4e07ee266ecb",
+      "passed": true
+    },
+    {
+      "name": "Technical package source: history/v0.4.2/HANDOFF_MANIFEST.json",
+      "expected": "e6b79fa6e709d3bcfc6d9663eccf5e9ca16c9b0b761b2bb326220ba5a07acdde",
+      "actual": "e6b79fa6e709d3bcfc6d9663eccf5e9ca16c9b0b761b2bb326220ba5a07acdde",
+      "passed": true
+    },
+    {
+      "name": "Technical package source: evidence/requirements-lock-owner-response.txt",
+      "expected": "87b42e40c2a290e01d87b721bf381c3c5e259d1eb0a4660e41fdbf8bc73f7ddd",
+      "actual": "87b42e40c2a290e01d87b721bf381c3c5e259d1eb0a4660e41fdbf8bc73f7ddd",
+      "passed": true
+    }
+  ],
+  "snapshot_checks": [
+    {
+      "pointer": "/locked_baseline/canonical_snapshot",
+      "source_file": "REQUIREMENTS.json",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/locked_baseline/narrative",
+      "source_file": "REQUIREMENTS.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/locked_baseline/approval_receipts/owner_response",
+      "source_file": "requirements-lock-owner-response.txt",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/locked_baseline/approval_receipts/reviewed_manifest",
+      "source_file": "HANDOFF_MANIFEST.json",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/locked_baseline/assumptions_and_decisions",
+      "source_file": "ASSUMPTIONS_AND_DECISIONS.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/references/technical_solution/documents/0",
+      "source_file": "SOLUTION_HANDOFF_FOR_UI_BUILDER.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/references/technical_solution/documents/1",
+      "source_file": "API_AND_STATE_CONTRACT.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/references/technical_solution/documents/2",
+      "source_file": "DATA_MODEL_AND_INVARIANTS.sql",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/references/ui_design/screen_specifications",
+      "source_file": "SCREEN_SPECIFICATIONS.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/references/ui_design/browser_evidence",
+      "source_file": "browser_status.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/reconciliation_candidate/audit",
+      "source_file": "RECONCILIATION_AUDIT.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    },
+    {
+      "pointer": "/reconciliation_candidate/spec_delta",
+      "source_file": "RECONCILED_SPEC_DELTA.md",
+      "sha256_passed": true,
+      "byte_count_passed": true
+    }
+  ],
+  "recorded_governance": {
+    "content_baseline_version": "0.4.2",
+    "approval_record_version": "0.4.3",
+    "content_lock_status": "OWNER_APPROVED",
+    "owner_approval_record_id": "OWNER-LOCK-042",
+    "canonical_machine_authority": "CANDIDATE",
+    "authenticated_promotion": "HOLD",
+    "compilation_authorized": false,
+    "implementation_ticketing_authorized": false,
+    "implementation_authorized": false,
+    "purchase_authorized": false,
+    "deployment_authorized": false,
+    "release_authorized": false,
+    "outstanding_gates": [
+      {
+        "id": "G01",
+        "status": "OPEN",
+        "condition": "Independent semantic acceptance"
+      },
+      {
+        "id": "G02",
+        "status": "OPEN",
+        "condition": "Trusted host baseline approval and authenticated promotion"
+      },
+      {
+        "id": "G03",
+        "status": "OPEN",
+        "condition": "Authenticated historical change receipts for D01\u2013D05"
+      },
+      {
+        "id": "G04",
+        "status": "OPEN",
+        "condition": "Resolve blocking design/API conflicts and gaps; validate the updated design and full OpenAPI contract"
+      },
+      {
+        "id": "G05",
+        "status": "OPEN",
+        "condition": "Close applicable Module 02 native-browser and accessibility design evidence gates"
+      },
+      {
+        "id": "G06",
+        "status": "OPEN",
+        "condition": "Resolve OR-01 and OR-02 or record exclusion of their extensions from the revised handoff"
+      },
+      {
+        "id": "G07",
+        "status": "NOT_RUN",
+        "condition": "Compile and compare LEAP output with the accepted requirements, interfaces and worked case after prerequisites close"
+      },
+      {
+        "id": "G08",
+        "status": "NOT_RUN",
+        "condition": "Produce implementation tickets after LEAP fidelity verification"
+      },
+      {
+        "id": "G09",
+        "status": "NOT_GRANTED",
+        "condition": "Obtain separate owner authorization for the named experimental build scope"
+      }
+    ]
+  },
+  "user_authorization": "Current request authorizes next accepted milestone implementation and local testing; earlier preparation-only restrictions are superseded. No purchase, paid services, deployment, release, or deferred milestone implementation.",
+  "workflow_status": {
+    "to-tickets": "Input-context stage blocked on missing passing fidelity evidence; no implementation tickets published.",
+    "implement": "Not executed; no verified ticket plan.",
+    "tdd": "Instructions read; no application tests written or run.",
+    "code-review": "Instructions read; no implementation diff available for two-axis review."
+  },
+  "unavailable_standalone_sources": [
+    "FilingLens_Requirements_v0.4.2.zip"
+  ],
+  "integrity_passed": true,
+  "fidelity_status": "UNVERIFIED: supplied handoff records G07 NOT_RUN; no passing fidelity receipt found in supplied artifacts."
+}

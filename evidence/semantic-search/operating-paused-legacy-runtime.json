@@ -1,0 +1,62 @@
+{
+  "scope": "synthetic engineering HTTP completion only; no firm/acceptance certification",
+  "index": {
+    "indexed_source_versions": 15000,
+    "model": "all-MiniLM-L6-v2@1110a243fdf4706b3f48f1d95db1a4f5529b4d41"
+  },
+  "concurrent_distinct_users": 5,
+  "method": "nearest-rank P95 of five simultaneous complete HTTP responses; pinned local encoder warmed once",
+  "warmup": {
+    "actor_id": "analyst",
+    "status_code": 200,
+    "status": "search_only",
+    "seconds": 6.306138399988413,
+    "retrieval_stage": "hybrid_semantic",
+    "claims": 0
+  },
+  "rows": [
+    {
+      "actor_id": "analyst",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 15.101168499997584,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0
+    },
+    {
+      "actor_id": "analyst2",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 14.947527199998149,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0
+    },
+    {
+      "actor_id": "analyst3",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 15.02182539999194,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0
+    },
+    {
+      "actor_id": "analyst4",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 14.850464200004353,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0
+    },
+    {
+      "actor_id": "analyst5",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 14.881674200005364,
+      "retrieval_stage": "hybrid_semantic",
+      "claims": 0
+    }
+  ],
+  "p95_seconds": 15.101168499997584,
+  "answer_target_seconds": 12,
+  "answer_target_met": false
+}

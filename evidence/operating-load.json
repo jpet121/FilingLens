@@ -1,0 +1,101 @@
+{
+  "host": "Windows-11-10.0.26200-SP0",
+  "python": "3.14.5",
+  "documents": 15000,
+  "concurrent_users": 5,
+  "source_distribution": "Fictional generated revenue-noise passages plus public worked development cases; not a representative firm corpus.",
+  "measurement": "HTTP request arrival through complete JSON body; five simultaneous requests",
+  "requests": [
+    {
+      "actor_id": "analyst",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 1.8278200999993715,
+      "query_id": "5449af35d001c20d1d4db8cb0b26b08f",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst2",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 1.8097072999989905,
+      "query_id": "c15f95c96a40b09d9573b8981d85526f",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst3",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 1.7038079999983893,
+      "query_id": "52b4e4f6116d21ecff243a6afe0c7787",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst4",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 1.9457370000018273,
+      "query_id": "50a6923929fe56744bd5522d1b58d7ad",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst5",
+      "status_code": 200,
+      "status": "answered",
+      "seconds": 1.835194399998727,
+      "query_id": "fb4d27110cb038b94cb6222239794011",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    }
+  ],
+  "http_p95_seconds": 1.9457370000018273,
+  "search_requests": [
+    {
+      "actor_id": "analyst",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.4336947000010696,
+      "query_id": "c1c20a9280299c9d8fb31d65e0aacda9",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst2",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.5552504000006593,
+      "query_id": "a29bc9ff01b95273ed468f072cf17a23",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst3",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.3924901999998838,
+      "query_id": "acdb822a9d14554a4bfbbf838c62a8fd",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst4",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.5214341999999306,
+      "query_id": "0897e5d80bf8c5523f3bb2a9169bc447",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    },
+    {
+      "actor_id": "analyst5",
+      "status_code": 200,
+      "status": "search_only",
+      "seconds": 1.4881037000013748,
+      "query_id": "489c70061f72944e6676785736e5d020",
+      "corpus_manifest_hash": "sha256:c89961e4681986bc7ef523201a6ef96f7175fc0ae719eb1f3ed8d7db6b7dc5b6"
+    }
+  ],
+  "search_http_p95_seconds": 1.5552504000006593,
+  "search_http_target_met": true,
+  "workload_ref": "evidence/operating-workload.json",
+  "answer_http_target_met": true,
+  "final_visible_browser_target": "UNVERIFIED",
+  "staffed_availability": "UNVERIFIED",
+  "real_provider_spend": "UNVERIFIED",
+  "at": "2026-11-27T05:34:08.840005+00:00"
+}

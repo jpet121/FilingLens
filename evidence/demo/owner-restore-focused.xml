@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="4.394" timestamp="2026-11-27T10:57:11.926271-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_controls" name="test_owner_restores_only_with_signed_current_category_bound_receipts" time="4.134"><failure message="AssertionError: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.&#10;    from starlette.testclient import TestClient as TestClient  # noqa&#10;  {&quot;error_code&quot;: &quot;COMMAND_FAILED&quot;, &quot;category&quot;: &quot;UnboundLocalError&quot;}&#10;  &#10;assert 1 == 0&#10;[+1 more line; full report in element text]">desk = (&lt;starlette.testclient.TestClient object at 0x000002C4D3086E40&gt;, &lt;generated local test credentials&gt;)
+tmp_path = WindowsPath('C:/Users/jpetr/AppData/Local/Temp/pytest-of-jpetr/pytest-131/test_owner_restores_only_with_0')
+
+    def test_owner_restores_only_with_signed_current_category_bound_receipts(
+        desk, tmp_path
+    ):
+        client, credentials = desk
+        sign_in(client, credentials, "operator")
+        state = client.put(
+            "/api/v1/ops/synthesis-control",
+            headers={"Idempotency-Key": "pause"},
+            json={"expected_version": 0, "reason": "Rehearsal"},
+        ).json()
+&gt;       context = cli("proof-context")
+                  ^^^^^^^^^^^^^^^^^^^^
+
+tests\test_controls.py:146: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _
+
+args = ('proof-context',)
+
+    def cli(*args):
+        result = subprocess.run(
+            [sys.executable, "-m", "filinglens", *args], text=True, capture_output=True
+        )
+&gt;       assert result.returncode == 0, result.stderr
+E       AssertionError: C:\Users\jpetr\Documents\Codex\2026-11-26\execute-the-post-compilation-implementation-workflow\work\venv\Lib\site-packages\fastapi\testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+E           from starlette.testclient import TestClient as TestClient  # noqa
+E         {"error_code": "COMMAND_FAILED", "category": "UnboundLocalError"}
+E         
+E       assert 1 == 0
+E        +  where 1 = CompletedProcess(args=['C:\\Users\\jpetr\\Documents\\Codex\\2026-11-26\\execute-the-post-compilation-implementation-wo...stclient import TestClient as TestClient  # noqa\n{"error_code": "COMMAND_FAILED", "category": "UnboundLocalError"}\n').returncode
+
+tests\test_ingestion.py:14: AssertionError</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,173 @@
+{
+  "authority": "Latest user semantic-search instruction; frozen baseline retained",
+  "groups": [
+    {
+      "id": "SS1",
+      "tickets": [
+        "T01",
+        "T03",
+        "T04"
+      ],
+      "requirements": [
+        "REQ-001",
+        "REQ-006",
+        "REQ-007",
+        "REQ-008",
+        "REQ-009",
+        "REQ-010",
+        "REQ-011",
+        "REQ-012",
+        "REQ-013",
+        "REQ-014",
+        "REQ-015",
+        "REQ-016",
+        "REQ-020",
+        "REQ-029",
+        "REQ-030",
+        "REQ-031"
+      ],
+      "outcome": "Local semantic/fuzzy/expanded retrieval with hard constraints, source-bound facts and exact numeric comparisons",
+      "tests": [
+        "test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer",
+        "test_semantic_retrieval_finds_paraphrased_evidence_without_inventing_a_claim",
+        "test_interpretation_does_not_drop_unsupported_metrics_or_requested_years",
+        "test_strict_operators_never_relax_to_semantic_results",
+        "test_low_match_notice_and_model_unavailable_literal_fallback"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-009",
+        "AC-010",
+        "AC-011",
+        "AC-012",
+        "AC-013",
+        "AC-014",
+        "AC-015",
+        "AC-016",
+        "AC-020",
+        "AC-029.1",
+        "AC-029.2",
+        "AC-029.3",
+        "AC-029.4",
+        "AC-029.5",
+        "AC-029.6",
+        "AC-030",
+        "AC-031"
+      ],
+      "status": "implemented_and_locally_verified; formal acceptance unchanged",
+      "evidence": [
+        "evidence/semantic-search/full-suite.xml",
+        "evidence/semantic-search/browser/results.json",
+        "evidence/semantic-search/live-preflight.json",
+        "docs/semantic-review-standards-closure.md",
+        "docs/semantic-review-spec-closure.md"
+      ]
+    },
+    {
+      "id": "SS2",
+      "tickets": [
+        "T01",
+        "T10"
+      ],
+      "requirements": [
+        "REQ-001",
+        "REQ-006",
+        "REQ-007",
+        "REQ-008",
+        "REQ-014",
+        "REQ-026"
+      ],
+      "outcome": "Predictive completion in both fields, confirmed current/datable entity identity, scope filtering, keyboard/escape/reset and stale-response suppression",
+      "tests": [
+        "test_predictions_are_scoped_to_current_eligible_sources_and_research_roles",
+        "test_legal_name_prediction_works_for_cik_only_registry_and_separate_user_scope",
+        "test_conversational_issuer_lookup_uses_local_semantics_and_rejects_sensitive_inputs",
+        "tests/browser_semantic.py"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-014",
+        "AC-026"
+      ],
+      "status": "implemented_and_locally_verified; formal acceptance unchanged",
+      "evidence": [
+        "evidence/semantic-search/full-suite.xml",
+        "evidence/semantic-search/browser/results.json",
+        "evidence/semantic-search/live-preflight.json",
+        "docs/semantic-review-standards-closure.md",
+        "docs/semantic-review-spec-closure.md"
+      ]
+    },
+    {
+      "id": "SS3",
+      "tickets": [
+        "T03",
+        "T04",
+        "T05",
+        "T08",
+        "T10",
+        "T11"
+      ],
+      "requirements": [
+        "REQ-001",
+        "REQ-011",
+        "REQ-013",
+        "REQ-017",
+        "REQ-020",
+        "REQ-025",
+        "REQ-026",
+        "REQ-028",
+        "REQ-029",
+        "REQ-030",
+        "REQ-031",
+        "REQ-035"
+      ],
+      "outcome": "Explicit same-login conversational context, precise replacement periods, encrypted vector lifecycle, retention/recovery, review and reproducible delivery",
+      "tests": [
+        "test_followup_uses_only_explicit_same_author_compatible_context",
+        "test_context_keeps_previous_strict_constraints_and_cannot_cross_login_sessions",
+        "test_embedding_rights_and_post_backup_revocation_apply_to_semantic_retrieval",
+        "test_relative_followup_never_rewrites_quoted_years_or_operator_values",
+        "test_retention_redacts_interpretations_in_empty_followup_descendants",
+        "test_explicit_year_followup_replaces_prior_soft_year_and_uses_correct_cells",
+        "test_multiline_quoted_year_survives_relative_followup"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-011",
+        "AC-013",
+        "AC-017",
+        "AC-020",
+        "AC-025",
+        "AC-026",
+        "AC-028",
+        "AC-029.1",
+        "AC-029.2",
+        "AC-029.3",
+        "AC-029.4",
+        "AC-029.5",
+        "AC-029.6",
+        "AC-030",
+        "AC-031",
+        "AC-035.1",
+        "AC-035.2",
+        "AC-035.3"
+      ],
+      "status": "implemented_and_locally_verified; formal acceptance unchanged",
+      "evidence": [
+        "evidence/semantic-search/full-suite.xml",
+        "evidence/semantic-search/browser/results.json",
+        "evidence/semantic-search/live-preflight.json",
+        "docs/semantic-review-standards-closure.md",
+        "docs/semantic-review-spec-closure.md"
+      ]
+    }
+  ],
+  "operating_limit": "Original2.095s search-only miss retained; selective guidance workload does not establish arbitrary full-pool or firm performance."
+}

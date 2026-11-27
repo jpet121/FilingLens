@@ -1,0 +1,19 @@
+{
+  "runs": [
+    {
+      "browser": "Chrome",
+      "version": "158.0.8127.88",
+      "evidence_stale_response": "suppressed",
+      "brief_stale_response": "suppressed",
+      "scope": "Real authenticated responses delayed by test transport; simulated received invalidation, separate server-side revocation tests apply."
+    },
+    {
+      "browser": "Edge",
+      "version": "158.0.4370.33",
+      "evidence_stale_response": "suppressed",
+      "brief_stale_response": "suppressed",
+      "scope": "Real authenticated responses delayed by test transport; simulated received invalidation, separate server-side revocation tests apply."
+    }
+  ],
+  "verdict": "passed"
+}

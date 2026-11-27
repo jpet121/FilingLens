@@ -1,0 +1,152 @@
+[
+  {
+    "actor": "operator",
+    "iteration": 0,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 1,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 2,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 3,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 4,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 5,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 6,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 7,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 8,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "operator",
+    "iteration": 9,
+    "stage": "operations-open",
+    "passed": true,
+    "operations_request_seen": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 0,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 1,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 2,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 3,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 4,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 5,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 6,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 7,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 8,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  },
+  {
+    "actor": "outsider",
+    "iteration": 9,
+    "stage": "issuer-options",
+    "passed": true,
+    "document": "complete"
+  }
+]

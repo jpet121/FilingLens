@@ -1,0 +1,177 @@
+{
+  "authority": "Latest explicit user-approved visual design; frozen original requirements and receipts unchanged",
+  "slices": [
+    {
+      "id": "DS1",
+      "tickets": [
+        "T10"
+      ],
+      "requirements": [
+        "REQ-026",
+        "REQ-035"
+      ],
+      "acceptance_ids": [
+        "AC-026",
+        "AC-035.3"
+      ],
+      "outcome": "Shared shell, sign-in, role navigation, palette, typography, guide and responsive controls",
+      "evidence": [
+        "ui-results.json",
+        "native-synchronized/browser-results.json"
+      ]
+    },
+    {
+      "id": "DS2-research",
+      "tickets": [
+        "T01",
+        "T03",
+        "T04",
+        "T10"
+      ],
+      "requirements": [
+        "REQ-001",
+        "REQ-002",
+        "REQ-004",
+        "REQ-006",
+        "REQ-007",
+        "REQ-008",
+        "REQ-009",
+        "REQ-010",
+        "REQ-011",
+        "REQ-012",
+        "REQ-013",
+        "REQ-014",
+        "REQ-016",
+        "REQ-020",
+        "REQ-029",
+        "REQ-030",
+        "REQ-031"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-002",
+        "AC-004",
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-009",
+        "AC-010",
+        "AC-011",
+        "AC-012",
+        "AC-013",
+        "AC-014",
+        "AC-016",
+        "AC-020",
+        "AC-029.1",
+        "AC-029.2",
+        "AC-029.3",
+        "AC-029.4",
+        "AC-029.5",
+        "AC-029.6",
+        "AC-030",
+        "AC-031"
+      ],
+      "outcome": "Answer/source columns, light modal reader, exact amounts/periods, scoped semantics, unchanged demo inputs and failure/focus behavior",
+      "evidence": [
+        "exact-demo.json",
+        "semantic/results.json",
+        "result-position-green.json",
+        "stale-responses.json",
+        "full-suite.xml"
+      ]
+    },
+    {
+      "id": "DS2-workflow",
+      "tickets": [
+        "T05",
+        "T06",
+        "T10"
+      ],
+      "requirements": [
+        "REQ-017",
+        "REQ-018",
+        "REQ-019",
+        "REQ-032"
+      ],
+      "acceptance_ids": [
+        "AC-017",
+        "AC-018",
+        "AC-019",
+        "AC-032"
+      ],
+      "outcome": "Briefs, confirmations, revisions, real submission/supervisor review and prepared examples",
+      "evidence": [
+        "demo/results.json",
+        "native-synchronized/browser-results.json",
+        "full-suite.xml"
+      ]
+    },
+    {
+      "id": "DS2-operations",
+      "tickets": [
+        "T07",
+        "T08",
+        "T09",
+        "T10"
+      ],
+      "requirements": [
+        "REQ-015",
+        "REQ-021",
+        "REQ-022",
+        "REQ-023",
+        "REQ-024",
+        "REQ-025",
+        "REQ-027",
+        "REQ-028",
+        "REQ-033",
+        "REQ-034",
+        "REQ-035"
+      ],
+      "acceptance_ids": [
+        "AC-015",
+        "AC-021",
+        "AC-022",
+        "AC-023",
+        "AC-024.1",
+        "AC-024.2",
+        "AC-025",
+        "AC-027",
+        "AC-028",
+        "AC-033.1",
+        "AC-033.2",
+        "AC-033.3",
+        "AC-034",
+        "AC-035.1",
+        "AC-035.2",
+        "AC-035.3"
+      ],
+      "outcome": "Role-scoped operations, pause/restoration UI, evaluation/audit surfaces and unchanged controls; no new production/operating acceptance assertion",
+      "evidence": [
+        "ui-results.json",
+        "operational-gate-final.json",
+        "full-suite.xml"
+      ]
+    },
+    {
+      "id": "DS3",
+      "tickets": [
+        "T10",
+        "T11"
+      ],
+      "requirements": [
+        "REQ-026",
+        "REQ-035"
+      ],
+      "acceptance_ids": [
+        "AC-026",
+        "AC-035.3"
+      ],
+      "outcome": "Current regression/review/repair and source identity packaging; manual/representative gates remain held",
+      "evidence": [
+        "verification.json",
+        "../../docs/design-refresh-review.md"
+      ]
+    }
+  ],
+  "limits": "Evidence of local implementation/regression only; unchanged full original acceptance criteria require their separate due evidence."
+}

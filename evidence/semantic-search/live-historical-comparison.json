@@ -1,0 +1,134 @@
+[
+  {
+    "actor": "analyst",
+    "issuer": "alder",
+    "status": "answered",
+    "computations": [
+      {
+        "current": {
+          "cell_id": "cell-fa906c3b2631601aba87eac0",
+          "amount": "12000000",
+          "unit": "USD",
+          "scale": "1000000",
+          "currency": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "basis": "consolidated",
+          "table": "Consolidated statements of operations",
+          "row": "Revenue",
+          "header_path": [
+            "Three months ended June 30",
+            "2025"
+          ],
+          "footnotes": []
+        },
+        "prior": {
+          "cell_id": "cell-f858e6d5c38947a397cbc81c",
+          "amount": "9000000",
+          "unit": "USD",
+          "scale": "1000000",
+          "currency": "USD",
+          "period_start": "2024-04-01",
+          "period_end": "2024-06-30",
+          "basis": "consolidated",
+          "table": "Consolidated statements of operations",
+          "row": "Revenue",
+          "header_path": [
+            "Three months ended June 30",
+            "2024"
+          ],
+          "footnotes": []
+        },
+        "percent_change": "33.33"
+      }
+    ]
+  },
+  {
+    "actor": "analyst",
+    "issuer": "alpine",
+    "status": "answered",
+    "computations": [
+      {
+        "current": {
+          "cell_id": "cell-03fe2088cce0e1fb2d930a7a",
+          "amount": "24000000",
+          "unit": "USD",
+          "scale": "1000000",
+          "currency": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "basis": "consolidated",
+          "table": "Consolidated statements of operations",
+          "row": "Revenue",
+          "header_path": [
+            "Three months ended June 30",
+            "2025"
+          ],
+          "footnotes": []
+        },
+        "prior": {
+          "cell_id": "cell-df8cfd106151644d0229887e",
+          "amount": "18000000",
+          "unit": "USD",
+          "scale": "1000000",
+          "currency": "USD",
+          "period_start": "2024-04-01",
+          "period_end": "2024-06-30",
+          "basis": "consolidated",
+          "table": "Consolidated statements of operations",
+          "row": "Revenue",
+          "header_path": [
+            "Three months ended June 30",
+            "2024"
+          ],
+          "footnotes": []
+        },
+        "percent_change": "33.33"
+      }
+    ]
+  },
+  {
+    "actor": "outsider",
+    "issuer": "cedar",
+    "status": "answered",
+    "computations": [
+      {
+        "current": {
+          "cell_id": "cell-7fc7af80ae99307ff8b65a54",
+          "amount": "36000000",
+          "unit": "USD",
+          "scale": "1000000",
+          "currency": "USD",
+          "period_start": "2025-04-01",
+          "period_end": "2025-06-30",
+          "basis": "consolidated",
+          "table": "Consolidated statements of operations",
+          "row": "Revenue",
+          "header_path": [
+            "Three months ended June 30",
+            "2025"
+          ],
+          "footnotes": []
+        },
+        "prior": {
+          "cell_id": "cell-0738cd899bba735f5ff53027",
+          "amount": "27000000",
+          "unit": "USD",
+          "scale": "1000000",
+          "currency": "USD",
+          "period_start": "2024-04-01",
+          "period_end": "2024-06-30",
+          "basis": "consolidated",
+          "table": "Consolidated statements of operations",
+          "row": "Revenue",
+          "header_path": [
+            "Three months ended June 30",
+            "2024"
+          ],
+          "footnotes": []
+        },
+        "percent_change": "33.33"
+      }
+    ]
+  }
+]

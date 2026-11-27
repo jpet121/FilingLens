@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="2.791" timestamp="2026-11-27T11:57:27.865747-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_semantic_search" name="test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer" time="2.607"><failure message="AssertionError: assert 'abstained' == 'answered'&#10;  &#10;  - answered&#10;  + abstained">desk = (&lt;starlette.testclient.TestClient object at 0x00000259663FC6E0&gt;, &lt;generated local test credentials&gt;)
+
+    def test_conversational_guidance_paraphrase_returns_the_supported_qualified_answer(desk):
+        client,credentials=desk
+        sign_in(client,credentials)
+        response=client.post('/api/v1/queries',headers={'Idempotency-Key':'semantic-guidance'},json={
+            'question':'where are sales expected to land this year?',
+            'issuer_ids':['alder'],'as_of_utc':'2026-06-01T09:40:00Z',
+            'display_timezone':'UTC','source_types':['8-K']})
+        assert response.status_code==200,response.text
+        result=response.json()
+&gt;       assert result['status']=='answered'
+E       AssertionError: assert 'abstained' == 'answered'
+E         
+E         - answered
+E         + abstained
+
+tests\test_semantic_search.py:15: AssertionError</failure></testcase></testsuite></testsuites>
