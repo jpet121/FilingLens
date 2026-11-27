@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="7" time="19.445" timestamp="2026-11-27T17:28:44.042663-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[None]" time="2.829"><failure message="assert 422 == 302&#10; +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 422 == 302
+E    +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[nonce]" time="2.607"><failure message="assert 422 == 302&#10; +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 422 == 302
+E    +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[issuer]" time="2.789"><failure message="assert 422 == 302&#10; +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 422 == 302
+E    +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[audience]" time="2.599"><failure message="assert 422 == 302&#10; +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 422 == 302
+E    +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[expired]" time="2.798"><failure message="assert 422 == 302&#10; +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 422 == 302
+E    +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[signature]" time="2.907"><failure message="assert 422 == 302&#10; +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 422 == 302
+E    +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[unknown_subject]" time="2.563"><failure message="assert 422 == 302&#10; +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 422 == 302
+E    +  where 422 = &lt;Response [422 Unprocessable Content]&gt;.status_code</failure></testcase></testsuite></testsuites>

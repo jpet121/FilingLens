@@ -62,6 +62,11 @@ def main():
         "--archive", choices=["full", "reduced", "before-correction"], default="full"
     )
     args = parser.parse_args()
+    from .deployment import Deployment
+    if Deployment.environment().production and args.command in {
+        "init", "seed-demo", "prepare-demo", "demo-preflight", "load-fixture", "replay", "enqueue", "work"
+    }:
+        raise Failure(403, "DEMO_COMMAND_DISABLED")
     config = Config.environment()
     store = Store(config)
     if args.command == "index-search":

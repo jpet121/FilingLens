@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="7" skipped="0" tests="7" time="18.322" timestamp="2026-11-27T17:29:21.316878-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[None]" time="2.931"><failure message="assert 503 == 302&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 503 == 302
+E    +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[nonce]" time="2.488"><failure message="assert 503 == 302&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 503 == 302
+E    +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[issuer]" time="2.554"><failure message="assert 503 == 302&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 503 == 302
+E    +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[audience]" time="2.515"><failure message="assert 503 == 302&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 503 == 302
+E    +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[expired]" time="2.546"><failure message="assert 503 == 302&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 503 == 302
+E    +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[signature]" time="2.514"><failure message="assert 503 == 302&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 503 == 302
+E    +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code</failure></testcase><testcase classname="tests.test_deployment" name="test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state[unknown_subject]" time="2.505"><failure message="assert 503 == 302&#10; +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code">tests\test_deployment.py:171: in test_oidc_validates_tokens_maps_only_configured_subjects_and_consumes_state
+    assert begin.status_code == 302
+E   assert 503 == 302
+E    +  where 503 = &lt;Response [503 Service Unavailable]&gt;.status_code</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="1" time="3.675" timestamp="2026-11-27T17:38:23.994417-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_deployment" name="test_explicit_default_https_port_accepts_normalized_browser_authority" time="3.383"><failure message="AssertionError: assert 400 == 200&#10; +  where 400 = &lt;Response [400 Bad Request]&gt;.status_code&#10; +    where &lt;Response [400 Bad Request]&gt; = get('/health/live')&#10; +      where get = &lt;starlette.testclient.TestClient object at 0x000001D3B43F7CB0&gt;.get">tests\test_deployment.py:95: in test_explicit_default_https_port_accepts_normalized_browser_authority
+    assert client.get("/health/live").status_code == 200
+E   AssertionError: assert 400 == 200
+E    +  where 400 = &lt;Response [400 Bad Request]&gt;.status_code
+E    +    where &lt;Response [400 Bad Request]&gt; = get('/health/live')
+E    +      where get = &lt;starlette.testclient.TestClient object at 0x000001D3B43F7CB0&gt;.get</failure></testcase></testsuite></testsuites>

@@ -1,0 +1,88 @@
+name: filinglens
+
+x-runtime: &runtime
+  build:
+    context: ..
+  image: filinglens:local
+  user: '10001:10001'
+  read_only: true
+  cap_drop: [ALL]
+  security_opt: [no-new-privileges:true]
+  environment: &environment
+    FILINGLENS_PUBLIC_URL: ${FILINGLENS_PUBLIC_URL:?Set the public HTTPS origin}
+    FILINGLENS_DSN_FILE: /run/secrets/database_dsn
+    FILINGLENS_TLS_CERT_FILE: /run/secrets/app_cert
+    FILINGLENS_TLS_KEY_FILE: /run/secrets/app_key
+    FILINGLENS_APP_CA_FILE: /run/secrets/app_ca
+    FILINGLENS_AUTH: ${FILINGLENS_AUTH:-local}
+    FILINGLENS_OIDC_ISSUER: ${FILINGLENS_OIDC_ISSUER:-}
+    FILINGLENS_OIDC_CLIENT_ID: ${FILINGLENS_OIDC_CLIENT_ID:-}
+    FILINGLENS_OIDC_CLIENT_SECRET_FILE: /run/secrets/oidc_client_secret
+    FILINGLENS_SESSION_KEY_FILE: /run/secrets/session_key
+  secrets: &secrets
+    - database_dsn
+    - database_ca
+    - app_cert
+    - app_key
+    - app_ca
+    - oidc_client_secret
+    - session_key
+
+services:
+  storage-init:
+    build:
+      context: ..
+    image: filinglens:local
+    profiles: [setup]
+    user: '0:0'
+    network_mode: none
+    read_only: true
+    cap_drop: [ALL]
+    cap_add: [CHOWN, DAC_OVERRIDE, FOWNER]
+    security_opt: [no-new-privileges:true]
+    volumes:
+      - runtime:/var/lib/filinglens
+    entrypoint: [python, -c]
+    command: ["import os; os.chown('/var/lib/filinglens',10001,10001); os.chmod('/var/lib/filinglens',0o700)"]
+
+  app:
+    <<: *runtime
+    init: true
+    restart: unless-stopped
+    pids_limit: 256
+    mem_limit: 2g
+    cpus: 2
+    stop_grace_period: 40s
+    tmpfs:
+      - /tmp:rw,noexec,nosuid,size=64m
+    ports:
+      - '${FILINGLENS_BIND_ADDRESS:-127.0.0.1}:${FILINGLENS_HOST_PORT:-8443}:8443'
+    volumes:
+      - runtime:/var/lib/filinglens
+
+  bootstrap:
+    <<: *runtime
+    profiles: [setup]
+    entrypoint: [python, -m, filinglens.deploy]
+    volumes:
+      - runtime:/var/lib/filinglens
+      - ${FILINGLENS_OPERATOR_CONFIG:-./private/operator}:/configuration:ro
+
+volumes:
+  runtime:
+
+secrets:
+  database_dsn:
+    file: ${FILINGLENS_SECRETS_DIR:-./private}/database_dsn
+  database_ca:
+    file: ${FILINGLENS_SECRETS_DIR:-./private}/database-ca.crt
+  app_cert:
+    file: ${FILINGLENS_SECRETS_DIR:-./private}/app.crt
+  app_key:
+    file: ${FILINGLENS_SECRETS_DIR:-./private}/app.key
+  app_ca:
+    file: ${FILINGLENS_SECRETS_DIR:-./private}/app-ca.crt
+  oidc_client_secret:
+    file: ${FILINGLENS_SECRETS_DIR:-./private}/oidc-client-secret
+  session_key:
+    file: ${FILINGLENS_SECRETS_DIR:-./private}/session-key

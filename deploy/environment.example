@@ -1,0 +1,10 @@
+# These are public configuration examples, not usable secrets.
+FILINGLENS_PUBLIC_URL=https://research.example.com:8443
+FILINGLENS_BIND_ADDRESS=127.0.0.1
+FILINGLENS_HOST_PORT=8443
+FILINGLENS_AUTH=local
+FILINGLENS_SECRETS_DIR=./private
+FILINGLENS_OPERATOR_CONFIG=./private/operator
+# For OIDC, set FILINGLENS_AUTH=oidc and configure the mounted secret files.
+FILINGLENS_OIDC_ISSUER=
+FILINGLENS_OIDC_CLIENT_ID=

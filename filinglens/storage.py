@@ -38,11 +38,15 @@ class Config:
         schema = os.environ.get("FILINGLENS_SCHEMA", "filinglens")
         if not re.fullmatch(r"[a-z][a-z0-9_]{0,62}", schema):
             raise ValueError("Invalid schema")
+        dsn = os.environ.get("FILINGLENS_DSN")
+        if os.environ.get("FILINGLENS_DSN_FILE"):
+            if dsn:
+                raise ValueError("Configure one database secret source")
+            dsn = Path(os.environ["FILINGLENS_DSN_FILE"]).read_text().strip()
         return cls(
             Path(os.environ.get("FILINGLENS_HOME", ".runtime")),
-            os.environ.get(
-                "FILINGLENS_DSN",
-                "host=127.0.0.1 port=55432 dbname=filinglens user=filinglens sslmode=require",
+            dsn or (
+                "host=127.0.0.1 port=55432 dbname=filinglens user=filinglens sslmode=require"
             ),
             schema,
         )
@@ -176,18 +180,19 @@ class Transaction:
         )
 
 
-def password_record(password):
+def password_record(password, iterations=200000):
     salt = secrets.token_hex(16)
     return {
         "salt": salt,
+        "iterations": iterations,
         "hash": hashlib.pbkdf2_hmac(
-            "sha256", password.encode(), bytes.fromhex(salt), 200000
+            "sha256", password.encode(), bytes.fromhex(salt), iterations
         ).hex(),
     }
 
 
 def check_password(password, record):
     actual = hashlib.pbkdf2_hmac(
-        "sha256", password.encode(), bytes.fromhex(record["salt"]), 200000
+        "sha256", password.encode(), bytes.fromhex(record["salt"]), record.get("iterations", 200000)
     ).hex()
     return secrets.compare_digest(actual, record["hash"])

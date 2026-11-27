@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?><testsuites name="pytest tests"><testsuite name="pytest" errors="0" failures="1" skipped="0" tests="2" time="12.366" timestamp="2026-11-27T17:32:58.579764-06:00" hostname="DESKTOP-2TCUM14"><testcase classname="tests.test_deployment" name="test_recovery_preserves_new_accounts_and_invalidates_old_sessions" time="6.489"><failure message="AssertionError: assert 200 == 401&#10; +  where 200 = &lt;Response [200 OK]&gt;.status_code&#10; +    where &lt;Response [200 OK]&gt; = get('/api/v1/session')&#10; +      where get = &lt;starlette.testclient.TestClient object at 0x0000011EFA0B78C0&gt;.get">tests\test_deployment.py:159: in test_recovery_preserves_new_accounts_and_invalidates_old_sessions
+    assert client.get("/api/v1/session").status_code == 401
+E   AssertionError: assert 200 == 401
+E    +  where 200 = &lt;Response [200 OK]&gt;.status_code
+E    +    where &lt;Response [200 OK]&gt; = get('/api/v1/session')
+E    +      where get = &lt;starlette.testclient.TestClient object at 0x0000011EFA0B78C0&gt;.get</failure></testcase><testcase classname="tests.test_deployment" name="test_operator_intake_requires_explicit_policy_and_readiness_tracks_recovery" time="5.570" /></testsuite></testsuites>

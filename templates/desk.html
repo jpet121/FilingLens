@@ -11,12 +11,17 @@
   <section class="surface signin-card" aria-labelledby="signin-heading">
     <p class="eyebrow">Welcome back</p>
     <h1 id="signin-heading">Sign in to the research desk</h1>
+    {% if auth_oidc %}
+    <p class="subtle">Use your organization's configured sign-in service.</p>
+    <a class="button" href="/auth/login">Sign in with your organization</a>
+    {% else %}
     <p class="subtle">Use your local FilingLens account.</p>
     <form id="login-form">
       <label for="username">Username</label><input id="username" name="username" autocomplete="username" required />
       <label for="password">Password</label><input id="password" name="password" type="password" autocomplete="current-password" required />
       <button>Sign in</button>
     </form>
+    {% endif %}
     <p class="signin-footnote">Your account determines the issuers and workspace views available to you.</p>
   </section>
 </div>

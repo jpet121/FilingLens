@@ -17,7 +17,7 @@
       </a>
       <div class="header-tools">
         <p id="identity">{% if actor %}<span class="identity-name">{{ actor.id }}</span><span class="role-badge">{{ actor.role|title }}</span>{% else %}<span class="identity-name">Your research workspace</span>{% endif %}</p>
-        <div class="mode">Local experimental workspace · Fictional filing/news examples · Replayed synthesis</div>
+        <div class="mode">{% if production %}Operator-managed workspace · Source rights and deployment checks apply{% else %}Local experimental workspace · Fictional filing/news examples · Replayed synthesis{% endif %}</div>
       </div>
     </header>
     {% if actor %}
@@ -37,7 +37,7 @@
       {% if actor.role == 'supervisor' %}<button id="review-queue">Review queue</button>{% endif %}
       {% if actor.role in ['operator','compliance','owner'] %}<button id="operations">Operations</button>{% endif %}
       {% if actor.role in ['compliance','owner'] %}<button id="evaluations">Evaluation evidence</button><button id="audit">Audit</button>{% endif %}
-      <a href="/ui/demo-guide">Demo guide</a>
+      {% if not production %}<a href="/ui/demo-guide">Demo guide</a>{% endif %}
       <button id="logout" disabled>Sign out</button>
       {% endif %}
       <p class="nav-note">A clear answer.<br>A traceable source.</p>

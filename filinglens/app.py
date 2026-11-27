@@ -11,7 +11,8 @@ from fastapi.staticfiles import StaticFiles
 from fastapi.templating import Jinja2Templates
 from pydantic import BaseModel, ConfigDict, Field
 
-from .storage import Config, Store, check_password, now, sha
+from .storage import Config, Store, check_password, password_record, now, sha
+from .authentication import login_limit, issue_session, session_cookie, identity_binding
 from .contracts import (
     QueryRequest,
     SaveBrief,
@@ -46,10 +47,17 @@ class Login(BaseModel):
 
 
 def create_app() -> FastAPI:
+    from .deployment import Deployment, HttpControls, readiness
+    deployment = Deployment.environment()
     store = Store(Config.environment())
+    deployment.validate_runtime(store)
+    dummy_password = password_record(secrets.token_urlsafe(32), iterations=600000)
     app = FastAPI(
         title="FilingLens",
-        version="0.1.0",
+        version="0.2.0",
+        docs_url=None if deployment.production else "/docs",
+        redoc_url=None if deployment.production else "/redoc",
+        openapi_url=None if deployment.production else "/openapi.json",
         lifespan=worker_lifespan(store),
         responses={
             code: {"model": Error}
@@ -59,6 +67,8 @@ def create_app() -> FastAPI:
     app.openapi_version = "3.1.2"
     root = Path(__file__).resolve().parent.parent
     templates = Jinja2Templates(directory=str(root / "templates"))
+    templates.env.globals["production"] = deployment.production
+    templates.env.globals["auth_oidc"] = deployment.auth_method == "oidc"
     templates.env.filters["local_time"] = (
         lambda value, zone: instant(value).astimezone(ZoneInfo(zone)).isoformat()
     )
@@ -179,9 +189,9 @@ def create_app() -> FastAPI:
             session = tx.get("session", sha(token))
             if session and session["expires"] > now():
                 actor = tx.get("user", session["actor_id"])
-                if actor and actor["active"]:
+                if actor and actor["active"] and (not deployment.production or session.get("identity_binding") == identity_binding(actor)):
                     return (
-                        {k: v for k, v in actor.items() if k != "password"},
+                        {k: v for k, v in actor.items() if k not in {"password", "oidc_subject", "oidc_issuer"}},
                         session["csrf"],
                     )
         return None
@@ -190,7 +200,7 @@ def create_app() -> FastAPI:
     async def authentication(request: Request, call_next):
         request.state.actor = None
         token = request.cookies.get("filinglens_session")
-        if token:
+        if token and request.url.path not in {"/health/live", "/health/ready"}:
             current = await run_in_threadpool(load_session, token)
             if current:
                 request.state.actor, request.state.csrf = current
@@ -225,7 +235,7 @@ def create_app() -> FastAPI:
     @app.get("/ui/research")
     def research_page(request: Request):
         issuers = []
-        default_cutoff = "2026-06-01T09:40:00Z"
+        default_cutoff = now() if deployment.production else "2026-06-01T09:40:00Z"
         if request.state.actor and request.state.actor["role"] in [
             "analyst",
             "supervisor",
@@ -255,6 +265,8 @@ def create_app() -> FastAPI:
     @app.get("/api/v1/demo/status", response_model=DemoInfo)
     @app.get("/ui/demo-guide", include_in_schema=False)
     def demonstration_guide(request: Request):
+        if deployment.production:
+            raise HTTPException(status_code=404)
         with store.transaction() as tx:
             info = demo_info(tx, request.state.actor["id"])
             if request.url.path.startswith("/ui/"):
@@ -289,42 +301,32 @@ def create_app() -> FastAPI:
 
     @app.post("/api/v1/session", response_model=wire.Session)
     def login(body: Login, request: Request):
+        if deployment.auth_method == "oidc":
+            return error(403, "FEDERATED_SIGN_IN_REQUIRED")
         origin = request.headers.get("origin")
         if origin and origin != str(request.base_url).rstrip("/"):
             return error(403, "FORBIDDEN")
         with store.transaction() as tx:
+            peer = request.client.host if request.client else "unknown"
+            retry = login_limit(tx, body.username, peer) if deployment.production else 0
+            if retry:
+                response = error(429, "SIGN_IN_LIMIT")
+                response.headers["Retry-After"] = str(retry)
+                return response
             actor = tx.get("user", body.username)
+            valid = check_password(body.password, actor["password"] if actor else dummy_password)
             if (
                 not actor
                 or not actor["active"]
-                or not check_password(body.password, actor["password"])
+                or not valid
             ):
+                if deployment.production:
+                    login_limit(tx, body.username, peer, failed=True)
                 tx.audit("anonymous", "login", "denied")
                 return error()
-            token, csrf = secrets.token_urlsafe(32), secrets.token_urlsafe(32)
-            tx.put(
-                "session",
-                sha(token),
-                {
-                    "actor_id": actor["id"],
-                    "csrf": csrf,
-                    "expires": (datetime.now(timezone.utc) + timedelta(hours=8))
-                    .isoformat()
-                    .replace("+00:00", "Z"),
-                },
-            )
-            tx.audit(actor["id"], "login")
-            safe = {k: v for k, v in actor.items() if k != "password"}
+            token, csrf, safe = issue_session(tx, actor)
         response = JSONResponse({"actor": safe, "csrf_token": csrf})
-        response.set_cookie(
-            "filinglens_session",
-            token,
-            secure=True,
-            httponly=True,
-            samesite="strict",
-            max_age=28800,
-        )
-        return response
+        return session_cookie(response, token)
 
     @app.get("/api/v1/session", response_model=wire.Session)
     def session(request: Request):
@@ -861,4 +863,16 @@ def create_app() -> FastAPI:
                 status_code=202,
             )
 
+    @app.get("/health/live", include_in_schema=False)
+    def liveness():
+        return {"status": "alive"}
+
+    @app.get("/health/ready", include_in_schema=False)
+    def ready():
+        available = readiness(store)
+        return JSONResponse({"status": "ready" if available else "not_ready"}, status_code=200 if available else 503)
+
+    from .oidc import install
+    install(app, store, deployment)
+    app.add_middleware(HttpControls, deployment=deployment)
     return app

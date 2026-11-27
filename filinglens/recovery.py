@@ -51,6 +51,8 @@ def replay_controls(tx):
             tx.put("attempt", event["attempt"]["attempt_id"], event["attempt"])
         elif event["kind"] == "account":
             actor = tx.get("user", event["actor_id"])
+            if not actor and event.get("create"):
+                actor = dict(event["changes"])
             if actor:
                 actor.update(event["changes"])
                 tx.put("user", actor["id"], actor)
@@ -135,6 +137,10 @@ def restore(store, path, actor_id):
                 snapshot["search"],
             )
         tx.put("control", "recovery", {"state": "replaying_controls"})
+        from .deployment import Deployment
+        if Deployment.environment().production:
+            # Restoring a snapshot must not revive signed-out sessions or consumed OIDC callbacks.
+            tx.connection.execute("DELETE FROM records WHERE kind IN ('session','oidc_state')")
         from .research import catalog_source
 
         for source in tx.list("source"):

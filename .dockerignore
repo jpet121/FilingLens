@@ -1,0 +1,12 @@
+**
+!requirements-lock.txt
+!filinglens/
+!filinglens/*.py
+!static/
+!static/*
+!templates/
+!templates/*
+!scripts/
+!scripts/model_setup.py
+!LICENSE
+!THIRD_PARTY_NOTICES.md

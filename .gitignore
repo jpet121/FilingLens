@@ -19,3 +19,6 @@ pgdata/
 browser-profiles/
 *.onnx
 *.bundle
+/deploy/private/
+/deploy/.env
+*.password
