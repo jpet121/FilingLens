@@ -41,3 +41,8 @@ Reuse this ticket under the latest user authorization. Ordered behavior and addi
 ## Verified semantic-search completion
 
 Follow-up engineering and local verification are complete. Exact requirements, unchanged AC IDs, named public tests and receipts: `evidence/semantic-search/traceability.json`; final results/remaining operating limits: `docs/semantic-search-completion.md`. This does not promote original acceptance checkboxes or release gates.
+
+
+## Configurable deployment engineering
+
+The operator-owned deployment continuation is implemented and verified. See `docs/deployment-completion.md` and `evidence/deployment/traceability.json`. Original AC statements/statuses remain unchanged. Operator-specific data, rights, identity, manual/human and operating acceptance remain distinct. Deferred exports, alerts, watchlists, transcripts and paid inference remain excluded.

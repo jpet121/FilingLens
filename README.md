@@ -82,12 +82,15 @@ Supervisors review submitted revisions. Operational accounts have separate contr
 
 ## Verification and status
 
-The accepted local build passed **151 regression tests** with real PostgreSQL.
+The complete **170-case regression** passed with real PostgreSQL.
+A later **21-case deployment suite** also passed, covering **172 distinct cases** across the two overlapping batches.
 Chrome and Edge passed **36 exact demo journeys**, including **150 positive answers**.
 Separate visual, search and guide suites each passed **22 journeys** across all eleven accounts.
 Native keyboard, zoom, review and targeted recovery checks also passed.
 
-These are retained local results from November 27, 2026.
+These results were observed on November 27, 2026.
+The Linux Compose workflow also passed seven deployment/recovery checks.
+[The deployment ledger](docs/deployment-completion.md) retains repaired findings and earlier failures.
 [Verification](VERIFICATION.md) links the receipts, repaired findings and reproduction commands.
 GitHub checks report their own results. A workflow badge does not replace the local browser evidence.
 

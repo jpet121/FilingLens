@@ -1,0 +1,106 @@
+{
+  "scope": "Reusable self-hosted deployment engineering; each operator chooses and validates its instance",
+  "version": "0.2.0",
+  "date": "2026-11-27",
+  "application_artifact_hash_windows": "sha256:7e6f244c5e00a97a148993714622ddc709c03b2faee355681194b1fd54952bf2",
+  "full_regression": {
+    "path": "full-suite.xml",
+    "tests": 170,
+    "failures": 0,
+    "errors": 0
+  },
+  "supplemental_current_profile": {
+    "path": "profile-final-utf8.xml",
+    "tests": 21,
+    "failures": 0,
+    "errors": 0
+  },
+  "distinct_automated_cases": 172,
+  "overlap": 19,
+  "case_count_note": "One 170-case batch and a later 21-case profile batch cover 172 distinct cases; not a single 172-case run.",
+  "exact_demo": {
+    "journeys": 36,
+    "positive_answers": 150,
+    "additional_reset_guards": 30
+  },
+  "visual_accounts": 22,
+  "semantic_accounts": 22,
+  "real_https_oidc_browser_cases": 12,
+  "native_keyboard_zoom_cases": 4,
+  "source_order_cases": 2,
+  "stale_access_cases": 2,
+  "native_limit": "Earlier 3/4 runs retained. Their exact focus-failure cause is unconfirmed. Final named-Alder native batch passed 4/4; isolated Alpine diagnostic passed 18/18.",
+  "exact_recorder_note": "The raw started_from_commit field is the historical rehearsal reference, not an attestation of the executed deployment source. The recorder now labels that field correctly.",
+  "hosted_compose": {
+    "scope": "Disposable Linux Compose/TLS/PostgreSQL fixture verification, not operator acceptance",
+    "checks": [
+      "clean operator bootstrap",
+      "source intake denied before explicit rights",
+      "real HTTPS, private authority and certificate-verified liveness",
+      "explicit rights, readiness, authenticated source-grounded answer and sign-out",
+      "deployment backup/restore CLI preserves post-backup account removal and invalidates sessions",
+      "restart preserves sources and does not revive signed-out session",
+      "application runs as UID 10001"
+    ],
+    "passed": 7,
+    "failed": 0,
+    "workflow": "https://github.com/jpet121/FilingLens/actions/runs/46088845890",
+    "commit": "1502168dece1a70b3f65a2e0fff1faca50e11c0b",
+    "conclusion": "success"
+  },
+  "hosted_workflows": [
+    {
+      "name": "Source checks",
+      "url": "https://github.com/jpet121/FilingLens/actions/runs/46088845881",
+      "conclusion": "success"
+    },
+    {
+      "name": "Deployment checks",
+      "url": "https://github.com/jpet121/FilingLens/actions/runs/46088845890",
+      "conclusion": "success"
+    }
+  ],
+  "served_assets": [
+    {
+      "path": "static/desk.js",
+      "sha256": "b9098a997827512faaa189a7ed0f60259b6c57242ca228cb29f30ec0813281e1",
+      "served_bytes_match": true
+    },
+    {
+      "path": "static/desk.css",
+      "sha256": "40654f9da85eea294da998438578c40692864dd157ebd9f0fb8934d0627e7681",
+      "served_bytes_match": true
+    },
+    {
+      "path": "static/demo-guide.js",
+      "sha256": "30a1efce4812ba79105b5911bb5f7d5d14b44afeceaa9471104302794bc1a8db",
+      "served_bytes_match": true
+    }
+  ],
+  "dependencies": {
+    "packages": 69,
+    "reported_advisories": 0,
+    "unverified": 0,
+    "yanked": 0,
+    "scope": "Public PyPI release metadata only"
+  },
+  "frozen_artifacts_unchanged": 7,
+  "original_inputs_unchanged": 5,
+  "typecheck": "34 application files passed",
+  "javascript_syntax": "both files passed",
+  "review": {
+    "standards_remaining": 0,
+    "spec_remaining": 0,
+    "path": "../../docs/deployment-review.md"
+  },
+  "editorial": {
+    "checklist_passed": 18,
+    "checklist_total": 20,
+    "percent": 90,
+    "full_standard_compliance": "unverified"
+  },
+  "readiness": "Deployment profile verified within stated engineering scope. Operator-specific go-live acceptance is required.",
+  "live_provider_or_firm_approval_claimed": false,
+  "external_application_deployed": false,
+  "license": "MIT for original project software/documentation; third-party and source-content terms remain separate"
+}

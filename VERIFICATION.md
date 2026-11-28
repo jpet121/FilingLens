@@ -1,6 +1,38 @@
 # Verification
 
-## Accepted local build
+## Current deployment engineering
+
+The complete regression passed **170/170**. The later current profile suite passed **21/21**.
+Those batches overlap in nineteen cases and cover **172 distinct automated cases**.
+This is not a single 172-case batch.
+
+The exact recording script passed **36/36 journeys** with **150 positive answers**.
+Visual and semantic account suites each passed **22/22**.
+Real HTTPS OIDC protocol fixtures passed **12/12** Chrome/Edge role journeys.
+The final controlled native keyboard/zoom suite passed **4/4**.
+Delayed source-order and stale-access checks each passed **2/2**.
+The hosted Linux Compose check passed **7/7**, including backup, restore and post-backup account removal.
+
+Read [the deployment completion ledger](docs/deployment-completion.md) for current scope and retained failures.
+[Machine results](evidence/deployment/verification.json) distinguish current results from the earlier design evidence below.
+The deployment profile and its own administrative commands are in [DEPLOYMENT.md](DEPLOYMENT.md).
+
+To reproduce the new profile cases after local database setup:
+
+```powershell
+python scripts/dev.py test tests/test_deployment.py
+python scripts/audit_dependencies.py --output evidence/deployment/dependencies-new.json
+```
+
+The demo test driver explicitly disables its scheduled worker.
+Clock-controlled source tests must use that configuration.
+The dependency check reports public release advisories, not a security certification.
+
+The production image and Compose check run in the repository's Deployment checks workflow.
+The operator bootstrap, direct TLS, policy denial, real answer, restart and recovery use actual containers and PostgreSQL.
+The OIDC browser fixture represents a protocol test provider, not a real tenant approval.
+
+## Retained design-build evidence
 
 The following results were observed on Windows on November 27, 2026.
 They test the fictional local corpus, not a live provider or firm deployment.
@@ -60,7 +92,7 @@ The [semantic completion ledger](docs/semantic-search-completion.md) preserves b
 
 ## GitHub checks
 
-The repository workflow checks frozen identities, source syntax and public documentation without private credentials.
+The Source checks workflow checks frozen identities, source syntax and public documentation without private credentials.
 Its result is separate from the retained full regression and browser evidence above.
 It does not run the application, certify its security or close acceptance gates.
 The [Actions page](https://github.com/jpet121/FilingLens/actions) shows actual hosted results.

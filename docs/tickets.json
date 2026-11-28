@@ -71,6 +71,12 @@
       "status": "implemented_and_locally_verified",
       "evidence": "evidence/semantic-search/traceability.json",
       "acceptance": "original acceptance/deferred obligations unchanged; operating limits recorded"
+    },
+    "deployment_followup": {
+      "plan": "docs/deployment-plan.md",
+      "status": "engineering_verified",
+      "evidence": "evidence/deployment/traceability.json",
+      "acceptance": "Original criteria and operator-specific obligations unchanged"
     }
   },
   {
@@ -358,7 +364,13 @@
     ],
     "remaining_obligations": [
       "Original acceptance scenarios remain unmodified; see requirement-specific limits."
-    ]
+    ],
+    "deployment_followup": {
+      "plan": "docs/deployment-plan.md",
+      "status": "engineering_verified",
+      "evidence": "evidence/deployment/traceability.json",
+      "acceptance": "Original criteria and operator-specific obligations unchanged"
+    }
   },
   {
     "id": "T08",
@@ -415,6 +427,12 @@
       "status": "implemented_and_locally_verified",
       "evidence": "evidence/semantic-search/traceability.json",
       "acceptance": "original acceptance/deferred obligations unchanged; operating limits recorded"
+    },
+    "deployment_followup": {
+      "plan": "docs/deployment-plan.md",
+      "status": "engineering_verified",
+      "evidence": "evidence/deployment/traceability.json",
+      "acceptance": "Original criteria and operator-specific obligations unchanged"
     }
   },
   {
@@ -463,7 +481,13 @@
       "No live feed, model, embedding endpoint, firm identity integration, firm-host encryption certification, staffed availability or real-provider cost observation is claimed.",
       "Manual screen-reader tasks, full WCAG 2.2 AA conformance, human semantic grading and independent application acceptance remain unverified.",
       "Observed EV-06/EV-07 broker exercises, formal historical receipt gates and Owner acceptance remain held; fixture scoring does not close them."
-    ]
+    ],
+    "deployment_followup": {
+      "plan": "docs/deployment-plan.md",
+      "status": "engineering_verified",
+      "evidence": "evidence/deployment/traceability.json",
+      "acceptance": "Original criteria and operator-specific obligations unchanged"
+    }
   },
   {
     "id": "T10",
@@ -522,6 +546,12 @@
       "status": "implemented_and_locally_verified",
       "evidence": "evidence/semantic-search/traceability.json",
       "acceptance": "original acceptance/deferred obligations unchanged; operating limits recorded"
+    },
+    "deployment_followup": {
+      "plan": "docs/deployment-plan.md",
+      "status": "engineering_verified",
+      "evidence": "evidence/deployment/traceability.json",
+      "acceptance": "Original criteria and operator-specific obligations unchanged"
     }
   },
   {
@@ -676,6 +706,12 @@
       "status": "implemented_and_locally_verified",
       "evidence": "evidence/semantic-search/traceability.json",
       "acceptance": "original acceptance/deferred obligations unchanged; operating limits recorded"
+    },
+    "deployment_followup": {
+      "plan": "docs/deployment-plan.md",
+      "status": "engineering_verified",
+      "evidence": "evidence/deployment/traceability.json",
+      "acceptance": "Original criteria and operator-specific obligations unchanged"
     }
   }
 ]

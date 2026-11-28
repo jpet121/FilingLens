@@ -1,0 +1,17 @@
+{
+  "scope": "Disposable Linux Compose/TLS/PostgreSQL fixture verification, not operator acceptance",
+  "checks": [
+    "clean operator bootstrap",
+    "source intake denied before explicit rights",
+    "real HTTPS, private authority and certificate-verified liveness",
+    "explicit rights, readiness, authenticated source-grounded answer and sign-out",
+    "deployment backup/restore CLI preserves post-backup account removal and invalidates sessions",
+    "restart preserves sources and does not revive signed-out session",
+    "application runs as UID 10001"
+  ],
+  "passed": 7,
+  "failed": 0,
+  "workflow": "https://github.com/jpet121/FilingLens/actions/runs/46088845890",
+  "commit": "1502168dece1a70b3f65a2e0fff1faca50e11c0b",
+  "conclusion": "success"
+}

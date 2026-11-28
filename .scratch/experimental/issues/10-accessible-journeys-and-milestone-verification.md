@@ -51,3 +51,8 @@ Reused under the current user instruction; dependencies and original acceptance 
 ## Verified visual-design refresh
 
 The user-authorized charcoal/gold refresh is implemented and locally verified across all roles. Current evidence: 151 regression tests, 22 visual journeys, 36 exact-demo journeys/150 positive answers, 22 search and 22 guide/workflow journeys, four native keyboard/zoom/review runs, four geometry checks, two isolated operational gates, two stale-response cases and both four-case startup regressions. Standards 0 / Spec 0 remaining findings. See `docs/design-refresh-completion.md`, `docs/design-refresh-review.md` and `evidence/design-refresh/traceability.json`. Dependency edges, original AC statements/statuses and separate human/operating/application-acceptance/release gates remain unchanged.
+
+
+## Configurable deployment engineering
+
+The operator-owned deployment continuation is implemented and verified. See `docs/deployment-completion.md` and `evidence/deployment/traceability.json`. Original AC statements/statuses remain unchanged. Operator-specific data, rights, identity, manual/human and operating acceptance remain distinct. Deferred exports, alerts, watchlists, transcripts and paid inference remain excluded.

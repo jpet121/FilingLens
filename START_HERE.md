@@ -1,7 +1,8 @@
 # Start FilingLens locally
 
-This preview runs on your Windows computer. It uses fictional historical data.
+This demo runs on your Windows computer. It uses fictional historical data.
 No live provider or paid inference service is connected.
+Use [DEPLOYMENT.md](DEPLOYMENT.md) to configure your own operator instance.
 
 ## Prerequisites
 

@@ -1,0 +1,213 @@
+{
+  "scope": "Deployment addendum, not closure of each operator human/firm acceptance criterion",
+  "groups": [
+    {
+      "ticket": "T08",
+      "requirements": [
+        "REQ-001",
+        "REQ-020",
+        "REQ-025",
+        "REQ-028",
+        "REQ-034",
+        "REQ-035"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-020",
+        "AC-025",
+        "AC-028",
+        "AC-034",
+        "AC-035.1",
+        "AC-035.2",
+        "AC-035.3"
+      ],
+      "engineering_status": "implemented_and_verified",
+      "evidence": [
+        "profile-final-utf8.xml",
+        "hosted-compose.json"
+      ],
+      "operator_acceptance": "instance_specific_checks_required"
+    },
+    {
+      "ticket": "T01/T07",
+      "requirements": [
+        "REQ-001",
+        "REQ-004",
+        "REQ-007",
+        "REQ-016",
+        "REQ-020",
+        "REQ-025",
+        "REQ-027",
+        "REQ-028"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-004",
+        "AC-007",
+        "AC-016",
+        "AC-020",
+        "AC-025",
+        "AC-027",
+        "AC-028"
+      ],
+      "engineering_status": "implemented_and_verified",
+      "evidence": [
+        "profile-final-utf8.xml",
+        "oidc-browser.json",
+        "evidence-order-green.json"
+      ],
+      "operator_acceptance": "instance_specific_checks_required"
+    },
+    {
+      "ticket": "T09/T10",
+      "requirements": [
+        "REQ-024",
+        "REQ-025",
+        "REQ-026",
+        "REQ-027",
+        "REQ-028",
+        "REQ-033",
+        "REQ-034",
+        "REQ-035"
+      ],
+      "acceptance_ids": [
+        "AC-024.1",
+        "AC-024.2",
+        "AC-025",
+        "AC-026",
+        "AC-027",
+        "AC-028",
+        "AC-033.1",
+        "AC-033.2",
+        "AC-033.3",
+        "AC-034",
+        "AC-035.1",
+        "AC-035.2",
+        "AC-035.3"
+      ],
+      "engineering_status": "implemented_and_verified",
+      "evidence": [
+        "full-suite.xml",
+        "native-ordered/browser-results.json",
+        "exact-demo.json",
+        "visual.json",
+        "semantic/results.json",
+        "hosted-compose.json"
+      ],
+      "operator_acceptance": "instance_specific_checks_required"
+    },
+    {
+      "ticket": "T11",
+      "requirements": [
+        "REQ-001",
+        "REQ-002",
+        "REQ-003",
+        "REQ-004",
+        "REQ-005",
+        "REQ-006",
+        "REQ-007",
+        "REQ-008",
+        "REQ-009",
+        "REQ-010",
+        "REQ-011",
+        "REQ-012",
+        "REQ-013",
+        "REQ-014",
+        "REQ-015",
+        "REQ-016",
+        "REQ-017",
+        "REQ-018",
+        "REQ-019",
+        "REQ-020",
+        "REQ-021",
+        "REQ-022",
+        "REQ-023",
+        "REQ-024",
+        "REQ-025",
+        "REQ-026",
+        "REQ-027",
+        "REQ-028",
+        "REQ-029",
+        "REQ-030",
+        "REQ-031",
+        "REQ-032",
+        "REQ-033",
+        "REQ-034",
+        "REQ-035"
+      ],
+      "acceptance_ids": [
+        "AC-001",
+        "AC-002",
+        "AC-003",
+        "AC-004",
+        "AC-005.1",
+        "AC-005.2",
+        "AC-005.3",
+        "AC-006",
+        "AC-007",
+        "AC-008",
+        "AC-009",
+        "AC-010",
+        "AC-011",
+        "AC-012",
+        "AC-013",
+        "AC-014",
+        "AC-015",
+        "AC-016",
+        "AC-017",
+        "AC-018",
+        "AC-019",
+        "AC-020",
+        "AC-021",
+        "AC-022",
+        "AC-023",
+        "AC-024.1",
+        "AC-024.2",
+        "AC-025",
+        "AC-026",
+        "AC-027",
+        "AC-028",
+        "AC-029.1",
+        "AC-029.2",
+        "AC-029.3",
+        "AC-029.4",
+        "AC-029.5",
+        "AC-029.6",
+        "AC-030",
+        "AC-031",
+        "AC-032",
+        "AC-033.1",
+        "AC-033.2",
+        "AC-033.3",
+        "AC-034",
+        "AC-035.1",
+        "AC-035.2",
+        "AC-035.3"
+      ],
+      "engineering_status": "implemented_and_verified",
+      "evidence": [
+        "verification.json",
+        "dependencies.json"
+      ],
+      "operator_acceptance": "instance_specific_checks_required"
+    }
+  ],
+  "deferred": [
+    "Exports",
+    "Alerts",
+    "Watchlists",
+    "Transcripts",
+    "Additional forms",
+    "Paid inference",
+    "Investment advice"
+  ],
+  "operator_obligations": [
+    "Corpus authenticity and rights",
+    "Identity tenant and lifecycle",
+    "Manual accessibility",
+    "Representative operating targets",
+    "Independent evaluation and pilot evidence where applicable",
+    "Backup/key/ledger custody",
+    "Instance go-live approval"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "scope": "Bounded tracked-source scan against known local private values and high-confidence token/private-key patterns; not a universal secret-detection claim",
+  "files_scanned": 822,
+  "private_files_compared": 62,
+  "distinct_private_values_compared": 220,
+  "findings": [],
+  "git_history_published": false,
+  "runtime_and_model_weights_excluded": true
+}

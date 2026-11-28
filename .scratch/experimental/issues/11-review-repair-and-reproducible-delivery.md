@@ -103,3 +103,8 @@ Reuse T11 and its existing dependencies under the November 27, 2026 owner instru
 ## GitHub publication verification
 
 The accepted source snapshot is public at `jpet121/FilingLens`. Both hosted source-check jobs and a fresh-clone check passed. Publication review: Standards 0 / Spec 0 findings. The public documentation includes exact demo steps, screenshots, setup, evidence and keywords. The disclosed editorial checklist scored 18/20 (90%), without a full-standard certification claim. See `docs/github-publication-completion.md` and `evidence/publication/verification.json`. This source publication closes the authorized T11 delivery addendum, not the original firm application-acceptance or deferred gates.
+
+
+## Configurable deployment engineering
+
+The operator-owned deployment continuation is implemented and verified. See `docs/deployment-completion.md` and `evidence/deployment/traceability.json`. Original AC statements/statuses remain unchanged. Operator-specific data, rights, identity, manual/human and operating acceptance remain distinct. Deferred exports, alerts, watchlists, transcripts and paid inference remain excluded.

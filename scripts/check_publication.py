@@ -14,6 +14,7 @@ PUBLIC_DOCS = (
     "CONTRIBUTING.md", "THIRD_PARTY_NOTICES.md", "docs/editorial-review.md",
     "docs/github-publication-plan.md",
     "DEPLOYMENT.md", "docs/readiness.md",
+    "docs/deployment-completion.md", "docs/deployment-review.md",
 )
 
 
