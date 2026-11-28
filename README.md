@@ -2,6 +2,8 @@
 
 [Deploy your instance](DEPLOYMENT.md) · [Try the demo](START_HERE.md) · [Demo script](DEMO.txt) · [Verification](VERIFICATION.md) · [Known limits](docs/readiness.md)
 
+The market intelligence assistant lets users ask questions about financial news and regulatory filings in plain language. It gives accurate answers and cites its sources. Users can check the evidence and use it to inform their investment recommendations.
+
 ## Scenario
 
 An analyst wants to know where an issuer expects sales to land this year.
