@@ -1,6 +1,6 @@
 # FilingLens · Source-linked filing research
 
-[Start here](START_HERE.md) · [Demo script](DEMO.txt) · [Verification](VERIFICATION.md) · [Known limits](docs/readiness.md)
+[Deploy your instance](DEPLOYMENT.md) · [Try the demo](START_HERE.md) · [Demo script](DEMO.txt) · [Verification](VERIFICATION.md) · [Known limits](docs/readiness.md)
 
 ## Scenario
 
@@ -29,7 +29,19 @@ It also calculates supported revenue comparisons from identified source cells.
 Use the issuer, cutoff and source filters in [the demo script](DEMO.txt) for these examples.
 The examples use fictional historical data. They do not use live filings, live news or investment forecasts.
 
-## Start locally on Windows
+## Deploy on your own infrastructure
+
+Use [the deployment guide](DEPLOYMENT.md) to configure your database, accounts, source rights and HTTPS origin.
+The package includes a non-root container, private file secrets, health checks and optional OpenID Connect sign-in.
+No particular organization, hosting vendor or identity provider is required.
+The clean deployment profile creates no demo users or source documents.
+
+The existing strict intake contract supports your own permitted recorded captures and source adapters.
+Source rights remain explicit. A connector does not grant permission to retain or process content.
+The local MiniLM encoder does not transmit research questions or source text.
+Each operator verifies their own data, tenant, backups, host and acceptance evidence.
+
+## Try the demo on Windows
 
 You need Windows, Python 3.14 and Chrome or Edge.
 The first setup needs internet access to download the pinned dependencies and local model.
@@ -54,7 +66,7 @@ Local MiniLM embeddings support semantic search. JavaScript handles browser inte
 Questions and source text stay local during research.
 Read [the language decision](docs/language-decision.md) for the Python, Go and Rust comparison.
 
-The charcoal and gold workspace serves eleven separate demo accounts.
+The demo workspace serves eleven separate accounts. Operator deployments use their own account configuration.
 Research accounts see only their permitted issuers.
 Supervisors review submitted revisions. Operational accounts have separate controls and no research search boxes.
 
@@ -79,14 +91,16 @@ These are retained local results from November 27, 2026.
 [Verification](VERIFICATION.md) links the receipts, repaired findings and reproduction commands.
 GitHub checks report their own results. A workflow badge does not replace the local browser evidence.
 
-**Status: public source preview.** Local engineering and demo checks are complete.
-Firm application acceptance and production deployment remain held.
-Manual accessibility review, an approved corpus, independent evaluation and representative operating evidence are still required.
-No paid service, live provider, export, watchlist or alert is enabled.
+**Status: configurable self-hosted deployment, with operator go-live checks.**
+The demo remains available. The deployment profile supports clean accounts, strict transport settings and optional federated sign-in.
+The [readiness record](docs/readiness.md) separates engineering results from each operator's acceptance decision.
+Manual accessibility, corpus quality and representative operating evidence must match the intended use.
+No hosting purchase, live supplier contract, external inference service, export, watchlist or alert is bundled.
 
 ## Documentation and support
 
-- [Start here](START_HERE.md): setup, sign-in and shutdown.
+- [Deploy your instance](DEPLOYMENT.md): hosting, secrets, identity and source configuration.
+- [Try the demo](START_HERE.md): setup, sign-in and shutdown.
 - [Recording script](DEMO.txt): exact clicks, questions and expected results.
 - [Operator runbook](docs/runbook.md): testing, recovery and administration.
 - [Completion ledger](docs/completion-ledger.md): requirement and acceptance evidence.
@@ -95,9 +109,9 @@ No paid service, live provider, export, watchlist or alert is enabled.
 - [Language review](docs/editorial-review.md): ASD-STE100-informed scope and measured checklist.
 - [Third-party notices](THIRD_PARTY_NOTICES.md): bundled assets and downloaded dependencies.
 
-The project owner has not selected a general source license.
-Public access does not grant a project-wide reuse license. Third-party terms remain applicable.
+FilingLens is available under the [MIT license](LICENSE). You can use, adapt and redistribute the software under its terms.
+Third-party software and source-content rights remain separate.
 
 **Search keywords:** FilingLens, SEC filings, EDGAR, 8-K, 10-Q, 10-K, equity research,
 semantic search, query expansion, autocomplete, typo correction, local NLP, MiniLM,
-source citations, financial analysis, research briefs, PostgreSQL, Python, Windows, accessibility.
+source citations, financial analysis, research briefs, PostgreSQL, Python, Windows, Linux, Docker, self-hosting, OIDC, accessibility.

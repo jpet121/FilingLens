@@ -13,6 +13,7 @@ PUBLIC_DOCS = (
     "README.md", "START_HERE.md", "DEMO.txt", "VERIFICATION.md", "SECURITY.md",
     "CONTRIBUTING.md", "THIRD_PARTY_NOTICES.md", "docs/editorial-review.md",
     "docs/github-publication-plan.md",
+    "DEPLOYMENT.md", "docs/readiness.md",
 )
 
 
@@ -24,15 +25,15 @@ def main():
     tracked = [name for name in tracked if name]
     forbidden = {
         "credentials.json", "environment.json", "bootstrap.json", "bootstrap.password",
-        ".local-runtime.json", "secrets.json",
+        ".local-runtime.json", "secrets.json", ".env",
     }
     python_files = 0
     for name in tracked:
         path = ROOT / name
         if (
             path.name in forbidden
-            or path.suffix in {".key", ".pem", ".dump", ".onnx", ".bundle"}
-            or any(part in {".runtime", ".venv", "pgdata", "browser-profiles"} for part in path.parts)
+            or path.suffix in {".key", ".pem", ".dump", ".onnx", ".bundle", ".password"}
+            or any(part in {".runtime", ".venv", "pgdata", "browser-profiles", "private"} for part in path.parts)
         ):
             failures.append("private runtime file: " + name)
         if path.suffix == ".py":

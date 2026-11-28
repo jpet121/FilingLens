@@ -1,0 +1,98 @@
+{
+  "scope": "Isolated current-browser citation focus check; not proof of the earlier native failure cause",
+  "runs": 18,
+  "passed": 18,
+  "failed": 0,
+  "rows": [
+    {
+      "index": 0,
+      "expected": "DEMO-ALPINE-10-Q_A-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 1,
+      "expected": "DEMO-ALPINE-10-Q_A-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 2,
+      "expected": "DEMO-ALPINE-10-Q-Q2-2025-Financials",
+      "passed": true
+    },
+    {
+      "index": 3,
+      "expected": "DEMO-ALPINE-10-Q-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 4,
+      "expected": "cell-03634f0c8b189727b58e900b",
+      "passed": true
+    },
+    {
+      "index": 5,
+      "expected": "cell-f561d2ea656469be371175c2",
+      "passed": true
+    },
+    {
+      "index": 6,
+      "expected": "DEMO-ALPINE-10-Q_A-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 7,
+      "expected": "DEMO-ALPINE-10-Q_A-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 8,
+      "expected": "DEMO-ALPINE-10-Q-Q2-2025-Financials",
+      "passed": true
+    },
+    {
+      "index": 9,
+      "expected": "DEMO-ALPINE-10-Q-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 10,
+      "expected": "cell-03634f0c8b189727b58e900b",
+      "passed": true
+    },
+    {
+      "index": 11,
+      "expected": "cell-f561d2ea656469be371175c2",
+      "passed": true
+    },
+    {
+      "index": 12,
+      "expected": "DEMO-ALPINE-10-Q_A-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 13,
+      "expected": "DEMO-ALPINE-10-Q_A-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 14,
+      "expected": "DEMO-ALPINE-10-Q-Q2-2025-Financials",
+      "passed": true
+    },
+    {
+      "index": 15,
+      "expected": "DEMO-ALPINE-10-Q-Q2-2025-Outlook",
+      "passed": true
+    },
+    {
+      "index": 16,
+      "expected": "cell-03634f0c8b189727b58e900b",
+      "passed": true
+    },
+    {
+      "index": 17,
+      "expected": "cell-f561d2ea656469be371175c2",
+      "passed": true
+    }
+  ]
+}

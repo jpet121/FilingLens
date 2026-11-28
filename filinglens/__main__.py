@@ -79,7 +79,7 @@ def main():
                 not actor
                 or not args.password_file
                 or not check_password(
-                    args.password_file.read_text().strip(), actor["password"]
+                    args.password_file.read_text(encoding="utf-8").strip(), actor["password"]
                 )
             ):
                 raise Failure(403, "FORBIDDEN")
@@ -98,7 +98,7 @@ def main():
                 not actor
                 or not args.password_file
                 or not check_password(
-                    args.password_file.read_text().strip(), actor["password"]
+                    args.password_file.read_text(encoding="utf-8").strip(), actor["password"]
                 )
             ):
                 raise Failure(403, "FORBIDDEN")
@@ -120,7 +120,7 @@ def main():
             preflight,
         )
 
-        credentials = json.loads((config.home / "credentials.json").read_text())
+        credentials = json.loads((config.home / "credentials.json").read_text(encoding="utf-8"))
         if args.url:
             import ssl
             from urllib.parse import urlsplit
@@ -186,7 +186,7 @@ def main():
                 or actor["role"] != "compliance"
                 or not args.password_file
                 or not check_password(
-                    args.password_file.read_text().strip(), actor["password"]
+                    args.password_file.read_text(encoding="utf-8").strip(), actor["password"]
                 )
             ):
                 raise Failure(403, "FORBIDDEN")
@@ -206,7 +206,7 @@ def main():
                 or actor["role"] != "operator"
                 or not args.password_file
                 or not check_password(
-                    args.password_file.read_text().strip(), actor["password"]
+                    args.password_file.read_text(encoding="utf-8").strip(), actor["password"]
                 )
             ):
                 raise Failure(403, "FORBIDDEN")
@@ -214,11 +214,11 @@ def main():
                 result = cleanup(tx, args.at or now())
             elif args.command == "record-incident":
                 result = record_incident(
-                    tx, json.loads(args.file.read_text()), actor["id"]
+                    tx, json.loads(args.file.read_text(encoding="utf-8")), actor["id"]
                 )
             else:
                 result = remove_account(
-                    tx, json.loads(args.file.read_text()), actor["id"]
+                    tx, json.loads(args.file.read_text(encoding="utf-8")), actor["id"]
                 )
         print(json.dumps(result))
         return
@@ -228,10 +228,10 @@ def main():
         print(json.dumps(result))
         return
     if args.command == "eval-run":
-        print(json.dumps(run_manifest(store, json.loads(args.file.read_text()))))
+        print(json.dumps(run_manifest(store, json.loads(args.file.read_text(encoding="utf-8")))))
         return
     if args.command == "evaluate":
-        payload = json.loads(args.file.read_text())
+        payload = json.loads(args.file.read_text(encoding="utf-8"))
         result = evaluate(payload)
         with store.transaction() as tx:
             tx.put("report", result["report"]["report_id"], result["report"])
@@ -252,7 +252,7 @@ def main():
             result = (
                 context(tx)
                 if args.command == "proof-context"
-                else import_receipts(tx, json.loads(args.file.read_text()))
+                else import_receipts(tx, json.loads(args.file.read_text(encoding="utf-8")))
             )
         print(json.dumps(result))
         return
@@ -265,7 +265,7 @@ def main():
                 or actor["role"] != "operator"
                 or not args.password_file
                 or not check_password(
-                    args.password_file.read_text().strip(), actor["password"]
+                    args.password_file.read_text(encoding="utf-8").strip(), actor["password"]
                 )
             ):
                 raise Failure(403, "FORBIDDEN")
@@ -287,11 +287,11 @@ def main():
                 or actor["role"] != "compliance"
                 or not args.password_file
                 or not check_password(
-                    args.password_file.read_text().strip(), actor["password"]
+                    args.password_file.read_text(encoding="utf-8").strip(), actor["password"]
                 )
             ):
                 raise Failure(403, "FORBIDDEN")
-            result = policy_change(tx, json.loads(args.file.read_text()), actor["id"])
+            result = policy_change(tx, json.loads(args.file.read_text(encoding="utf-8")), actor["id"])
         print(json.dumps(result))
         return
     if args.command == "parse":
@@ -346,7 +346,7 @@ def main():
     if args.command in ["enqueue", "work"]:
         with store.transaction() as tx:
             result = (
-                enqueue(tx, json.loads(args.file.read_text()))
+                enqueue(tx, json.loads(args.file.read_text(encoding="utf-8")))
                 if args.command == "enqueue"
                 else work(tx, args.at or now())
             )
@@ -462,7 +462,7 @@ def main():
                 ingest(tx, record)
     if credentials:
         path = config.home / "credentials.json"
-        prior = json.loads(path.read_text()) if path.exists() else {}
+        prior = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
         path.write_text(json.dumps(dict(prior, **credentials), indent=2))
     print(
         "Initialized local experimental accounts. Credentials are in the protected runtime directory."

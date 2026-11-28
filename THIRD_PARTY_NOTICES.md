@@ -33,6 +33,8 @@ The standard is not bundled. The local checklist does not certify compliance.
 
 ## Project license status
 
-No general FilingLens source license has been selected by the owner.
-Public repository access does not grant a project-wide reuse license.
-This notice does not replace or alter any third-party terms.
+Original FilingLens software and project documentation use the [MIT license](LICENSE).
+Authlib and joserfc use BSD terms, and itsdangerous uses BSD terms.
+Installed package distributions retain their own license files.
+The project license does not grant rights to third-party source content or replace dependency terms.
+Historical input records and notices retain their documented authority.

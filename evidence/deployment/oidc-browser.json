@@ -1,0 +1,116 @@
+{
+  "scope": "Real browsers, real HTTPS app/provider protocol fixtures and PostgreSQL; not a live tenant acceptance",
+  "passed": 12,
+  "failed": 0,
+  "owned_test_servers_stopped": true,
+  "rows": [
+    {
+      "browser": "Chrome",
+      "actor": "researcher",
+      "role": "analyst",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Chrome",
+      "actor": "reviewer",
+      "role": "supervisor",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Chrome",
+      "actor": "ops",
+      "role": "operator",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Chrome",
+      "actor": "policy",
+      "role": "compliance",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Chrome",
+      "actor": "sponsor",
+      "role": "owner",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Chrome",
+      "actor": "unentitled",
+      "role": "analyst",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Edge",
+      "actor": "researcher",
+      "role": "analyst",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Edge",
+      "actor": "reviewer",
+      "role": "supervisor",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Edge",
+      "actor": "ops",
+      "role": "operator",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Edge",
+      "actor": "policy",
+      "role": "compliance",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Edge",
+      "actor": "sponsor",
+      "role": "owner",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    },
+    {
+      "browser": "Edge",
+      "actor": "unentitled",
+      "role": "analyst",
+      "passed": true,
+      "javascript_errors": 0,
+      "axe_violations": [],
+      "actual_https_oidc": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "accounts": [
+    {"id": "researcher", "role": "analyst", "scope": "desk", "password_file": "/configuration/researcher.password"},
+    {"id": "reviewer", "role": "supervisor", "scope": "desk", "password_file": "/configuration/reviewer.password"},
+    {"id": "ops", "role": "operator", "scope": "desk", "password_file": "/configuration/ops.password"},
+    {"id": "policy", "role": "compliance", "scope": "desk", "password_file": "/configuration/policy.password"},
+    {"id": "sponsor", "role": "owner", "scope": "desk", "password_file": "/configuration/sponsor.password"}
+  ],
+  "universe": {
+    "issuers": [{"issuer_id": "replace-example", "cik": "0000000001", "legal_name": "Replace this example issuer"}],
+    "aliases": [{"issuer_id": "replace-example", "alias": "0000000001", "effective_from": "2000-01-01T00:00:00Z", "effective_until": null}],
+    "grants": {"researcher": ["replace-example"], "reviewer": ["replace-example"]}
+  },
+  "source_ids": ["approved-filings", "approved-news"]
+}

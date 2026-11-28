@@ -6,6 +6,8 @@ let csrf = "",
   pendingAction = null;
 let sessionReady = Promise.resolve();
 let fenceRequest = 0;
+let evidenceRequest = 0;
+let evidencePending = false;
 let contextQueryId = null;
 const completionWidgets = [];
 function clearSearchContext() {
@@ -192,12 +194,16 @@ function safeBlock(parent, tag, text) {
   return element;
 }
 async function openEvidence(id, invoker) {
+  const request = ++evidenceRequest;
   evidenceInvoker = invoker;
+  evidencePending = true;
+  invoker?.setAttribute("aria-busy", "true");
   $("evidence-content").replaceChildren();
   $("evidence-heading").textContent = "Evidence";
   let available = false;
   try {
     const data = await api("/api/v1/passages/" + encodeURIComponent(id));
+    if (request !== evidenceRequest) return false;
     const area = $("evidence-content");
     safeBlock(
       area,
@@ -234,20 +240,40 @@ async function openEvidence(id, invoker) {
         "Original link " + data.metadata.original_state + ".",
       );
   } catch {
+    if (request !== evidenceRequest) return false;
     safeBlock(
       $("evidence-content"),
       "p",
       "Evidence is unavailable under current access.",
     );
+  } finally {
+    if (request === evidenceRequest) evidencePending = false;
+    if (request === evidenceRequest || invoker !== evidenceInvoker) invoker?.removeAttribute("aria-busy");
   }
-  $("evidence-dialog").showModal();
+  if (request !== evidenceRequest) return false;
+  if (!$("evidence-dialog").open) $("evidence-dialog").showModal();
   $("close-evidence").focus();
   return available;
 }
-$("close-evidence")?.addEventListener("click", () =>
-  $("evidence-dialog").close(),
-);
+function cancelEvidenceOpening() {
+  evidenceRequest++;
+  evidencePending = false;
+  evidenceInvoker?.removeAttribute("aria-busy");
+}
+$("close-evidence")?.addEventListener("click", () => {
+  cancelEvidenceOpening();
+  $("evidence-dialog").close();
+});
+$("evidence-dialog")?.addEventListener("cancel", cancelEvidenceOpening);
+document.addEventListener("keydown", (event) => {
+  if (event.key === "Escape" && evidencePending && !$("evidence-dialog").open) {
+    cancelEvidenceOpening();
+    if (evidenceInvoker?.isConnected) evidenceInvoker.focus();
+  }
+});
 $("evidence-dialog")?.addEventListener("close", () => {
+  // A queued close event must not move focus out of a newly opened reader.
+  if ($("evidence-dialog").open) return;
   if (evidenceInvoker?.isConnected) evidenceInvoker.focus();
   else $("research-heading")?.focus();
 });

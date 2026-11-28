@@ -146,6 +146,34 @@ def test_invalid_operator_settings_fail_before_creating_runtime(deployment, monk
     assert not home.exists()
 
 
+def test_operator_bootstrap_cannot_write_private_keys_into_installed_source_tree(deployment, tmp_path, monkeypatch):
+    import shutil
+    _, manifest, _ = deployment
+    installed = tmp_path / "installed"
+    installed.mkdir()
+    shutil.copytree(Path("filinglens"), installed / "filinglens", ignore=shutil.ignore_patterns("__pycache__"))
+    dangerous_home = installed / "static" / "runtime"
+    monkeypatch.setenv("FILINGLENS_HOME", str(dangerous_home))
+    result = subprocess.run([sys.executable, "-m", "filinglens.deploy", "init", "--file", str(manifest)],
+                            cwd=installed, text=True, capture_output=True)
+    assert result.returncode != 0
+    assert "PRIVATE_HOME_OUTSIDE_SOURCE_REQUIRED" in result.stderr
+    assert not dangerous_home.exists()
+
+
+def test_operator_password_files_use_utf8_in_bootstrap_and_administration(deployment, tmp_path):
+    _, path, passwords = deployment
+    manifest = json.loads(path.read_text())
+    policy = next(account for account in manifest["accounts"] if account["id"] == "policy")
+    Path(policy["password_file"]).write_text(passwords["policy"] + "é", encoding="utf-8")
+    assert command("init", "--file", str(path)).returncode == 0
+    policy_file = tmp_path / "unicode-policy.json"
+    policy_file.write_text(json.dumps({"source_id": "operator-capture", "changes": {"metadata": True}}))
+    result = subprocess.run([sys.executable, "-m", "filinglens", "policy", "--actor", "policy",
+        "--password-file", policy["password_file"], "--file", str(policy_file)], text=True, capture_output=True)
+    assert result.returncode == 0, result.stderr
+
+
 def test_recovery_preserves_new_accounts_and_invalidates_old_sessions(deployment, tmp_path):
     _, path, passwords = deployment
     assert command("init", "--file", str(path)).returncode == 0
@@ -170,7 +198,7 @@ def test_recovery_preserves_new_accounts_and_invalidates_old_sessions(deployment
 
 
 def test_operator_intake_requires_explicit_policy_and_readiness_tracks_recovery(deployment, tmp_path):
-    home, path, _ = deployment
+    home, path, passwords = deployment
     assert command("init", "--file", str(path)).returncode == 0
     source = dict(json.loads(Path("fixtures/F1.json").read_text()), evidence_id="operator-record",
                   source_id="operator-capture", issuer_id="example", item_id="0000000001-26-000001")
@@ -189,6 +217,13 @@ def test_operator_intake_requires_explicit_policy_and_readiness_tracks_recovery(
     assert subprocess.run(ingest, capture_output=True).returncode == 0
     with TestClient(create_app(), base_url="https://research.example.test") as client:
         assert client.get("/health/ready").status_code == 200
+        session = client.post("/api/v1/session", json={"username": "researcher", "password": passwords["researcher"]}).json()
+        client.headers["x-csrf-token"] = session["csrf_token"]
+        result = client.post("/ui/queries", headers={"idempotency-key": "operator-label"}, json={
+            "question": "What is the full-year revenue guidance?", "issuer_ids": ["example"],
+            "as_of_utc": "2026-11-20T18:00:00Z", "display_timezone": "UTC", "source_types": ["8-K"]})
+        assert result.status_code == 200
+        assert "Recorded source data" in result.text and "Historical example data" not in result.text
         (home / "maintenance.flag").write_text("test-recovery-fence")
         assert client.get("/health/ready").status_code == 503
         assert client.get("/health/live").status_code == 200

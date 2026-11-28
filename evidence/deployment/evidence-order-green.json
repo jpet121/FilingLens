@@ -1,0 +1,21 @@
+{
+  "scope": "Delayed delivery of real authorized source responses through the public browser interface",
+  "passed": 2,
+  "failed": 0,
+  "rows": [
+    {
+      "browser": "Chrome",
+      "passed": true,
+      "stale_reader_reopened": false,
+      "latest_invoker_retained": true,
+      "javascript_errors": 0
+    },
+    {
+      "browser": "Edge",
+      "passed": true,
+      "stale_reader_reopened": false,
+      "latest_invoker_retained": true,
+      "javascript_errors": 0
+    }
+  ]
+}

@@ -146,6 +146,18 @@ def main():
                 assert "assuming timely renewal" in answer.text
                 assert client.delete("/api/v1/session").status_code == 200
                 results["checks"].append("explicit rights, readiness, authenticated source-grounded answer and sign-out")
+                assert client.post("/api/v1/session", json={"username": "reviewer", "password": passwords["reviewer"]}).status_code == 200
+                compose("--profile", "setup", "run", "--rm", "--entrypoint", "python", "bootstrap", "-m", "filinglens", "backup", "--actor", "ops", "--password-file", "/configuration/ops.password", "--file", "/var/lib/filinglens/container-backup.enc")
+                compose("cp", "app:/var/lib/filinglens/container-backup.enc", str(operator / "restore.enc"))
+                (operator / "restore.enc").chmod(0o644)
+                (operator / "remove-account.json").write_text(json.dumps({"actor_id": "researcher", "active": False}))
+                (operator / "remove-account.json").chmod(0o644)
+                compose("--profile", "setup", "run", "--rm", "--entrypoint", "python", "bootstrap", "-m", "filinglens", "remove-account", "--actor", "ops", "--password-file", "/configuration/ops.password", "--file", "/configuration/remove-account.json")
+                compose("--profile", "setup", "run", "--rm", "--entrypoint", "python", "bootstrap", "-m", "filinglens", "restore", "--actor", "ops", "--password-file", "/configuration/ops.password", "--file", "/configuration/restore.enc")
+                assert client.get("/api/v1/session").status_code == 401
+                assert client.post("/api/v1/session", json={"username": "researcher", "password": passwords["researcher"]}).status_code == 401
+                assert client.get("/health/ready").status_code == 200
+                results["checks"].append("deployment backup/restore CLI preserves post-backup account removal and invalidates sessions")
                 compose("restart", "app")
                 deadline = time.monotonic() + 40
                 while True:

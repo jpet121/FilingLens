@@ -42,7 +42,7 @@ class Config:
         if os.environ.get("FILINGLENS_DSN_FILE"):
             if dsn:
                 raise ValueError("Configure one database secret source")
-            dsn = Path(os.environ["FILINGLENS_DSN_FILE"]).read_text().strip()
+            dsn = Path(os.environ["FILINGLENS_DSN_FILE"]).read_text(encoding="utf-8").strip()
         return cls(
             Path(os.environ.get("FILINGLENS_HOME", ".runtime")),
             dsn or (

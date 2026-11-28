@@ -1,8 +1,9 @@
 # Security and private data
 
-FilingLens is a local experimental source preview.
-Use fictional data until the separate firm security and acceptance checks are complete.
-Keep the application bound to loopback.
+FilingLens supports a local demo and a separate operator deployment profile.
+Use [the deployment guide](DEPLOYMENT.md) to configure your own accounts, identity service, TLS and database.
+Restrict network access until your host and source-rights checks are complete.
+The repository does not certify an operator's infrastructure or data.
 
 ## Report a security issue
 
@@ -16,7 +17,7 @@ No response-time guarantee is offered for this preview.
 - Keep `.runtime`, custom runtime directories and browser profiles outside source control.
 - Keep credentials and approval keys private.
 - Verify the local development certificate before accepting its browser exception.
-- Use a dedicated local database for setup and tests.
+- Use a dedicated database for your instance. Keep tests separate from deployed data.
 - Preserve the external control ledger and recovery keys separately from backups.
 - Follow the runbook when a stop or recovery fence is active.
 

@@ -87,7 +87,10 @@ def run_variant(playwright, browser_path, name, zoom, args, credentials, output)
         expect(page.locator("#issuer-matches")).to_contain_text(
             "Choose a distinct issuer"
         )
-        activate(page, "#issuer-matches button:first-of-type")
+        # The literal financial oracle below belongs to Alder, independent of candidate ordering.
+        activate(page, '#issuer-matches button:text-is("Alder Systems · 0000123456")')
+        record["selected_issuers"] = page.locator("#issuers").evaluate("e=>[...e.selectedOptions].map(o=>o.value)")
+        assert record["selected_issuers"] == ["alder"]
         record["stage"] = "guidance and citations"
         type_field(page, "#question", "What is the full-year revenue guidance?")
         type_field(page, "#cutoff", "2026-06-01T10:00:00Z")
@@ -227,6 +230,9 @@ def run_variant(playwright, browser_path, name, zoom, args, credentials, output)
           heading: document.getElementById('result-heading')?.textContent.trim(),
           busy: document.getElementById('run')?.disabled,
           dialogOpen: document.getElementById('evidence-dialog')?.open,
+          documentFocused: document.hasFocus(),
+          activeEvidence: document.activeElement?.dataset?.evidence,
+          invokerEvidence: typeof evidenceInvoker === 'undefined' ? null : evidenceInvoker?.dataset?.evidence,
           errorVisible: document.getElementById('error-summary')?.hidden === false
         })""")
         page.screenshot(path=str(output / f"{name}-{zoom}-failure.png"))

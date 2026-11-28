@@ -1,0 +1,33 @@
+> Current authorization: the owner accepted the local build and authorized GitHub source publication on November 27, 2026. Earlier release restrictions below describe the historical local delivery. They do not prohibit this public source preview. Firm application acceptance, production deployment and deferred capabilities remain held. See [the publication plan](github-publication-plan.md).
+
+# Readiness verdict
+
+**ENGINEERING BUILD COMPLETE — LOCAL EXPERIMENTAL SCOPE.** Ticketed application, administration, recovery, scoring and browser functionality is implemented and locally exercised. The source, reproducible Windows setup, fixtures, test evidence and repaired independent reviews are delivered. Python was selected after comparing Python, Go and Rust for this build; the observed local retrieval envelope does not justify adding another business-rule runtime.
+
+**APPLICATION ACCEPTANCE HELD.** None of the original 35 requirements or 47 full acceptance scenarios is silently waived. Local fixture passes do not establish the missing approved 20-issuer/24-month corpus, sealed holdout/model grading, manual screen-reader/WCAG evidence, firm identity/rights/provider contracts, firm-host encryption/key/ledger custody, representative final-visible operating observations, actual EV-06/EV-07 exercises or formal acceptance receipts. T09/T10 remain blocked on those independent evidence gates. Configuration supports selecting twenty issuers without counting retired development seeds; the test identities are explicitly fictional.
+
+**RELEASE / EXTERNAL DEPLOYMENT NOT AUTHORIZED OR PERFORMED.** This delivery is a local source/engineering archive. It is not a firm pilot launch, broader-use approval or application release. Earlier frozen gate receipts remain unchanged; no historical signature or passing gate was manufactured.
+
+## Known limits and remaining checks
+
+- Narrative generation is deliberately bounded to source-verified guidance and conditional interpretation records; unsupported material requests become gaps/partial results or attributed excerpts. The financial extractor conservatively supports verified consolidated Q2 USD-in-millions tables. Other periods, currencies, incompatible units, footnotes or unsupported layouts are withheld. This is not evidence of general model or table-extraction quality.
+- Source ingestion uses an authenticated loopback HTTP simulator for recorded fixtures; it does not establish live supplier HTTPS, freshness or contracted rights. Mode labels remain visible. No live provider endpoint is configured. Actual tokenizer/tariff/billing reconciliation must be verified before enabling one.
+- Local source payloads and backups are encrypted, the application database role is unprivileged and database/application TLS is verified. Catalog metadata and access patterns remain observable within the host boundary. Full-host encryption, remote backup durability, independent external-ledger/key custody and firm security certification are unverified.
+- Recovery fences serving until authenticated external controls and known charges reconcile. An unknown provider reservation remains held and prevents automatic recovery; this build has no live-provider reconciliation integration. Preserve keys and external ledger separately from snapshots. Firm loss/recovery/retention targets require their own measured evidence.
+- Four native browser/zoom runs, two stale-response browser races, automated axe and reflow checks passed. Human screen-reader and comprehensive WCAG 2.2 AA conformance evidence is still required.
+- The 15,000-document measurement uses fictional nonrepresentative content, five samples per phase and HTTP completion timing. Representative firm workload, final-visible timing, staffed availability, fresh-feed percentage and real monthly spend are unverified. A complete report can truthfully hold the operating gate.
+- No known P1/P2 review defect remains after the recorded repairs and targeted checks. Pinned TestClient dependencies emit one deprecation warning; this is recorded as maintenance work for a future dependency change, not hidden as an application failure.
+
+The [completion ledger](completion-ledger.md), [verification summary](../evidence/verification-summary.json) and [requirement ledger](../evidence/requirement-ledger.json) identify exactly what was implemented and observed. Independent evidence, application acceptance and any later release remain separate actions.
+
+## Repeatable demonstration readiness
+
+**CURRENT LOCAL REHEARSAL READY for the listed phrases and settings.** The additional corpus covers all seven types and all research scopes; administrative users retain role-appropriate populated views. The current HTTPS preflight passed 222 checks across 11 accounts, and all 22 account/Chrome/Edge journeys passed. After the documented repairs, the final full regression passed **124/124 cases**, with zero failures or errors. Two independent final review axes have zero remaining findings. Details and retained failures are in [the demo completion record](completion-ledger.md#repeatable-demo-addendum).
+
+Readiness must be rechecked after consuming workflow examples or changing source rights, accounts or controls. A later live preflight correctly blocked on a reproduced outage window. The identified connection-startup and event-loop blocking mechanism was repaired with bounded pre-transaction connection recovery and worker-thread authentication/denial auditing. Three controlled real-TLS HTTP regressions, the repaired 222-check live preflight and all 22 browser journeys passed. [The repair record](../evidence/demo/database-reliability-repair.json) supersedes the earlier unreproduced observation without altering its receipt. Sustained database failure still fails closed, and this is not a live availability or Windows-host certification.
+
+The three fictional demo issuers are not the independently approved 20-issuer/24-month corpus. Application acceptance and release remain held as stated above. [Exact recording instructions](demo-runbook.md).
+
+## Semantic-search readiness
+
+The latest local functional search build is complete and available, with independent Standards/Spec repair closure and current all-user verification. Operating acceptance remains held. The retained 15k/five-user search-only observation was 2.095s against 2s; a post-regression warmed repeat met the target at 1.706s. Arbitrary full-pool/representative performance and cold-search latency are not established by those samples. See [the completion ledger](semantic-search-completion.md); no application acceptance or release follows from local success.

@@ -1,0 +1,19 @@
+{
+  "scope": "Delayed delivery of real authorized source responses through the public browser interface",
+  "passed": 0,
+  "failed": 2,
+  "rows": [
+    {
+      "browser": "Chrome",
+      "passed": false,
+      "failure_category": "AssertionError",
+      "dialog_open": true
+    },
+    {
+      "browser": "Edge",
+      "passed": false,
+      "failure_category": "AssertionError",
+      "dialog_open": true
+    }
+  ]
+}

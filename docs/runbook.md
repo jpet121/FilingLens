@@ -1,5 +1,9 @@
 # Local operation and verification
 
+> The `scripts/dev.py` commands in this runbook administer the selected Windows demo runtime.
+> For an operator deployment, use [DEPLOYMENT.md](../DEPLOYMENT.md), including its Compose backup, restore and account commands.
+> Use the configuration for the intended instance. The demo driver must not administer a container database.
+
 Run the commands from the project directory. `scripts/dev.py` uses the private runtime selected during setup; all optional driver flags precede its command. The driver deliberately targets Windows. Other hosts can install `requirements-lock.txt` in a Python 3.14 virtual environment, create a dedicated PostgreSQL 16 database/role with TLS, and set `FILINGLENS_DSN`, `FILINGLENS_HOME`, `FILINGLENS_SCHEMA`, and `FILINGLENS_WORKER_ENABLED=1` before `python -m filinglens init`, ingesting `fixtures/Q2.json`, and starting `uvicorn filinglens.app:create_app --factory --no-access-log` with TLS on loopback. Do not point tests or setup at a shared firm's production database.
 
 ## Runtime boundary
@@ -53,4 +57,4 @@ Load measurement should use a fresh separate runtime/schema: initialize its loca
 
 ## Delivery and authority
 
-No exports, alerts, watchlists, transcripts, desktop distribution, additional forms, paid providers, firm integration, external deployment or release are enabled. The accepted baseline is owner-locked v0.4.2 requirements with v0.4.3 approval mapping. The scoped fidelity review and effective implementation refinements preserve all 35 requirements and 47 acceptance scenario IDs. Run `scripts/verify_frozen.py` to recheck the seven unchanged frozen artifacts. The source capture and original receipts are never rewritten by setup, tests or packaging.
+Exports, alerts, watchlists, transcripts, desktop distribution, additional forms and paid inference remain outside the implemented scope. The separate deployment profile supports operator-selected hosting and optional identity federation. Each operator validates their chosen integrations and go-live evidence. The accepted baseline is owner-locked v0.4.2 requirements with v0.4.3 approval mapping. The scoped fidelity review and effective implementation refinements preserve all 35 requirements and 47 acceptance scenario IDs. Run `scripts/verify_frozen.py` to recheck the seven unchanged frozen artifacts. The source capture and original receipts are never rewritten by setup, tests or packaging.

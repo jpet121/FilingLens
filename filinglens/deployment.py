@@ -53,6 +53,10 @@ class Deployment:
         origin = "https://" + host + (":" + str(port) if port != 443 else "")
         if not os.environ.get("FILINGLENS_HOME") or not Path(os.environ["FILINGLENS_HOME"]).is_absolute():
             raise DeploymentError("ABSOLUTE_PRIVATE_HOME_REQUIRED")
+        private_home = Path(os.environ["FILINGLENS_HOME"]).resolve()
+        source_root = Path(__file__).resolve().parent.parent
+        if private_home.is_relative_to(source_root) or source_root.is_relative_to(private_home):
+            raise DeploymentError("PRIVATE_HOME_OUTSIDE_SOURCE_REQUIRED")
         if not (os.environ.get("FILINGLENS_DSN") or os.environ.get("FILINGLENS_DSN_FILE")):
             raise DeploymentError("EXPLICIT_DATABASE_REQUIRED")
         dsn = conninfo_to_dict(Config.environment().dsn)
@@ -72,7 +76,7 @@ class Deployment:
         client_id = os.environ.get("FILINGLENS_OIDC_CLIENT_ID", "")
         secret = Path(os.environ.get("FILINGLENS_OIDC_CLIENT_SECRET_FILE", ""))
         session = Path(os.environ.get("FILINGLENS_SESSION_KEY_FILE", ""))
-        if not client_id or not secret.is_file() or not secret.read_text().strip() or not session.is_file() or len(session.read_text().strip()) < 32:
+        if not client_id or not secret.is_file() or not secret.read_text(encoding="utf-8").strip() or not session.is_file() or len(session.read_text(encoding="utf-8").strip()) < 32:
             raise DeploymentError("PRIVATE_OIDC_SETTINGS_REQUIRED")
         return cls(True, origin.rstrip("/"), auth, issuer, client_id, secret, session)
 

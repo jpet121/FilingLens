@@ -13,6 +13,7 @@ on:
       - 'deploy/**'
       - 'requirements-lock.txt'
       - 'scripts/container_smoke.py'
+      - 'scripts/audit_dependencies.py'
       - '.github/workflows/deployment-checks.yml'
   pull_request:
   workflow_dispatch:
@@ -33,6 +34,8 @@ jobs:
           python-version: '3.14'
       - name: Install the pinned verification environment
         run: python -m pip install -r requirements-lock.txt
+      - name: Check release-specific dependency advisories
+        run: python scripts/audit_dependencies.py --output evidence/deployment/hosted-dependencies.json
       - name: Build the non-root deployment image
         run: docker build --tag filinglens:local .
       - name: Exercise Compose with real TLS and PostgreSQL

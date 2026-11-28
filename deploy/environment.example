@@ -1,4 +1,6 @@
 # These are public configuration examples, not usable secrets.
+COMPOSE_PROJECT_NAME=filinglens
+FILINGLENS_SCHEMA=filinglens
 FILINGLENS_PUBLIC_URL=https://research.example.com:8443
 FILINGLENS_BIND_ADDRESS=127.0.0.1
 FILINGLENS_HOST_PORT=8443

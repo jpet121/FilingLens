@@ -53,14 +53,14 @@ def install(app, store, deployment):
     if deployment.auth_method != "oidc":
         return
     app.add_middleware(SessionMiddleware,
-        secret_key=deployment.session_key_file.read_text().strip(), session_cookie="filinglens_oidc",
+        secret_key=deployment.session_key_file.read_text(encoding="utf-8").strip(), session_cookie="filinglens_oidc",
         max_age=300, same_site="lax", https_only=True, path="/auth")
     oauth = OAuth(cache=StateCache(store))
     for name in ["authlib", "httpx", "httpx2"]:
         logging.getLogger(name).setLevel(logging.WARNING)
     tls = ssl.create_default_context(cafile=os.environ.get("FILINGLENS_OIDC_CA_FILE"))
     remote = oauth.register("identity", client_id=deployment.oidc_client_id,
-        client_secret=deployment.client_secret_file.read_text().strip(),
+        client_secret=deployment.client_secret_file.read_text(encoding="utf-8").strip(),
         server_metadata_url=deployment.oidc_issuer.rstrip("/") + "/.well-known/openid-configuration",
         client_kwargs={"scope": "openid", "code_challenge_method": "S256", "timeout": 10, "trust_env": False, "verify": tls})
 

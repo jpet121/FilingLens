@@ -6,6 +6,7 @@ database writes outside normal research, retries, or password-bearing artifacts.
 
 import argparse
 import json
+import subprocess
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -190,6 +191,13 @@ def main():
     parser.add_argument("--browsers", nargs="+", choices=["Chrome", "Edge"])
     parser.add_argument("--issuers", nargs="+", choices=list(ISSUERS))
     args = parser.parse_args()
+    try:
+        checkout_commit = subprocess.check_output(
+            ["git", "rev-parse", "HEAD"], cwd=Path(__file__).resolve().parents[1],
+            stderr=subprocess.DEVNULL, text=True,
+        ).strip()
+    except (subprocess.CalledProcessError, FileNotFoundError):
+        checkout_commit = None
     settings = json.loads((args.runtime / "environment.json").read_text())
     credentials = json.loads((Path(settings["FILINGLENS_HOME"]) / "credentials.json").read_text())
     actors = args.actors or RESEARCH_ACTORS + OPERATIONAL_ACTORS
@@ -259,7 +267,8 @@ def main():
                         print(f"{name}/{actor}/{issuer or 'operations'}: {'PASS' if row['passed'] else 'FAIL'}", flush=True)
                         args.output.write_text(json.dumps({
                             "scope": "Exact published local semantic demo; native browsers, actual sources and local encoder; no acceptance/release claim",
-                            "started_from_commit": "e4991af66cfebddc43e0362721734395a13d19fb",
+                            "rehearsal_reference_commit": "e4991af66cfebddc43e0362721734395a13d19fb",
+                            "recorder_checkout_commit": checkout_commit,
                             "recorded_at_utc": datetime.now(timezone.utc).isoformat(),
                             "passed": sum(item["passed"] for item in rows),
                             "failed": sum(not item["passed"] for item in rows), "runs": rows,

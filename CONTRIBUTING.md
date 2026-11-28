@@ -1,7 +1,7 @@
 # Contributing
 
-The owner has not selected a general project license.
-Discuss proposed reuse or contribution terms with the owner before submitting changes.
+FilingLens uses the [MIT license](LICENSE). Preserve its copyright and permission notice when redistributing covered software.
+Keep third-party notices and source-content terms intact.
 
 ## Make a change
 

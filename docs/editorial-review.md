@@ -13,7 +13,7 @@ It is not a percentage of compliance with the full standard.
 Full ASD-STE100 compliance and specialist certification remain unverified.
 
 The reviewed files are `README.md`, `START_HERE.md`, `DEMO.txt`, `VERIFICATION.md`,
-`SECURITY.md`, `CONTRIBUTING.md` and `THIRD_PARTY_NOTICES.md`.
+`SECURITY.md`, `CONTRIBUTING.md`, `THIRD_PARTY_NOTICES.md`, `DEPLOYMENT.md` and `docs/readiness.md`.
 The review covers their new explanatory text and instructions.
 It excludes exact commands, paths, URLs, identifiers, UI labels, quoted queries, keyword lists and retained historical records.
 Frozen requirements, original receipts, licenses and application source are unchanged.
@@ -67,3 +67,8 @@ They do not represent all 53 rules or the full dictionary.
 The terms above aid consistency. They are not a formal dictionary approval.
 The main repair removed semicolons and split compound instructions.
 The original example questions, exact values and accepted application behavior were preserved.
+
+The deployment continuation received the same scoped review. Its conservative prose screen found no over-20-word sentences or semicolons.
+Code, identifiers, table cells, headings and the documented exclusions are outside that screen.
+The complete dictionary and technical-exception checks remain unverified, with zero credit.
+The new technical terms include OIDC (OpenID Connect), PKCE (proof key for code exchange), TLS, container and operator.

@@ -11,6 +11,7 @@ x-runtime: &runtime
   environment: &environment
     FILINGLENS_PUBLIC_URL: ${FILINGLENS_PUBLIC_URL:?Set the public HTTPS origin}
     FILINGLENS_DSN_FILE: /run/secrets/database_dsn
+    FILINGLENS_SCHEMA: ${FILINGLENS_SCHEMA:-filinglens}
     FILINGLENS_TLS_CERT_FILE: /run/secrets/app_cert
     FILINGLENS_TLS_KEY_FILE: /run/secrets/app_key
     FILINGLENS_APP_CA_FILE: /run/secrets/app_ca

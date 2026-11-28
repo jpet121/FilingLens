@@ -1,0 +1,563 @@
+{
+  "scope": "Release-specific public PyPI advisory metadata, not a security certification",
+  "observed_at_utc": "2026-11-28T00:29:49.605594+00:00",
+  "packages": 69,
+  "reported_advisories": 0,
+  "unverified": 0,
+  "yanked": 0,
+  "verdict": "no_reported_advisories",
+  "rows": [
+    {
+      "package": "annotated-doc",
+      "version": "0.0.7",
+      "source": "https://pypi.org/pypi/annotated-doc/0.0.7/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "annotated-types",
+      "version": "0.8.0",
+      "source": "https://pypi.org/pypi/annotated-types/0.8.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "anyio",
+      "version": "4.16.0",
+      "source": "https://pypi.org/pypi/anyio/4.16.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "ast_serialize",
+      "version": "0.13.1",
+      "source": "https://pypi.org/pypi/ast_serialize/0.13.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "attrs",
+      "version": "26.1.0",
+      "source": "https://pypi.org/pypi/attrs/26.1.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "certifi",
+      "version": "2026.11.20",
+      "source": "https://pypi.org/pypi/certifi/2026.11.20/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "cffi",
+      "version": "2.1.1",
+      "source": "https://pypi.org/pypi/cffi/2.1.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "click",
+      "version": "8.5.1",
+      "source": "https://pypi.org/pypi/click/8.5.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "colorama",
+      "version": "0.4.6",
+      "source": "https://pypi.org/pypi/colorama/0.4.6/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "cryptography",
+      "version": "50.0.2",
+      "source": "https://pypi.org/pypi/cryptography/50.0.2/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "fastapi",
+      "version": "0.165.0",
+      "source": "https://pypi.org/pypi/fastapi/0.165.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "greenlet",
+      "version": "3.5.6",
+      "source": "https://pypi.org/pypi/greenlet/3.5.6/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "h11",
+      "version": "0.16.0",
+      "source": "https://pypi.org/pypi/h11/0.16.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "httpcore",
+      "version": "1.0.9",
+      "source": "https://pypi.org/pypi/httpcore/1.0.9/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "httpx",
+      "version": "0.29.0",
+      "source": "https://pypi.org/pypi/httpx/0.29.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "idna",
+      "version": "3.20",
+      "source": "https://pypi.org/pypi/idna/3.20/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "iniconfig",
+      "version": "2.3.1",
+      "source": "https://pypi.org/pypi/iniconfig/2.3.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "Jinja2",
+      "version": "3.1.6",
+      "source": "https://pypi.org/pypi/Jinja2/3.1.6/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "jsonschema",
+      "version": "4.26.0",
+      "source": "https://pypi.org/pypi/jsonschema/4.26.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "jsonschema-path",
+      "version": "0.5.0",
+      "source": "https://pypi.org/pypi/jsonschema-path/0.5.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "jsonschema-specifications",
+      "version": "2025.9.1",
+      "source": "https://pypi.org/pypi/jsonschema-specifications/2025.9.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "lazy-object-proxy",
+      "version": "1.13.0",
+      "source": "https://pypi.org/pypi/lazy-object-proxy/1.13.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "librt",
+      "version": "0.17.0",
+      "source": "https://pypi.org/pypi/librt/0.17.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "MarkupSafe",
+      "version": "3.0.4",
+      "source": "https://pypi.org/pypi/MarkupSafe/3.0.4/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "mypy",
+      "version": "2.4.1",
+      "source": "https://pypi.org/pypi/mypy/2.4.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "mypy_extensions",
+      "version": "1.2.0",
+      "source": "https://pypi.org/pypi/mypy_extensions/1.2.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "openapi-schema-validator",
+      "version": "0.9.0",
+      "source": "https://pypi.org/pypi/openapi-schema-validator/0.9.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "openapi-spec-validator",
+      "version": "0.9.0",
+      "source": "https://pypi.org/pypi/openapi-spec-validator/0.9.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "opentelemetry-api",
+      "version": "1.45.2",
+      "source": "https://pypi.org/pypi/opentelemetry-api/1.45.2/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "packaging",
+      "version": "26.4",
+      "source": "https://pypi.org/pypi/packaging/26.4/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pathable",
+      "version": "0.6.0",
+      "source": "https://pypi.org/pypi/pathable/0.6.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pathspec",
+      "version": "1.1.1",
+      "source": "https://pypi.org/pypi/pathspec/1.1.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "playwright",
+      "version": "1.65.2",
+      "source": "https://pypi.org/pypi/playwright/1.65.2/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pluggy",
+      "version": "1.7.0",
+      "source": "https://pypi.org/pypi/pluggy/1.7.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "psycopg",
+      "version": "3.3.9",
+      "source": "https://pypi.org/pypi/psycopg/3.3.9/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "psycopg-binary",
+      "version": "3.3.9",
+      "source": "https://pypi.org/pypi/psycopg-binary/3.3.9/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pycparser",
+      "version": "3.12",
+      "source": "https://pypi.org/pypi/pycparser/3.12/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pydantic",
+      "version": "2.14.4",
+      "source": "https://pypi.org/pypi/pydantic/2.14.4/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pydantic-settings",
+      "version": "2.16.3",
+      "source": "https://pypi.org/pypi/pydantic-settings/2.16.3/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pydantic_core",
+      "version": "2.50.5",
+      "source": "https://pypi.org/pypi/pydantic_core/2.50.5/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "Pygments",
+      "version": "2.21.0",
+      "source": "https://pypi.org/pypi/Pygments/2.21.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "pytest",
+      "version": "9.2.0",
+      "source": "https://pypi.org/pypi/pytest/9.2.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "python-dotenv",
+      "version": "1.2.4",
+      "source": "https://pypi.org/pypi/python-dotenv/1.2.4/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "PyYAML",
+      "version": "6.0.4",
+      "source": "https://pypi.org/pypi/PyYAML/6.0.4/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "referencing",
+      "version": "0.37.0",
+      "source": "https://pypi.org/pypi/referencing/0.37.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "rfc3339-validator",
+      "version": "0.1.4",
+      "source": "https://pypi.org/pypi/rfc3339-validator/0.1.4/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "rpds-py",
+      "version": "2026.9.1",
+      "source": "https://pypi.org/pypi/rpds-py/2026.9.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "six",
+      "version": "1.17.0",
+      "source": "https://pypi.org/pypi/six/1.17.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "starlette",
+      "version": "1.10.0",
+      "source": "https://pypi.org/pypi/starlette/1.10.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "typing-inspection",
+      "version": "0.4.5",
+      "source": "https://pypi.org/pypi/typing-inspection/0.4.5/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "typing_extensions",
+      "version": "4.16.0",
+      "source": "https://pypi.org/pypi/typing_extensions/4.16.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "tzdata",
+      "version": "2026.6",
+      "source": "https://pypi.org/pypi/tzdata/2026.6/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "uvicorn",
+      "version": "0.54.0",
+      "source": "https://pypi.org/pypi/uvicorn/0.54.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "onnxruntime",
+      "version": "1.32.0",
+      "source": "https://pypi.org/pypi/onnxruntime/1.32.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "tokenizers",
+      "version": "0.23.3",
+      "source": "https://pypi.org/pypi/tokenizers/0.23.3/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "numpy",
+      "version": "2.5.5",
+      "source": "https://pypi.org/pypi/numpy/2.5.5/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "flatbuffers",
+      "version": "25.12.19",
+      "source": "https://pypi.org/pypi/flatbuffers/25.12.19/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "protobuf",
+      "version": "7.36.2",
+      "source": "https://pypi.org/pypi/protobuf/7.36.2/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "huggingface-hub",
+      "version": "2.5.0",
+      "source": "https://pypi.org/pypi/huggingface-hub/2.5.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "hf-xet",
+      "version": "1.8.0",
+      "source": "https://pypi.org/pypi/hf-xet/1.8.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "httpx2",
+      "version": "2.16.2",
+      "source": "https://pypi.org/pypi/httpx2/2.16.2/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "httpcore2",
+      "version": "2.16.2",
+      "source": "https://pypi.org/pypi/httpcore2/2.16.2/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "filelock",
+      "version": "4.3.1",
+      "source": "https://pypi.org/pypi/filelock/4.3.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "fsspec",
+      "version": "2026.9.0",
+      "source": "https://pypi.org/pypi/fsspec/2026.9.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "tqdm",
+      "version": "4.70.1",
+      "source": "https://pypi.org/pypi/tqdm/4.70.1/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "truststore",
+      "version": "0.10.5",
+      "source": "https://pypi.org/pypi/truststore/0.10.5/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "Authlib",
+      "version": "1.9.10",
+      "source": "https://pypi.org/pypi/Authlib/1.9.10/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "joserfc",
+      "version": "1.8.0",
+      "source": "https://pypi.org/pypi/joserfc/1.8.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    },
+    {
+      "package": "itsdangerous",
+      "version": "2.2.0",
+      "source": "https://pypi.org/pypi/itsdangerous/2.2.0/json",
+      "state": "checked",
+      "yanked": false,
+      "advisories": []
+    }
+  ]
+}
